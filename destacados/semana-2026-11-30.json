@@ -34,10 +34,11 @@
         "foto": "fotos/BRURESEMEZ-bruma-ocho-reserva-mezcla.png — packshot oficial de la tienda en línea de Bruma (Ocho_Reserva_Frente.png), fondo transparente, recortado",
         "ficha": "Tienda Bruma, producto «Ocho Mezcla»: 70% Cabernet Sauvignon, 30% Petite Sirah; 16 meses en 50% barrica nueva francesa de 500 l; enología Lulú Martínez; servicio 15–17 °C; mora azul, pimienta negra, arándanos secos, rosa fresca y violeta; maridaje borrego, mixiote, carnes rojas, estofados."
       },
-      "bloqueante": "La foto del catálogo V612 de este SKU muestra la etiqueta «OCHO TINTO 2022», no «OCHO RESERVA MEZCLA». Confirmar en estante cuál hay antes de programar. Si es Ocho Tinto: cambiar foto, nombre y ficha, y corregir el nombre del producto en el catálogo.",
+      "etiqueta": "Confirmada en estante por Sabrina el 29 nov 2026: Ocho Reserva Mezcla (coincide con el packshot oficial).",
+      "catalogo": "La foto del catálogo V612 de este SKU (storage product-images/BRURESEMEZ.jpg) muestra la etiqueta «OCHO TINTO 2022»: es de otro vino y hay que cambiarla en el catálogo.",
       "nota_precio": "Bruma vende el Ocho Mezcla directo en $1,205 (mínimo 6 botellas); V612 lo tiene en $1,594. El post no menciona precio.",
       "caption": "El regalo mexicano 🍷 Bruma Ocho Reserva Mezcla\n\nDel Valle de Guadalupe, de la enóloga Lulú Martínez: 70% Cabernet Sauvignon y 30% Petite Sirah, con 16 meses en barrica francesa.\n\nEn nariz, mora azul, pimienta negra, arándano seco y violeta; en boca, amplio, con taninos firmes y un final fresco. Pídelo para borrego, mixiote o un estofado de diciembre. Sírvelo entre 15 y 17 °C.\n\nLo tenemos en la boutique y te lo envolvemos para regalo, con tarjeta escrita a mano.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n💬 WhatsApp 624 159 9437\n🛒 v612.mx\n\n#VinoMexicano #ValleDeGuadalupe #Bruma #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
-      "estado": "PENDIENTE: confirmar etiqueta en estante y luego seedear en el publicador (v612-web, scripts/seed-instagram.mjs)"
+      "estado": "LISTO PARA PROGRAMAR: falta cargarlo en el publicador (ig_posts) para el jueves 3 dic, 7:00 Los Cabos"
     },
     {
       "fecha": "2026-12-04",
