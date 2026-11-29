@@ -23,6 +23,7 @@ const filas = (xs, fs = 30) => `<div class="tbl">${xs.map(([k, v]) =>
   `<div class="tr" style="padding:18px 0"><span class="k" style="font-size:17px">${k}</span><span class="v" style="font-size:${fs}px">${v}</span></div>`).join('')}</div>`;
 
 // Lun 30 · Story · Ensenadette (terracota: botella oscura → fondo claro). Hueco libre para el sticker de link a WhatsApp («Apártalo»).
+// Es el vino del día del lunes: se cata en la boutique con Coravin (confirmado por Sabrina el 29 nov).
 // La foto recortada mide 165×650 px: se usa a 720 px de alto (×1.1) para no perder nitidez.
 const ense = pageTema(S, 'terracota', 'mid', `
     <div style="height:90px"></div>${lockTema('terracota')}
@@ -35,6 +36,7 @@ const ense = pageTema(S, 'terracota', 'mid', `
         <div class="q" style="margin-top:16px;font-size:29px">Discográfica · Valle de Guadalupe</div>
         <div style="height:30px"></div>${ruleTema('terracota')}<div style="height:30px"></div>
         <div class="p" style="font-size:34px">Un tinto mexicano para llevar a la posada.</div>
+        <div class="h" style="font-size:46px;margin-top:30px;line-height:1.12"><em>Hoy lo catamos<br>en la boutique.</em></div>
       </div>
     </div>
     <div class="grow"></div>
