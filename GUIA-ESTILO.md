@@ -42,13 +42,13 @@ Para que la cuadrícula no se vea plana, los posts de producto pueden usar tres 
 |---|---|---|---|---|
 | Navy | `#1A2954` | Marfil `#F4ECD8` | Dorado `#C9A24C` | Avisos, horarios y servicios (la voz de la casa) |
 | Crema | `#F8F3E6` | Navy | Dorado oscuro `#A8843A` | Guías y fichas con varias botellas |
-| Burdeos | `#5B1E2D` | Marfil | Dorado claro `#D4AE5E` | Producto: botellas doradas o claras (espumosos, blancos) |
-| Olivo | `#3D4A36` | Marfil | Dorado claro `#D4AE5E` | Producto: botellas claras, vino mexicano, temas de campo y mesa |
+| Burdeos | `#5B1E2D` | Marfil | Dorado claro `#D4AE5E` | Producto: botellas de vidrio transparente (rosados, blancos en vidrio claro) |
+| Olivo | `#3D4A36` | Marfil | Dorado claro `#D4AE5E` | Producto: botellas de vidrio transparente, vino mexicano, temas de campo y mesa |
 | Terracota claro | `#E9D3BF` | Café `#5B2A1C` | Siena `#A0522D` | Producto: botellas oscuras (tintos de vidrio negro) |
 
 Reglas:
 
-- **El fondo contrasta con la botella.** Botella oscura sobre fondo claro (terracota); botella dorada o clara sobre fondo oscuro (burdeos u olivo). Una botella negra sobre burdeos o navy se pierde.
+- **El fondo contrasta con la botella, y lo que cuenta es el color del vidrio**, no la cápsula ni la etiqueta. Vidrio negro, verde, café o ámbar es botella oscura y va sobre fondo claro (terracota o crema). Solo el vidrio transparente (rosados, blancos en vidrio claro) va sobre fondo oscuro (burdeos u olivo). Ejemplo: el L'Excessive tiene cápsula dorada, pero su vidrio ámbar se perdía sobre burdeos; sobre crema se ve bien.
 - **No repetir el mismo fondo en dos posts seguidos del feed.** Antes de programar, revisar el color del post anterior y del siguiente.
 - **Nada fuera de la paleta.** Los fondos viven en `lib/estilo.mjs` (`TEMAS` y `pageTema`); un color que no esté ahí no se usa. Sin negro, grafito ni colores tomados de la etiqueta.
 

@@ -1,6 +1,6 @@
 {
   "tema": "Vinos destacados de la semana del 30 nov al 5 dic 2026 — lo que ya rota en caja, sin descuento",
-  "estilo": "Primer uso de la paleta extendida (GUIA-ESTILO.md): olivo, terracota y burdeos con plantilla lib/estilo.mjs → pageTema",
+  "estilo": "Primer uso de la paleta extendida (GUIA-ESTILO.md): terracota y crema con plantilla lib/estilo.mjs (pageTema / pageCrema)",
   "criterio": "Supabase v612 (products, inventory_levels almacén v612 y pos_sales), consultado el 29 nov 2026. Del 22 al 28 nov: 9 tickets, 19 botellas, 10 de ellas vino mexicano; los 8 vinos destacados en noviembre no registraron venta en caja. Se eligieron vinos con rotación o un ángulo nuevo, con foto real y existencia contada en noviembre.",
   "descartadas": "Gómez Cruzado (Bloque 8, sábado 5), Lechuza (23 y 25 nov), Bogle, Hampton Water, Chapoutier, Ayala, Lassègue, Roseblood y Fleurie (destacados este mes); vinos con foto marcada para repetir; Cuna de Tierra (en remate).",
   "piezas": [
@@ -48,15 +48,15 @@
       "fecha": "2026-12-04",
       "type": "story",
       "filename": "disenos/story-lexcessive.jpg",
-      "fondo": "burdeos (botella dorada → fondo oscuro)",
+      "fondo": "crema (vidrio ámbar → fondo claro). Antes burdeos: la base de la botella se perdía; cambiado a pedido de Sabrina el 29 nov.",
       "publicacion": "Manual desde la app de Instagram, viernes ~9:00",
-      "sticker": "Ubicación «V612 Wine Boutique» o link → https://wa.me/526241599437, en el hueco burdeos bajo el texto",
+      "sticker": "Link → https://wa.me/526241599437 («Apártalo»), en el hueco crema bajo la botella",
       "botella": {
         "sku": "LEXCEBLANC",
         "nombre": "L'Excessive Blanc Infinite Sparkling 0.0% — Château d'Estoublon (con Carla Bruni), Provence",
         "existencia": "7 en almacén v612 (registro del 19 nov 2026): confirmar en tienda",
         "ventas_30_dias": 1,
-        "foto": "fotos/LEXCEBLANC-lexcessive-blanc.png — packshot oficial de estoublon.com (EXCESSIVE_BLANC.png), fondo transparente, recortado",
+        "foto": "fotos/LEXCEBLANC-lexcessive-blanc.png — packshot oficial de estoublon.com (EXCESSIVE_BLANC.png), fondo transparente, recortado. Se revisaron las otras imágenes oficiales del sitio (EXCESSIVE_BLANC_2.png y fotos de ambiente): el packshot es la más clara; el vidrio de las demás se ve más oscuro.",
         "ficha": "estoublon.com, «L’excessive White»: espumoso 0.0% (se evita la fermentación alcohólica); miel, lichi y agua de rosas; jazmín, mimosa y acacia; servir entre 4 y 6 °C. No es un vino desalcoholizado: no llamarlo «vino sin alcohol»."
       },
       "nota": "Mismo productor que el Roseblood de la story del 26 nov (otra línea). Aceptado por Sabrina al elegir la opción A."
