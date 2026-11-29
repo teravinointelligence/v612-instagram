@@ -35,10 +35,13 @@
         "ficha": "Tienda Bruma, producto «Ocho Mezcla»: 70% Cabernet Sauvignon, 30% Petite Sirah; 16 meses en 50% barrica nueva francesa de 500 l; enología Lulú Martínez; servicio 15–17 °C; mora azul, pimienta negra, arándanos secos, rosa fresca y violeta; maridaje borrego, mixiote, carnes rojas, estofados."
       },
       "etiqueta": "Confirmada en estante por Sabrina el 29 nov 2026: Ocho Reserva Mezcla (coincide con el packshot oficial).",
-      "catalogo": "La foto del catálogo V612 de este SKU (storage product-images/BRURESEMEZ.jpg) muestra la etiqueta «OCHO TINTO 2022»: es de otro vino y hay que cambiarla en el catálogo.",
+      "catalogo": "La foto del catálogo V612 de este SKU (storage product-images/BRURESEMEZ.jpg) muestra la etiqueta «OCHO TINTO 2022»: es de otro vino. Sabrina aprobó reemplazarla con el packshot oficial (29 nov). Pendiente: subirla desde el punto de venta (el bucket product-images solo acepta usuarios POS autenticados); versión 600×800 lista.",
       "nota_precio": "Bruma vende el Ocho Mezcla directo en $1,205 (mínimo 6 botellas); V612 lo tiene en $1,594. El post no menciona precio.",
       "caption": "El regalo mexicano 🍷 Bruma Ocho Reserva Mezcla\n\nDel Valle de Guadalupe, de la enóloga Lulú Martínez: 70% Cabernet Sauvignon y 30% Petite Sirah, con 16 meses en barrica francesa.\n\nEn nariz, mora azul, pimienta negra, arándano seco y violeta; en boca, amplio, con taninos firmes y un final fresco. Pídelo para borrego, mixiote o un estofado de diciembre. Sírvelo entre 15 y 17 °C.\n\nLo tenemos en la boutique y te lo envolvemos para regalo, con tarjeta escrita a mano.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n💬 WhatsApp 624 159 9437\n🛒 v612.mx\n\n#VinoMexicano #ValleDeGuadalupe #Bruma #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
-      "estado": "LISTO PARA PROGRAMAR: falta cargarlo en el publicador (ig_posts) para el jueves 3 dic, 7:00 Los Cabos"
+      "ig_post_id": "53d3f574-9adb-46d6-b006-c7ea50267e56",
+      "ig_media_asset_id": "650343c4-fe28-4e12-a4c0-c56268b89b98",
+      "imagen_publicada": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/1342b7fc4a1a33f17146854c565fb28126226163/destacados/publicado/post-bruma-ocho-2026-12-03.jpg",
+      "estado": "EN BORRADOR (draft) en el publicador: el jueves 3 a las 7:00 ya está la cita de Saint-Exupéry del Bloque 6 (ig_post 821c6df2). Falta que Sabrina elija nueva fecha; al decidir, cambiar scheduled_at y pasar a status «scheduled»."
     },
     {
       "fecha": "2026-12-04",
