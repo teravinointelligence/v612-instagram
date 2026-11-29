@@ -21,10 +21,10 @@
       "pendiente": "La foto trae el fondo del cajón de madera y va en tarjeta. Cambiarla por una versión recortada (rembg) o por una foto sobre fondo blanco liso cuando exista. Texto sin notas de cata: no hay ficha del productor."
     },
     {
-      "fecha": "2026-12-03",
+      "fecha": "2026-12-02",
       "type": "post",
       "filename": "disenos/post-bruma-ocho.jpg",
-      "fondo": "terracota (botella negra → fondo claro). Post anterior en el feed: «Diciembre llega rápido» (navy, 1 dic); siguiente: Gómez Cruzado (5 dic).",
+      "fondo": "terracota (botella negra → fondo claro). Feed: 1 dic «Diciembre llega rápido» → 2 dic Bruma → 3 dic cita de Saint-Exupéry (Bloque 6) → 5 dic Gómez Cruzado.",
       "hora": "7:00 Los Cabos",
       "botella": {
         "sku": "BRURESEMEZ",
@@ -41,7 +41,7 @@
       "ig_post_id": "53d3f574-9adb-46d6-b006-c7ea50267e56",
       "ig_media_asset_id": "650343c4-fe28-4e12-a4c0-c56268b89b98",
       "imagen_publicada": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/1342b7fc4a1a33f17146854c565fb28126226163/destacados/publicado/post-bruma-ocho-2026-12-03.jpg",
-      "estado": "EN BORRADOR (draft) en el publicador: el jueves 3 a las 7:00 ya está la cita de Saint-Exupéry del Bloque 6 (ig_post 821c6df2). Falta que Sabrina elija nueva fecha; al decidir, cambiar scheduled_at y pasar a status «scheduled»."
+      "estado": "PROGRAMADO en el publicador: miércoles 2 dic 2026, 7:00 Los Cabos (14:00 UTC). Se movió del jueves 3 porque ese horario ya era de la cita del Bloque 6; aprobado por Sabrina el 29 nov. El nombre del archivo publicado conserva «2026-12-03» porque la URL está fijada al commit."
     },
     {
       "fecha": "2026-12-04",

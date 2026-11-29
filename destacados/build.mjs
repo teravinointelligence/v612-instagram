@@ -1,7 +1,7 @@
 // Vinos destacados de la semana del 30 nov al 5 dic 2026 — primer uso de la paleta extendida (GUIA-ESTILO.md).
 // Selección: lo que ya rota en caja (Supabase v612, pos_sales, 30 días) con existencia en almacén v612.
 //   Lun 30 · story  · Ensenadette Sangiovese (565ENSETIN) · olivo
-//   Jue 3  · post   · Bruma Ocho Reserva Mezcla (BRURESEMEZ) · terracota (botella negra → fondo claro)
+//   Mié 2  · post   · Bruma Ocho Reserva Mezcla (BRURESEMEZ) · terracota (botella negra → fondo claro)
 //   Vie 4  · story  · L'Excessive Blanc 0.0% (LEXCEBLANC) · burdeos (botella dorada → fondo oscuro)
 // Fotos (destacados/fotos):
 //   Bruma: packshot oficial de la tienda de Bruma (Ocho_Reserva_Frente.png), fondo transparente, recortado.
@@ -40,7 +40,7 @@ const ense = pageTema(S, 'olivo', 'mid', `
     <div class="foot" style="flex-direction:column;align-items:center;gap:6px"><b>${TIENDA.horario}</b><span>${TIENDA.direccion}</span></div>
     <div style="height:110px"></div>`);
 
-// Jue 3 · Post · Bruma Ocho Reserva Mezcla (terracota).
+// Mié 2 · Post · Bruma Ocho Reserva Mezcla (terracota).
 const bruma = pageTema(P, 'terracota', '', `
     ${lockTema('terracota')}
     <div style="height:34px"></div>
