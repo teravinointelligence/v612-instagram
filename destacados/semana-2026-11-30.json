@@ -1,0 +1,64 @@
+{
+  "tema": "Vinos destacados de la semana del 30 nov al 5 dic 2026 — lo que ya rota en caja, sin descuento",
+  "estilo": "Primer uso de la paleta extendida (GUIA-ESTILO.md): olivo, terracota y burdeos con plantilla lib/estilo.mjs → pageTema",
+  "criterio": "Supabase v612 (products, inventory_levels almacén v612 y pos_sales), consultado el 29 nov 2026. Del 22 al 28 nov: 9 tickets, 19 botellas, 10 de ellas vino mexicano; los 8 vinos destacados en noviembre no registraron venta en caja. Se eligieron vinos con rotación o un ángulo nuevo, con foto real y existencia contada en noviembre.",
+  "descartadas": "Gómez Cruzado (Bloque 8, sábado 5), Lechuza (23 y 25 nov), Bogle, Hampton Water, Chapoutier, Ayala, Lassègue, Roseblood y Fleurie (destacados este mes); vinos con foto marcada para repetir; Cuna de Tierra (en remate).",
+  "piezas": [
+    {
+      "fecha": "2026-11-30",
+      "type": "story",
+      "filename": "disenos/story-ensenadette.jpg",
+      "fondo": "olivo",
+      "publicacion": "Manual desde la app de Instagram, lunes ~9:00",
+      "sticker": "Link → https://wa.me/526241599437 («Apártalo»), en el hueco olivo entre el texto y el horario",
+      "botella": {
+        "sku": "565ENSETIN",
+        "nombre": "Ensenadette Tinto Sangiovese — Vinícola Discográfica (Alberto Rubio), Valle de Guadalupe",
+        "existencia": "6 en almacén v612 (registro del 27 nov 2026)",
+        "ventas_30_dias": 2,
+        "foto": "fotos/565ENSETIN-ensenadette-catalogo.jpg — foto propia del catálogo V612 (storage product-images/565ENSETIN.jpg). Discográfica no tiene sitio ni packshot oficial; su importador (lacompetenciaimports.com) tampoco tiene foto de este vino."
+      },
+      "pendiente": "La foto trae el fondo del cajón de madera y va en tarjeta. Cambiarla por una versión recortada (rembg) o por una foto sobre fondo blanco liso cuando exista. Texto sin notas de cata: no hay ficha del productor."
+    },
+    {
+      "fecha": "2026-12-02",
+      "type": "post",
+      "filename": "disenos/post-bruma-ocho.jpg",
+      "fondo": "terracota (botella negra → fondo claro). Feed: 1 dic «Diciembre llega rápido» → 2 dic Bruma → 3 dic cita de Saint-Exupéry (Bloque 6) → 5 dic Gómez Cruzado.",
+      "hora": "7:00 Los Cabos",
+      "botella": {
+        "sku": "BRURESEMEZ",
+        "nombre": "Bruma Ocho Reserva Mezcla — Bruma, Valle de Guadalupe",
+        "existencia": "4 en almacén v612 (registro del 29 nov 2026)",
+        "ventas_30_dias": 2,
+        "foto": "fotos/BRURESEMEZ-bruma-ocho-reserva-mezcla.png — packshot oficial de la tienda en línea de Bruma (Ocho_Reserva_Frente.png), fondo transparente, recortado",
+        "ficha": "Tienda Bruma, producto «Ocho Mezcla»: 70% Cabernet Sauvignon, 30% Petite Sirah; 16 meses en 50% barrica nueva francesa de 500 l; enología Lulú Martínez; servicio 15–17 °C; mora azul, pimienta negra, arándanos secos, rosa fresca y violeta; maridaje borrego, mixiote, carnes rojas, estofados."
+      },
+      "etiqueta": "Confirmada en estante por Sabrina el 29 nov 2026: Ocho Reserva Mezcla (coincide con el packshot oficial).",
+      "catalogo": "La foto del catálogo V612 de este SKU (storage product-images/BRURESEMEZ.jpg) muestra la etiqueta «OCHO TINTO 2022»: es de otro vino. Sabrina aprobó reemplazarla con el packshot oficial (29 nov). Pendiente: subirla desde el punto de venta (el bucket product-images solo acepta usuarios POS autenticados); versión 600×800 lista.",
+      "nota_precio": "Bruma vende el Ocho Mezcla directo en $1,205 (mínimo 6 botellas); V612 lo tiene en $1,594. El post no menciona precio.",
+      "caption": "El regalo mexicano 🍷 Bruma Ocho Reserva Mezcla\n\nDel Valle de Guadalupe, de la enóloga Lulú Martínez: 70% Cabernet Sauvignon y 30% Petite Sirah, con 16 meses en barrica francesa.\n\nEn nariz, mora azul, pimienta negra, arándano seco y violeta; en boca, amplio, con taninos firmes y un final fresco. Pídelo para borrego, mixiote o un estofado de diciembre. Sírvelo entre 15 y 17 °C.\n\nLo tenemos en la boutique y te lo envolvemos para regalo, con tarjeta escrita a mano.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n💬 WhatsApp 624 159 9437\n🛒 v612.mx\n\n#VinoMexicano #ValleDeGuadalupe #Bruma #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
+      "ig_post_id": "53d3f574-9adb-46d6-b006-c7ea50267e56",
+      "ig_media_asset_id": "650343c4-fe28-4e12-a4c0-c56268b89b98",
+      "imagen_publicada": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/1342b7fc4a1a33f17146854c565fb28126226163/destacados/publicado/post-bruma-ocho-2026-12-03.jpg",
+      "estado": "PROGRAMADO en el publicador: miércoles 2 dic 2026, 7:00 Los Cabos (14:00 UTC). Se movió del jueves 3 porque ese horario ya era de la cita del Bloque 6; aprobado por Sabrina el 29 nov. El nombre del archivo publicado conserva «2026-12-03» porque la URL está fijada al commit."
+    },
+    {
+      "fecha": "2026-12-04",
+      "type": "story",
+      "filename": "disenos/story-lexcessive.jpg",
+      "fondo": "burdeos (botella dorada → fondo oscuro)",
+      "publicacion": "Manual desde la app de Instagram, viernes ~9:00",
+      "sticker": "Ubicación «V612 Wine Boutique» o link → https://wa.me/526241599437, en el hueco burdeos bajo el texto",
+      "botella": {
+        "sku": "LEXCEBLANC",
+        "nombre": "L'Excessive Blanc Infinite Sparkling 0.0% — Château d'Estoublon (con Carla Bruni), Provence",
+        "existencia": "7 en almacén v612 (registro del 19 nov 2026): confirmar en tienda",
+        "ventas_30_dias": 1,
+        "foto": "fotos/LEXCEBLANC-lexcessive-blanc.png — packshot oficial de estoublon.com (EXCESSIVE_BLANC.png), fondo transparente, recortado",
+        "ficha": "estoublon.com, «L’excessive White»: espumoso 0.0% (se evita la fermentación alcohólica); miel, lichi y agua de rosas; jazmín, mimosa y acacia; servir entre 4 y 6 °C. No es un vino desalcoholizado: no llamarlo «vino sin alcohol»."
+      },
+      "nota": "Mismo productor que el Roseblood de la story del 26 nov (otra línea). Aceptado por Sabrina al elegir la opción A."
+    }
+  ]
+}

@@ -34,6 +34,24 @@ Problemas concretos encontrados:
 
 Son los colores del logo. Sin negro puro, sin navy más oscuro que el corporativo, sin otros colores de acento.
 
+**Paleta extendida (desde el 29 nov 2026)**
+
+Para que la cuadrícula no se vea plana, los posts de producto pueden usar tres fondos más. Logo, tipografía, esquinas doradas y composición no cambian: solo el fondo.
+
+| Fondo | Base | Texto | Acento | Para |
+|---|---|---|---|---|
+| Navy | `#1A2954` | Marfil `#F4ECD8` | Dorado `#C9A24C` | Avisos, horarios y servicios (la voz de la casa) |
+| Crema | `#F8F3E6` | Navy | Dorado oscuro `#A8843A` | Guías y fichas con varias botellas |
+| Burdeos | `#5B1E2D` | Marfil | Dorado claro `#D4AE5E` | Producto: botellas doradas o claras (espumosos, blancos) |
+| Olivo | `#3D4A36` | Marfil | Dorado claro `#D4AE5E` | Producto: botellas claras, vino mexicano, temas de campo y mesa |
+| Terracota claro | `#E9D3BF` | Café `#5B2A1C` | Siena `#A0522D` | Producto: botellas oscuras (tintos de vidrio negro) |
+
+Reglas:
+
+- **El fondo contrasta con la botella.** Botella oscura sobre fondo claro (terracota); botella dorada o clara sobre fondo oscuro (burdeos u olivo). Una botella negra sobre burdeos o navy se pierde.
+- **No repetir el mismo fondo en dos posts seguidos del feed.** Antes de programar, revisar el color del post anterior y del siguiente.
+- **Nada fuera de la paleta.** Los fondos viven en `lib/estilo.mjs` (`TEMAS` y `pageTema`); un color que no esté ahí no se usa. Sin negro, grafito ni colores tomados de la etiqueta.
+
 **Tipografía**
 
 - Titulares: Cormorant Garamond 500, mayúsculas y minúsculas, con punto final. La segunda línea va en cursiva dorada («La espera también / *se cata.*»).
@@ -60,3 +78,5 @@ Son los colores del logo. Sin negro puro, sin navy más oscuro que el corporativ
 ## Plantillas
 
 `bloque5/build.mjs` (feed y stories) y `bloque5/reel.mjs` (overlays de Reel) ya implementan estas reglas y sirven de base para bloques nuevos.
+
+`lib/estilo.mjs` es la plantilla común desde el Bloque 6: `page` (navy), `pageCrema` (crema) y `pageTema(tamaño, 'burdeos' | 'olivo' | 'terracota', …)` con `lockTema` y `ruleTema` para la paleta extendida. Primer uso: `destacados/build.mjs`.
