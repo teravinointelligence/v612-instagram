@@ -17,7 +17,7 @@ Cada bloque cubre ~12 publicaciones (2 semanas) con un tema editorial.
 | Bloque 7 | Nov 21–Dic 1, 2026 | Regala vino: posadas y regalos corporativos |
 | Bloque 8 | Dic 5–12, 2026 | Contando historias: Gómez Cruzado |
 
-Fuera de bloque: `efemerides/` (fechas del vino), `avisos/` (cierres y horarios) y `promos/` (promociones de un día en tienda, p. ej. «El vino del día»).
+Fuera de bloque: `efemerides/` (fechas del vino), `avisos/` (cierres y horarios), `promos/` (promociones de un día en tienda, p. ej. «El vino del día») y `destacados/` (vinos destacados de la semana, sin descuento).
 
 ## Cómo seedear un bloque
 
@@ -36,7 +36,7 @@ node --env-file=.env.local scripts/seed-instagram.mjs \
 
 ## Reglas editoriales
 
-- Diseño: seguir `GUIA-ESTILO.md` (navy + dorado, Cormorant Garamond, sin Bebas)
+- Diseño: seguir `GUIA-ESTILO.md` (navy + dorado, Cormorant Garamond, sin Bebas; para producto, paleta extendida burdeos / olivo / terracota)
 
 - **Nunca** usar imágenes de botellas generadas por IA — solo fotos reales del portafolio
 - No repetir marcas entre bloques consecutivos

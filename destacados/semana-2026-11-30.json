@@ -1,0 +1,60 @@
+{
+  "tema": "Vinos destacados de la semana del 30 nov al 5 dic 2026 — lo que ya rota en caja, sin descuento",
+  "estilo": "Primer uso de la paleta extendida (GUIA-ESTILO.md): olivo, terracota y burdeos con plantilla lib/estilo.mjs → pageTema",
+  "criterio": "Supabase v612 (products, inventory_levels almacén v612 y pos_sales), consultado el 29 nov 2026. Del 22 al 28 nov: 9 tickets, 19 botellas, 10 de ellas vino mexicano; los 8 vinos destacados en noviembre no registraron venta en caja. Se eligieron vinos con rotación o un ángulo nuevo, con foto real y existencia contada en noviembre.",
+  "descartadas": "Gómez Cruzado (Bloque 8, sábado 5), Lechuza (23 y 25 nov), Bogle, Hampton Water, Chapoutier, Ayala, Lassègue, Roseblood y Fleurie (destacados este mes); vinos con foto marcada para repetir; Cuna de Tierra (en remate).",
+  "piezas": [
+    {
+      "fecha": "2026-11-30",
+      "type": "story",
+      "filename": "disenos/story-ensenadette.jpg",
+      "fondo": "olivo",
+      "publicacion": "Manual desde la app de Instagram, lunes ~9:00",
+      "sticker": "Link → https://wa.me/526241599437 («Apártalo»), en el hueco olivo entre el texto y el horario",
+      "botella": {
+        "sku": "565ENSETIN",
+        "nombre": "Ensenadette Tinto Sangiovese — Vinícola Discográfica (Alberto Rubio), Valle de Guadalupe",
+        "existencia": "6 en almacén v612 (registro del 27 nov 2026)",
+        "ventas_30_dias": 2,
+        "foto": "fotos/565ENSETIN-ensenadette-catalogo.jpg — foto propia del catálogo V612 (storage product-images/565ENSETIN.jpg). Discográfica no tiene sitio ni packshot oficial; su importador (lacompetenciaimports.com) tampoco tiene foto de este vino."
+      },
+      "pendiente": "La foto trae el fondo del cajón de madera y va en tarjeta. Cambiarla por una versión recortada (rembg) o por una foto sobre fondo blanco liso cuando exista. Texto sin notas de cata: no hay ficha del productor."
+    },
+    {
+      "fecha": "2026-12-03",
+      "type": "post",
+      "filename": "disenos/post-bruma-ocho.jpg",
+      "fondo": "terracota (botella negra → fondo claro). Post anterior en el feed: «Diciembre llega rápido» (navy, 1 dic); siguiente: Gómez Cruzado (5 dic).",
+      "hora": "7:00 Los Cabos",
+      "botella": {
+        "sku": "BRURESEMEZ",
+        "nombre": "Bruma Ocho Reserva Mezcla — Bruma, Valle de Guadalupe",
+        "existencia": "4 en almacén v612 (registro del 29 nov 2026)",
+        "ventas_30_dias": 2,
+        "foto": "fotos/BRURESEMEZ-bruma-ocho-reserva-mezcla.png — packshot oficial de la tienda en línea de Bruma (Ocho_Reserva_Frente.png), fondo transparente, recortado",
+        "ficha": "Tienda Bruma, producto «Ocho Mezcla»: 70% Cabernet Sauvignon, 30% Petite Sirah; 16 meses en 50% barrica nueva francesa de 500 l; enología Lulú Martínez; servicio 15–17 °C; mora azul, pimienta negra, arándanos secos, rosa fresca y violeta; maridaje borrego, mixiote, carnes rojas, estofados."
+      },
+      "bloqueante": "La foto del catálogo V612 de este SKU muestra la etiqueta «OCHO TINTO 2022», no «OCHO RESERVA MEZCLA». Confirmar en estante cuál hay antes de programar. Si es Ocho Tinto: cambiar foto, nombre y ficha, y corregir el nombre del producto en el catálogo.",
+      "nota_precio": "Bruma vende el Ocho Mezcla directo en $1,205 (mínimo 6 botellas); V612 lo tiene en $1,594. El post no menciona precio.",
+      "caption": "El regalo mexicano 🍷 Bruma Ocho Reserva Mezcla\n\nDel Valle de Guadalupe, de la enóloga Lulú Martínez: 70% Cabernet Sauvignon y 30% Petite Sirah, con 16 meses en barrica francesa.\n\nEn nariz, mora azul, pimienta negra, arándano seco y violeta; en boca, amplio, con taninos firmes y un final fresco. Pídelo para borrego, mixiote o un estofado de diciembre. Sírvelo entre 15 y 17 °C.\n\nLo tenemos en la boutique y te lo envolvemos para regalo, con tarjeta escrita a mano.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n💬 WhatsApp 624 159 9437\n🛒 v612.mx\n\n#VinoMexicano #ValleDeGuadalupe #Bruma #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
+      "estado": "PENDIENTE: confirmar etiqueta en estante y luego seedear en el publicador (v612-web, scripts/seed-instagram.mjs)"
+    },
+    {
+      "fecha": "2026-12-04",
+      "type": "story",
+      "filename": "disenos/story-lexcessive.jpg",
+      "fondo": "burdeos (botella dorada → fondo oscuro)",
+      "publicacion": "Manual desde la app de Instagram, viernes ~9:00",
+      "sticker": "Ubicación «V612 Wine Boutique» o link → https://wa.me/526241599437, en el hueco burdeos bajo el texto",
+      "botella": {
+        "sku": "LEXCEBLANC",
+        "nombre": "L'Excessive Blanc Infinite Sparkling 0.0% — Château d'Estoublon (con Carla Bruni), Provence",
+        "existencia": "7 en almacén v612 (registro del 19 nov 2026): confirmar en tienda",
+        "ventas_30_dias": 1,
+        "foto": "fotos/LEXCEBLANC-lexcessive-blanc.png — packshot oficial de estoublon.com (EXCESSIVE_BLANC.png), fondo transparente, recortado",
+        "ficha": "estoublon.com, «L’excessive White»: espumoso 0.0% (se evita la fermentación alcohólica); miel, lichi y agua de rosas; jazmín, mimosa y acacia; servir entre 4 y 6 °C. No es un vino desalcoholizado: no llamarlo «vino sin alcohol»."
+      },
+      "nota": "Mismo productor que el Roseblood de la story del 26 nov (otra línea). Aceptado por Sabrina al elegir la opción A."
+    }
+  ]
+}
