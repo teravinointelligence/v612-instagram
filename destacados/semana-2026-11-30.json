@@ -8,17 +8,17 @@
       "fecha": "2026-11-30",
       "type": "story",
       "filename": "disenos/story-ensenadette.jpg",
-      "fondo": "olivo",
+      "fondo": "terracota (botella oscura → fondo claro; antes olivo, cuando la foto iba en tarjeta)",
       "publicacion": "Manual desde la app de Instagram, lunes ~9:00",
-      "sticker": "Link → https://wa.me/526241599437 («Apártalo»), en el hueco olivo entre el texto y el horario",
+      "sticker": "Link → https://wa.me/526241599437 («Apártalo»), en el hueco terracota entre el texto y el horario",
       "botella": {
         "sku": "565ENSETIN",
         "nombre": "Ensenadette Tinto Sangiovese — Vinícola Discográfica (Alberto Rubio), Valle de Guadalupe",
         "existencia": "6 en almacén v612 (registro del 27 nov 2026)",
         "ventas_30_dias": 2,
-        "foto": "fotos/565ENSETIN-ensenadette-catalogo.jpg — foto propia del catálogo V612 (storage product-images/565ENSETIN.jpg). Discográfica no tiene sitio ni packshot oficial; su importador (lacompetenciaimports.com) tampoco tiene foto de este vino."
+        "foto": "fotos/565ENSETIN-ensenadette.png — foto propia del catálogo V612 (storage product-images/565ENSETIN.jpg) con el fondo recortado (rembg, isnet-general-use, 29 nov 2026); original en fotos/565ENSETIN-ensenadette-catalogo.jpg. Discográfica no tiene sitio ni packshot oficial; su importador (lacompetenciaimports.com) tampoco tiene foto de este vino."
       },
-      "pendiente": "La foto trae el fondo del cajón de madera y va en tarjeta. Cambiarla por una versión recortada (rembg) o por una foto sobre fondo blanco liso cuando exista. Texto sin notas de cata: no hay ficha del productor."
+      "pendiente": "Texto sin notas de cata: no hay ficha del productor."
     },
     {
       "fecha": "2026-12-02",
