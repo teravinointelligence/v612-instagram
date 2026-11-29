@@ -41,10 +41,10 @@ Para que la cuadrícula no se vea plana, los posts de producto pueden usar tres 
 | Fondo | Base | Texto | Acento | Para |
 |---|---|---|---|---|
 | Navy | `#1A2954` | Marfil `#F4ECD8` | Dorado `#C9A24C` | Avisos, horarios y servicios (la voz de la casa) |
-| Crema | `#F8F3E6` | Navy | Dorado oscuro `#A8843A` | Guías y fichas con varias botellas |
+| Crema | `#F8F3E6` | Navy | Dorado oscuro `#A8843A` | Guías, fichas con varias botellas y producto de vidrio oscuro (alterna con terracota) |
 | Burdeos | `#5B1E2D` | Marfil | Dorado claro `#D4AE5E` | Producto: botellas de vidrio transparente (rosados, blancos en vidrio claro) |
 | Olivo | `#3D4A36` | Marfil | Dorado claro `#D4AE5E` | Producto: botellas de vidrio transparente, vino mexicano, temas de campo y mesa |
-| Terracota claro | `#E9D3BF` | Café `#5B2A1C` | Siena `#A0522D` | Producto: botellas oscuras (tintos de vidrio negro) |
+| Terracota claro | `#E9D3BF` | Café `#5B2A1C` | Siena `#A0522D` | Producto: botellas de vidrio oscuro (negro, verde, café o ámbar) |
 
 Reglas:
 
