@@ -1,13 +1,13 @@
 // Vinos destacados de la semana del 30 nov al 5 dic 2026 — primer uso de la paleta extendida (GUIA-ESTILO.md).
 // Selección: lo que ya rota en caja (Supabase v612, pos_sales, 30 días) con existencia en almacén v612.
-//   Lun 30 · story  · Ensenadette Sangiovese (565ENSETIN) · olivo
+//   Lun 30 · story  · Ensenadette Sangiovese (565ENSETIN) · terracota (botella oscura → fondo claro)
 //   Mié 2  · post   · Bruma Ocho Reserva Mezcla (BRURESEMEZ) · terracota (botella negra → fondo claro)
 //   Vie 4  · story  · L'Excessive Blanc 0.0% (LEXCEBLANC) · burdeos (botella dorada → fondo oscuro)
 // Fotos (destacados/fotos):
 //   Bruma: packshot oficial de la tienda de Bruma (Ocho_Reserva_Frente.png), fondo transparente, recortado.
 //   L'Excessive: packshot oficial de estoublon.com (EXCESSIVE_BLANC.png), fondo transparente, recortado.
 //   Ensenadette: Discográfica no tiene sitio ni packshot; foto del catálogo V612 (storage product-images/565ENSETIN.jpg)
-//   en tarjeta, porque trae el fondo del cajón de madera. Cambiarla por la versión recortada cuando exista.
+//   con el fondo recortado (rembg, isnet-general-use) → 565ENSETIN-ensenadette.png. El original queda como *-catalogo.jpg.
 // Textos: Bruma y L'Excessive según las fichas oficiales; Ensenadette sin notas de cata (no hay ficha del productor).
 // Uso: node destacados/build.mjs → destacados/disenos/*.jpg
 import { fileURLToPath } from 'node:url';
@@ -22,23 +22,26 @@ const sombra = 'filter:drop-shadow(0 20px 24px rgba(0,0,0,.3))';
 const filas = (xs, fs = 30) => `<div class="tbl">${xs.map(([k, v]) =>
   `<div class="tr" style="padding:18px 0"><span class="k" style="font-size:17px">${k}</span><span class="v" style="font-size:${fs}px">${v}</span></div>`).join('')}</div>`;
 
-// Lun 30 · Story · Ensenadette (olivo). Hueco libre para el sticker de link a WhatsApp («Apártalo»).
-const ense = pageTema(S, 'olivo', 'mid', `
-    <div style="height:60px"></div>${lockTema('olivo')}
-    <div style="height:34px"></div>
+// Lun 30 · Story · Ensenadette (terracota: botella oscura → fondo claro). Hueco libre para el sticker de link a WhatsApp («Apártalo»).
+// Es el vino del día del lunes: se cata en la boutique con Coravin (confirmado por Sabrina el 29 nov).
+// La foto recortada mide 165×650 px: se usa a 720 px de alto (×1.1) para no perder nitidez.
+const ense = pageTema(S, 'terracota', 'mid', `
+    <div style="height:90px"></div>${lockTema('terracota')}
+    <div style="height:44px"></div>
     <div class="eyebrow">Para el intercambio</div>
-    <div class="h" style="font-size:96px;margin-top:20px">Ensenadette<i>Sangiovese.</i></div>
-    <div class="q" style="margin-top:12px;font-size:32px">Discográfica · Valle de Guadalupe</div>
-    <div style="height:34px"></div>
-    <div style="padding:14px;background:#F4ECD8;box-shadow:0 24px 44px rgba(0,0,0,.32);transform:rotate(-1.5deg)">
-      <img src="${foto('565ENSETIN-ensenadette-catalogo.jpg', 'jpeg')}" style="width:400px;display:block">
+    <div style="display:flex;gap:56px;align-items:center;margin-top:44px;text-align:left">
+      <img src="${foto('565ENSETIN-ensenadette.png')}" style="height:720px;margin-left:30px;${sombra}">
+      <div style="width:430px">
+        <div class="h" style="font-size:80px">Ensenadette<i>Sangiovese.</i></div>
+        <div class="q" style="margin-top:16px;font-size:29px">Discográfica · Valle de Guadalupe</div>
+        <div style="height:30px"></div>${ruleTema('terracota')}<div style="height:30px"></div>
+        <div class="p" style="font-size:34px">Un tinto mexicano para llevar a la posada.</div>
+        <div class="h" style="font-size:46px;margin-top:30px;line-height:1.12"><em>Hoy lo catamos<br>en la boutique.</em></div>
+      </div>
     </div>
-    <div style="height:38px"></div>
-    <div class="p" style="font-size:36px">Un tinto mexicano para<br>llevar a la posada.</div>
     <div class="grow"></div>
-    <div style="height:150px"></div>
     <div class="foot" style="flex-direction:column;align-items:center;gap:6px"><b>${TIENDA.horario}</b><span>${TIENDA.direccion}</span></div>
-    <div style="height:110px"></div>`);
+    <div style="height:230px"></div>`);
 
 // Mié 2 · Post · Bruma Ocho Reserva Mezcla (terracota).
 const bruma = pageTema(P, 'terracota', '', `
