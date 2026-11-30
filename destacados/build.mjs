@@ -2,7 +2,7 @@
 // Selección: lo que ya rota en caja (Supabase v612, pos_sales, 30 días) con existencia en almacén v612.
 //   Lun 30 · story  · Ensenadette Sangiovese (565ENSETIN) · terracota (botella oscura → fondo claro)
 //   Mié 2  · post   · Bruma Ocho Reserva Mezcla (BRURESEMEZ) · terracota (botella negra → fondo claro)
-//   Vie 4  · story  · L'Excessive Blanc 0.0% (LEXCEBLANC) · burdeos (botella dorada → fondo oscuro)
+//   Vie 4  · story  · L'Excessive Blanc 0.0% (LEXCEBLANC) · crema (vidrio ámbar → fondo claro)
 // Fotos (destacados/fotos):
 //   Bruma: packshot oficial de la tienda de Bruma (Ocho_Reserva_Frente.png), fondo transparente, recortado.
 //   L'Excessive: packshot oficial de estoublon.com (EXCESSIVE_BLANC.png), fondo transparente, recortado.
@@ -13,7 +13,7 @@
 import { fileURLToPath } from 'node:url';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
-import { P, S, TIENDA, pageTema, lockTema, ruleTema, render } from '../lib/estilo.mjs';
+import { P, S, TIENDA, pageTema, lockTema, ruleTema, pageCrema, lockCrema, rule, render } from '../lib/estilo.mjs';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(DIR, 'disenos');
@@ -61,17 +61,18 @@ const bruma = pageTema(P, 'terracota', '', `
     </div>
     <div class="foot"><span>Lo envolvemos para regalo</span><b>Centro, La Paz</b></div>`);
 
-// Vie 4 · Story · L'Excessive Blanc 0.0% (burdeos). Hueco libre para el sticker de ubicación o link.
-const lexc = pageTema(S, 'burdeos', 'mid', `
-    <div style="height:90px"></div>${lockTema('burdeos')}
+// Vie 4 · Story · L'Excessive Blanc 0.0% (crema). Hueco libre para el sticker de ubicación o link.
+// Vidrio ámbar: cuenta como botella oscura (sobre burdeos la base se perdía) → fondo claro, como dice la guía.
+const lexc = pageCrema(S, 'mid', `
+    <div style="height:90px"></div>${lockCrema}
     <div style="height:44px"></div>
     <div class="eyebrow">Para quien maneja</div>
     <div style="display:flex;gap:44px;align-items:center;margin-top:40px;text-align:left">
-      <img src="${foto('LEXCEBLANC-lexcessive-blanc.png')}" style="height:820px;${sombra}">
+      <img src="${foto('LEXCEBLANC-lexcessive-blanc.png')}" style="height:820px;filter:drop-shadow(0 20px 24px rgba(26,41,84,.22))">
       <div style="width:420px">
         <div class="h" style="font-size:80px">L’Excessive<i>0.0% alcohol.</i></div>
         <div class="q" style="margin-top:16px;font-size:29px">Château d’Estoublon · Provence</div>
-        <div style="height:30px"></div>${ruleTema('burdeos')}<div style="height:30px"></div>
+        <div style="height:30px"></div>${rule}<div style="height:30px"></div>
         <div class="p" style="font-size:34px">Burbuja fina con notas de miel, lichi y agua de rosas.</div>
         <div class="p" style="font-size:34px;margin-top:22px">Para brindar en la posada y manejar de regreso.</div>
       </div>
