@@ -10,7 +10,7 @@
       "filename": "disenos/story-ensenadette.jpg",
       "fondo": "terracota (botella oscura → fondo claro; antes olivo, cuando la foto iba en tarjeta)",
       "publicacion": "Manual desde la app de Instagram, lunes ~9:00",
-      "sticker": "Link → https://wa.me/526241599437 («Apártalo»), en el hueco terracota entre el texto y el horario",
+      "sticker": "Si se sube a mano: link a WhatsApp con el texto «Apártalo» (el número no se ve en la pieza). Confirmar con Sabrina si quiere conservar el link a su WhatsApp.",
       "botella": {
         "sku": "565ENSETIN",
         "nombre": "Ensenadette Tinto Sangiovese — Vinícola Discográfica (Alberto Rubio), Valle de Guadalupe",
@@ -20,10 +20,9 @@
       },
       "pendiente": "Texto sin notas de cata: no hay ficha del productor.",
       "vino_del_dia": "Sí: el Ensenadette es el vino del día del lunes 30 y se cata en la boutique con Coravin (confirmado por Sabrina el 29 nov). La story lo dice: «Hoy lo catamos en la boutique».",
-      "estado": "PUBLICADA el lunes 30 nov 2026 a las 11:34 Los Cabos (18:34 UTC), por la API de Instagram desde Supabase (pg_net, con el token del publicador; el token no salió de la base). Se publicó tarde porque no se subió a mano a las 9:00.",
+      "estado": "PUBLICADA el 30 nov a las 11:34 por la API (pg_net, token del publicador) con el WhatsApp escrito; Sabrina pidió quitar el número. La API no permite borrar (error #10, permisos): hay que borrarla desde la app. Lista para republicar sin número: publicado/story-ensenadette-2026-11-30-v2.jpg.",
       "publicada": {
-        "archivo": "publicado/story-ensenadette-2026-11-30.jpg (variante «api»: sin sticker, con «Apártalo por WhatsApp · 624 159 9437» escrito en el hueco)",
-        "image_url": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/80183ef60dc4c06b28a74674db37862a40e9a334/destacados/publicado/story-ensenadette-2026-11-30.jpg",
+        "archivo": "Versión con número retirada del repo a pedido de Sabrina. Reemplazo sin número: publicado/story-ensenadette-2026-11-30-v2.jpg",
         "ig_container_id": "18122990918098790",
         "ig_media_id": "18158581186535014",
         "ig_permalink": "https://www.instagram.com/stories/v612wineboutique/4041997165446259029",
@@ -31,7 +30,7 @@
           "67181be4-359b-4882-8d02-102972d0f117",
           "d29fd435-b4d7-4cf5-a2b8-0206e2675bfe"
         ],
-        "nota": "La API de Instagram no permite stickers de link en stories. No se registró en ig_posts porque el publicador no maneja el tipo «story»."
+        "nota": "La API de Instagram no permite stickers de link en stories ni borrar media con este token. No se registró en ig_posts porque el publicador no maneja el tipo «story»."
       }
     },
     {
@@ -51,11 +50,12 @@
       "etiqueta": "Confirmada en estante por Sabrina el 29 nov 2026: Ocho Reserva Mezcla (coincide con el packshot oficial).",
       "catalogo": "La foto del catálogo V612 de este SKU (storage product-images/BRURESEMEZ.jpg) muestra la etiqueta «OCHO TINTO 2022»: es de otro vino. Sabrina aprobó reemplazarla con el packshot oficial (29 nov). Pendiente: subirla desde el punto de venta (el bucket product-images solo acepta usuarios POS autenticados); versión 600×800 lista.",
       "nota_precio": "Bruma vende el Ocho Mezcla directo en $1,205 (mínimo 6 botellas); V612 lo tiene en $1,594. El post no menciona precio.",
-      "caption": "El regalo mexicano 🍷 Bruma Ocho Reserva Mezcla\n\nDel Valle de Guadalupe, de la enóloga Lulú Martínez: 70% Cabernet Sauvignon y 30% Petite Sirah, con 16 meses en barrica francesa.\n\nEn nariz, mora azul, pimienta negra, arándano seco y violeta; en boca, amplio, con taninos firmes y un final fresco. Pídelo para borrego, mixiote o un estofado de diciembre. Sírvelo entre 15 y 17 °C.\n\nLo tenemos en la boutique y te lo envolvemos para regalo, con tarjeta escrita a mano.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n💬 WhatsApp 624 159 9437\n🛒 v612.mx\n\n#VinoMexicano #ValleDeGuadalupe #Bruma #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
+      "caption": "El regalo mexicano 🍷 Bruma Ocho Reserva Mezcla\n\nDel Valle de Guadalupe, de la enóloga Lulú Martínez: 70% Cabernet Sauvignon y 30% Petite Sirah, con 16 meses en barrica francesa.\n\nEn nariz, mora azul, pimienta negra, arándano seco y violeta; en boca, amplio, con taninos firmes y un final fresco. Pídelo para borrego, mixiote o un estofado de diciembre. Sírvelo entre 15 y 17 °C.\n\nLo tenemos en la boutique y te lo envolvemos para regalo, con tarjeta escrita a mano.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#VinoMexicano #ValleDeGuadalupe #Bruma #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
       "ig_post_id": "53d3f574-9adb-46d6-b006-c7ea50267e56",
       "ig_media_asset_id": "650343c4-fe28-4e12-a4c0-c56268b89b98",
       "imagen_publicada": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/1342b7fc4a1a33f17146854c565fb28126226163/destacados/publicado/post-bruma-ocho-2026-12-03.jpg",
-      "estado": "PROGRAMADO en el publicador: miércoles 2 dic 2026, 7:00 Los Cabos (14:00 UTC). Se movió del jueves 3 porque ese horario ya era de la cita del Bloque 6; aprobado por Sabrina el 29 nov. El nombre del archivo publicado conserva «2026-12-03» porque la URL está fijada al commit."
+      "estado": "PROGRAMADO en el publicador: miércoles 2 dic 2026, 7:00 Los Cabos (14:00 UTC). Se movió del jueves 3 porque ese horario ya era de la cita del Bloque 6; aprobado por Sabrina el 29 nov. El nombre del archivo publicado conserva «2026-12-03» porque la URL está fijada al commit.",
+      "nota_numero": "Se quitó la línea de WhatsApp del caption (en el publicador y aquí) a pedido de Sabrina, 30 nov."
     },
     {
       "fecha": "2026-12-04",
