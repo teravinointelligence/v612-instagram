@@ -25,7 +25,10 @@ const filas = (xs, fs = 30) => `<div class="tbl">${xs.map(([k, v]) =>
 // Lun 30 · Story · Ensenadette (terracota: botella oscura → fondo claro). Hueco libre para el sticker de link a WhatsApp («Apártalo»).
 // Es el vino del día del lunes: se cata en la boutique con Coravin (confirmado por Sabrina el 29 nov).
 // La foto recortada mide 165×650 px: se usa a 720 px de alto (×1.1) para no perder nitidez.
-const ense = pageTema(S, 'terracota', 'mid', `
+// Variante «api»: la API de Instagram no pone stickers de link, así que el WhatsApp va escrito en el hueco del sticker.
+const wa = `<div style="text-align:center"><div class="eyebrow" style="font-size:19px">Apártalo por WhatsApp</div>
+      <div class="h" style="font-size:54px;margin-top:10px">624 159 9437</div></div>`;
+const ense = (api = false) => pageTema(S, 'terracota', 'mid', `
     <div style="height:90px"></div>${lockTema('terracota')}
     <div style="height:44px"></div>
     <div class="eyebrow">Para el intercambio</div>
@@ -39,7 +42,7 @@ const ense = pageTema(S, 'terracota', 'mid', `
         <div class="h" style="font-size:46px;margin-top:30px;line-height:1.12"><em>Hoy lo catamos<br>en la boutique.</em></div>
       </div>
     </div>
-    <div class="grow"></div>
+    <div class="grow"></div>${api ? `${wa}<div style="height:70px"></div>` : ''}
     <div class="foot" style="flex-direction:column;align-items:center;gap:6px"><b>${TIENDA.horario}</b><span>${TIENDA.direccion}</span></div>
     <div style="height:230px"></div>`);
 
@@ -82,7 +85,8 @@ const lexc = pageCrema(S, 'mid', `
     <div style="height:230px"></div>`);
 
 await render({
-  'story-ensenadette': [S, ense],
+  'story-ensenadette': [S, ense()],
+  'story-ensenadette-api': [S, ense(true)],
   'post-bruma-ocho': [P, bruma],
   'story-lexcessive': [S, lexc],
 }, OUT);
