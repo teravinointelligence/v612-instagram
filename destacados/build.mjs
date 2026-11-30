@@ -85,7 +85,27 @@ const lexc = (api = false) => pageCrema(S, 'mid', `
     <div class="foot" style="flex-direction:column;align-items:center;gap:6px"><b>${TIENDA.horario}</b><span>${TIENDA.direccion}</span></div>
     <div style="height:230px"></div>`);
 
+// Lun 30 · Post · El vino del día: Ensenadette (crema, mismo formato que los vinos del día del 23 al 25 nov en
+// promos/build.mjs de la rama claude/upbeat-fermi-txlzpx). Solo cata, sin 20%. Sin notas de cata: no hay ficha del productor.
+const vdd = pageCrema(P, '', `
+    ${lockCrema}
+    <div style="height:36px"></div>
+    <div class="eyebrow" style="white-space:nowrap">El vino del día · Lunes 30 de noviembre</div>
+    <div style="display:flex;gap:44px;align-items:center;flex:1;margin-top:6px">
+      <img src="${foto('565ENSETIN-ensenadette.png')}" style="height:740px;margin-left:30px;filter:drop-shadow(0 18px 22px rgba(26,41,84,.22))">
+      <div style="flex:1">
+        <div class="h" style="font-size:72px;white-space:nowrap">Ensenadette<i>Sangiovese.</i></div>
+        <div class="q" style="margin-top:14px;font-size:29px">Valle de Guadalupe · Baja California</div>
+        <div style="height:26px"></div>${rule}<div style="height:24px"></div>
+        <div class="p" style="font-size:31px">De Vinícola Discográfica, el proyecto del enólogo Alberto Rubio. Un tinto mexicano para la posada.</div>
+        <div style="height:34px"></div>
+        <div class="tbl"><div class="tr" style="padding:20px 0"><span class="k">Solo hoy</span><span class="v" style="font-size:42px;font-style:italic;color:#A8843A;white-space:nowrap">Cata en la boutique</span></div></div>
+      </div>
+    </div>
+    <div class="foot"><span>Hoy de 10:00 a 20:00</span><b>Centro, La Paz</b></div>`);
+
 await render({
+  'vino-del-dia-ensenadette-2026-11-30': [P, vdd],
   'story-ensenadette': [S, ense],
   'post-bruma-ocho': [P, bruma],
   'story-lexcessive': [S, lexc()],
