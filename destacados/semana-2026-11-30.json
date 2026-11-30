@@ -70,8 +70,8 @@
       "type": "story",
       "filename": "disenos/story-lexcessive.jpg",
       "fondo": "crema (vidrio ámbar → fondo claro). Antes burdeos: la base de la botella se perdía; cambiado a pedido de Sabrina el 29 nov.",
-      "publicacion": "Manual desde la app de Instagram, viernes ~9:00",
-      "sticker": "Link → https://v612.mx («Apártalo»), en el hueco crema bajo la botella. Sin link a WhatsApp ni número de teléfono (pedido de Sabrina, 30 nov).",
+      "publicacion": "Por la API de Instagram (pg_net desde Supabase, token del publicador) el viernes 4 dic a las 9:00 Los Cabos; aprobado por Sabrina el 30 nov.",
+      "sticker": "Ninguno (la API no admite stickers). La variante «api» lleva «Apártalo en v612.mx» escrito en el hueco. Sin teléfono.",
       "botella": {
         "sku": "LEXCEBLANC",
         "nombre": "L'Excessive Blanc Infinite Sparkling 0.0% — Château d'Estoublon (con Carla Bruni), Provence",
@@ -80,7 +80,9 @@
         "foto": "fotos/LEXCEBLANC-lexcessive-blanc.png — packshot oficial de estoublon.com (EXCESSIVE_BLANC.png), fondo transparente, recortado. Se revisaron las otras imágenes oficiales del sitio (EXCESSIVE_BLANC_2.png y fotos de ambiente): el packshot es la más clara; el vidrio de las demás se ve más oscuro.",
         "ficha": "estoublon.com, «L’excessive White»: espumoso 0.0% (se evita la fermentación alcohólica); miel, lichi y agua de rosas; jazmín, mimosa y acacia; servir entre 4 y 6 °C. No es un vino desalcoholizado: no llamarlo «vino sin alcohol»."
       },
-      "nota": "Mismo productor que el Roseblood de la story del 26 nov (otra línea). Aceptado por Sabrina al elegir la opción A."
+      "nota": "Mismo productor que el Roseblood de la story del 26 nov (otra línea). Aceptado por Sabrina al elegir la opción A.",
+      "filename_api": "publicado/story-lexcessive-2026-12-04.jpg",
+      "estado": "LISTA: se publica el viernes 4 a las 9:00 por la API."
     }
   ]
 }

@@ -64,7 +64,10 @@ const bruma = pageTema(P, 'terracota', '', `
 
 // Vie 4 · Story · L'Excessive Blanc 0.0% (crema). Hueco libre para el sticker de ubicación o link.
 // Vidrio ámbar: cuenta como botella oscura (sobre burdeos la base se perdía) → fondo claro, como dice la guía.
-const lexc = pageCrema(S, 'mid', `
+// Variante «api»: se publica por la API, que no admite stickers; el link va escrito (v612.mx, sin teléfono).
+const sitio = `<div style="text-align:center"><div class="eyebrow" style="font-size:19px">Apártalo en</div>
+      <div class="h" style="font-size:58px;margin-top:8px">${TIENDA.sitio}</div></div>`;
+const lexc = (api = false) => pageCrema(S, 'mid', `
     <div style="height:90px"></div>${lockCrema}
     <div style="height:44px"></div>
     <div class="eyebrow">Para quien maneja</div>
@@ -78,12 +81,13 @@ const lexc = pageCrema(S, 'mid', `
         <div class="p" style="font-size:34px;margin-top:22px">Para brindar en la posada y manejar de regreso.</div>
       </div>
     </div>
-    <div class="grow"></div>
+    <div class="grow"></div>${api ? `${sitio}<div style="height:70px"></div>` : ''}
     <div class="foot" style="flex-direction:column;align-items:center;gap:6px"><b>${TIENDA.horario}</b><span>${TIENDA.direccion}</span></div>
     <div style="height:230px"></div>`);
 
 await render({
   'story-ensenadette': [S, ense],
   'post-bruma-ocho': [P, bruma],
-  'story-lexcessive': [S, lexc],
+  'story-lexcessive': [S, lexc()],
+  'story-lexcessive-api': [S, lexc(true)],
 }, OUT);
