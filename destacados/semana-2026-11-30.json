@@ -20,17 +20,25 @@
       },
       "pendiente": "Texto sin notas de cata: no hay ficha del productor.",
       "vino_del_dia": "Sí: el Ensenadette es el vino del día del lunes 30 y se cata en la boutique con Coravin (confirmado por Sabrina el 29 nov). La story lo dice: «Hoy lo catamos en la boutique».",
-      "estado": "PUBLICADA el 30 nov a las 11:34 por la API (pg_net, token del publicador) con el WhatsApp escrito; Sabrina pidió quitar el número. La API no permite borrar (error #10, permisos): hay que borrarla desde la app. Lista para republicar sin número: publicado/story-ensenadette-2026-11-30-v2.jpg.",
+      "estado": "PUBLICADA sin número el 30 nov a las 11:49 Los Cabos (18:49 UTC) por la API (pg_net, token del publicador). La primera versión (11:34, con el WhatsApp escrito) no se puede borrar por la API (error #10): Sabrina debe borrarla desde la app.",
       "publicada": {
         "archivo": "Versión con número retirada del repo a pedido de Sabrina. Reemplazo sin número: publicado/story-ensenadette-2026-11-30-v2.jpg",
-        "ig_container_id": "18122990918098790",
-        "ig_media_id": "18158581186535014",
-        "ig_permalink": "https://www.instagram.com/stories/v612wineboutique/4041997165446259029",
         "ig_api_logs": [
           "67181be4-359b-4882-8d02-102972d0f117",
           "d29fd435-b4d7-4cf5-a2b8-0206e2675bfe"
         ],
-        "nota": "La API de Instagram no permite stickers de link en stories ni borrar media con este token. No se registró en ig_posts porque el publicador no maneja el tipo «story»."
+        "nota": "La API de Instagram no permite stickers de link en stories ni borrar media con este token. No se registró en ig_posts porque el publicador no maneja el tipo «story».",
+        "v2": {
+          "archivo": "publicado/story-ensenadette-2026-11-30-v2.jpg",
+          "image_url": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/2d90972062ce1e0cb69c7faa34fee657a946aee8/destacados/publicado/story-ensenadette-2026-11-30-v2.jpg",
+          "ig_container_id": "18122992796098790",
+          "ig_media_id": "18119782622042680",
+          "ig_permalink": "https://www.instagram.com/stories/v612wineboutique/4042004579407081177"
+        },
+        "v1_con_numero": {
+          "ig_media_id": "18158581186535014",
+          "estado": "Pendiente de borrar desde la app"
+        }
       }
     },
     {
