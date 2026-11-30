@@ -25,6 +25,7 @@ const filas = (xs, fs = 30) => `<div class="tbl">${xs.map(([k, v]) =>
 // Lun 30 · Story · Ensenadette (terracota: botella oscura → fondo claro). Hueco libre para el sticker de link a WhatsApp («Apártalo»).
 // Es el vino del día del lunes: se cata en la boutique con Coravin (confirmado por Sabrina el 29 nov).
 // La foto recortada mide 165×650 px: se usa a 720 px de alto (×1.1) para no perder nitidez.
+// Sin número de teléfono en las piezas (pedido de Sabrina, 30 nov 2026).
 const ense = pageTema(S, 'terracota', 'mid', `
     <div style="height:90px"></div>${lockTema('terracota')}
     <div style="height:44px"></div>
@@ -63,7 +64,10 @@ const bruma = pageTema(P, 'terracota', '', `
 
 // Vie 4 · Story · L'Excessive Blanc 0.0% (crema). Hueco libre para el sticker de ubicación o link.
 // Vidrio ámbar: cuenta como botella oscura (sobre burdeos la base se perdía) → fondo claro, como dice la guía.
-const lexc = pageCrema(S, 'mid', `
+// Variante «api»: se publica por la API, que no admite stickers; el link va escrito (v612.mx, sin teléfono).
+const sitio = `<div style="text-align:center"><div class="eyebrow" style="font-size:19px">Apártalo en</div>
+      <div class="h" style="font-size:58px;margin-top:8px">${TIENDA.sitio}</div></div>`;
+const lexc = (api = false) => pageCrema(S, 'mid', `
     <div style="height:90px"></div>${lockCrema}
     <div style="height:44px"></div>
     <div class="eyebrow">Para quien maneja</div>
@@ -77,12 +81,33 @@ const lexc = pageCrema(S, 'mid', `
         <div class="p" style="font-size:34px;margin-top:22px">Para brindar en la posada y manejar de regreso.</div>
       </div>
     </div>
-    <div class="grow"></div>
+    <div class="grow"></div>${api ? `${sitio}<div style="height:70px"></div>` : ''}
     <div class="foot" style="flex-direction:column;align-items:center;gap:6px"><b>${TIENDA.horario}</b><span>${TIENDA.direccion}</span></div>
     <div style="height:230px"></div>`);
 
+// Lun 30 · Post · El vino del día: Ensenadette (crema, mismo formato que los vinos del día del 23 al 25 nov en
+// promos/build.mjs de la rama claude/upbeat-fermi-txlzpx). Solo cata, sin 20%. Sin notas de cata: no hay ficha del productor.
+const vdd = pageCrema(P, '', `
+    ${lockCrema}
+    <div style="height:36px"></div>
+    <div class="eyebrow" style="white-space:nowrap">El vino del día · Lunes 30 de noviembre</div>
+    <div style="display:flex;gap:44px;align-items:center;flex:1;margin-top:6px">
+      <img src="${foto('565ENSETIN-ensenadette.png')}" style="height:740px;margin-left:30px;filter:drop-shadow(0 18px 22px rgba(26,41,84,.22))">
+      <div style="flex:1">
+        <div class="h" style="font-size:72px;white-space:nowrap">Ensenadette<i>Sangiovese.</i></div>
+        <div class="q" style="margin-top:14px;font-size:29px">Valle de Guadalupe · Baja California</div>
+        <div style="height:26px"></div>${rule}<div style="height:24px"></div>
+        <div class="p" style="font-size:31px">De Vinícola Discográfica, el proyecto del enólogo Alberto Rubio. Un tinto mexicano para la posada.</div>
+        <div style="height:34px"></div>
+        <div class="tbl"><div class="tr" style="padding:20px 0"><span class="k">Solo hoy</span><span class="v" style="font-size:42px;font-style:italic;color:#A8843A;white-space:nowrap">Cata en la boutique</span></div></div>
+      </div>
+    </div>
+    <div class="foot"><span>Hoy de 10:00 a 20:00</span><b>Centro, La Paz</b></div>`);
+
 await render({
+  'vino-del-dia-ensenadette-2026-11-30': [P, vdd],
   'story-ensenadette': [S, ense],
   'post-bruma-ocho': [P, bruma],
-  'story-lexcessive': [S, lexc],
+  'story-lexcessive': [S, lexc()],
+  'story-lexcessive-api': [S, lexc(true)],
 }, OUT);
