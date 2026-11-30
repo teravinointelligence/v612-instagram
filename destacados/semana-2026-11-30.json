@@ -42,6 +42,23 @@
       }
     },
     {
+      "fecha": "2026-11-30",
+      "type": "post",
+      "filename": "disenos/vino-del-dia-ensenadette-2026-11-30.jpg",
+      "programa": "El vino del día (cata con Coravin en la boutique). Mismo formato que los del 23 al 25 nov (promos/build.mjs en la rama claude/upbeat-fermi-txlzpx).",
+      "fondo": "crema (vidrio oscuro → fondo claro). Feed: 28 nov navy → 30 nov crema → 1 dic navy → 2 dic terracota.",
+      "mecanica": "Solo cata en la boutique, sin 20% (no se pidió descuento).",
+      "botella": {
+        "sku": "565ENSETIN",
+        "foto": "fotos/565ENSETIN-ensenadette.png (catálogo V612, fondo recortado)"
+      },
+      "caption": "El vino del día 🍷 Ensenadette Sangiovese\n\nSolo hoy, lunes 30 de noviembre: pásate a la boutique a probarlo.\n\nSangiovese del Valle de Guadalupe, de Vinícola Discográfica, el proyecto del enólogo Alberto Rubio. Un tinto mexicano para llevar a la posada o al intercambio.\n\nCata hoy hasta las 20:00 en la boutique.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Hoy, de 10:00 a 20:00\n🛒 v612.mx\n\n#ElVinoDelDía #V612WineBoutique #VinoMexicano #ValleDeGuadalupe #Sangiovese #LaPazBCS #VinoEnLaPaz #VinoBCS",
+      "ig_post_id": "8cf40a5d-451f-43e0-80e4-20c4a0a46659",
+      "ig_media_asset_id": "e48b4ed5-bbcb-4560-9a60-484e596096d8",
+      "imagen_publicada": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/973b1d195e701b85f533534c42d4d771a28a6466/destacados/publicado/vino-del-dia-ensenadette-2026-11-30.jpg",
+      "estado": "Cargado en el publicador el 30 nov a las 12:02 Los Cabos para publicarse de inmediato (pedido de Sabrina)."
+    },
+    {
       "fecha": "2026-12-02",
       "type": "post",
       "filename": "disenos/post-bruma-ocho.jpg",
