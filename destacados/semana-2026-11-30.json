@@ -61,10 +61,10 @@
       "ig_permalink": "https://www.instagram.com/p/DgYHKKIjQ0p/"
     },
     {
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-04",
       "type": "post",
       "filename": "disenos/post-bruma-ocho.jpg",
-      "fondo": "terracota (botella negra → fondo claro). Feed: 1 dic «Diciembre llega rápido» → 2 dic Bruma → 3 dic cita de Saint-Exupéry (Bloque 6) → 5 dic Gómez Cruzado.",
+      "fondo": "terracota (botella negra → fondo claro). Feed: 1 dic «Diciembre llega rápido» y vino del día Plan B → 3 dic cita de Saint-Exupéry (Bloque 6) → 4 dic Bruma → 5 dic Gómez Cruzado.",
       "hora": "7:00 Los Cabos",
       "botella": {
         "sku": "BRURESEMEZ",
@@ -81,7 +81,7 @@
       "ig_post_id": "53d3f574-9adb-46d6-b006-c7ea50267e56",
       "ig_media_asset_id": "650343c4-fe28-4e12-a4c0-c56268b89b98",
       "imagen_publicada": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/1342b7fc4a1a33f17146854c565fb28126226163/destacados/publicado/post-bruma-ocho-2026-12-03.jpg",
-      "estado": "PROGRAMADO en el publicador: miércoles 2 dic 2026, 7:00 Los Cabos (14:00 UTC). Se movió del jueves 3 porque ese horario ya era de la cita del Bloque 6; aprobado por Sabrina el 29 nov. El nombre del archivo publicado conserva «2026-12-03» porque la URL está fijada al commit.",
+      "estado": "PROGRAMADO en el publicador: viernes 4 dic 2026, 7:00 Los Cabos (14:00 UTC). Primero se movió del jueves 3 al miércoles 2 (29 nov); el 1 dic Sabrina pidió pasarlo al viernes 4 para no publicar dos Bruma seguidos (el Plan B Tinto fue el vino del día del 1 dic). El nombre del archivo publicado conserva «2026-12-03» porque la URL está fijada al commit.",
       "nota_numero": "Se quitó la línea de WhatsApp del caption (en el publicador y aquí) a pedido de Sabrina, 30 nov."
     },
     {
