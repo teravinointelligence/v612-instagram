@@ -10,18 +10,18 @@
   "botella": {
     "sku": "255BODAL",
     "nombre": "Bouza do Rei Albariño 2023 — Bodegas Bouza do Rei, Ribadumia, Val do Salnés, DO Rías Baixas",
-    "existencia": "1 en almacén v612 (consulta del 4 dic 2026; entraron 2 el 21 nov y se vendió 1 el 23 nov). 0 en TeravinoLP. CONFIRMAR EN ESTANTE.",
+    "existencia": "Sistema: 1 en almacén v612 (entraron 2 el 21 nov, se vendió 1 el 23 nov). Sabrina confirmó en estante el 4 dic 2026 que hay más botellas: el conteo del POS está desfasado y queda pendiente ajustarlo.",
     "ventas_30_dias": 1,
     "precio_v612": 673,
     "foto": "fotos/255BODAL-bouza-do-rei-albarino.png — packshot oficial de bouzadorei.com (albarino-bouza-do-rei-r.jpg, 1500×1500 sobre blanco) con el fondo recortado y el reflejo del piso eliminado; original en fotos/255BODAL-bouza-do-rei-original.jpg. El catálogo V612 no tiene foto de este SKU (products.image_url nulo): pendiente subirla desde el punto de venta.",
     "ficha": "bouzadorei.com/albarino-bouza-do-rei: 100% Albariño, DO Rías Baixas, 12,5% vol, corcho natural, botella de 75 cl. Vista: pajizo amarillento brillante. Nariz: fragante y muy intensa, floral y frutal de gran sutileza. Boca: tacto suave, amplia, sabrosa, de buena carga frutal; retronasal persistente y fina."
   },
   "nota_ficha": "La bodega no publica maridaje ni temperatura de servicio. El maridaje (almeja chocolata, callo de hacha, pescado zarandeado) y los 8–10 °C son recomendación de la casa, no de la ficha del productor. No se menciona la añada, como en el resto de la serie.",
-  "riesgo": "Existencia de una sola botella. Con Coravin se puede catar sin descorchar y la botella sigue vendible, pero el post no puede generar más de una venta. Pendiente de que Sabrina confirme la existencia física o cambie el vino.",
   "nota_feed": "El mismo día, a las 7:00, sale el carrusel de Gómez Cruzado (Rioja): dos vinos españoles en el feed del sábado. Son programas distintos (serie editorial y promoción diaria de tienda) y se avisó a Sabrina.",
   "caption": "El vino del día 🍷 Bouza do Rei Albariño\n\nSolo hoy, sábado 5 de diciembre: pásate a la boutique a probarlo.\n\nDe Rías Baixas, en el Val do Salnés: 100% Albariño de Bodegas Bouza do Rei, en Ribadumia, Galicia.\n\nEn nariz es fragante y muy intenso, floral y frutal; en boca entra suave, amplio y sabroso, con un final fino y persistente. Pídelo con almeja chocolata, callo de hacha o pescado zarandeado. Sírvelo bien frío, entre 8 y 10 °C.\n\nCata hoy hasta las 20:00 en la boutique.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Hoy, de 10:00 a 20:00\n🛒 v612.mx\n\n#ElVinoDelDía #V612WineBoutique #Albariño #RíasBaixas #VinoEspañol #MaridajeBCS #LaPazBCS #VinoEnLaPaz #VinoBCS",
   "estado": "PROGRAMADO en el publicador: sábado 5 dic 2026, 7:31 Los Cabos (14:31 UTC), media hora después del carrusel de Gómez Cruzado.",
   "ig_post_id": "fdd0993b-aa3c-466a-a20a-44740bac36a2",
   "ig_media_asset_id": "ea3a09a5-b689-4a53-8fdf-f00694c0fac1",
-  "imagen_publicada": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/bd5eba657372b2682d1f687e8f7c2fa8a8b77b25/destacados/publicado/vino-del-dia-bouza-do-rei-2026-12-05.jpg"
+  "imagen_publicada": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/bd5eba657372b2682d1f687e8f7c2fa8a8b77b25/destacados/publicado/vino-del-dia-bouza-do-rei-2026-12-05.jpg",
+  "pendiente": "Ajustar la existencia de 255BODAL en el POS (el sistema marca 1 y en estante hay más) y subir la foto del SKU al catálogo desde el punto de venta."
 }
