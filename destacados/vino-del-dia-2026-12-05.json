@@ -10,7 +10,7 @@
   "botella": {
     "sku": "255BODAL",
     "nombre": "Bouza do Rei Albariño 2023 — Bodegas Bouza do Rei, Ribadumia, Val do Salnés, DO Rías Baixas",
-    "existencia": "Sistema: 1 en almacén v612 (entraron 2 el 21 nov, se vendió 1 el 23 nov). Sabrina confirmó en estante el 4 dic 2026 que hay más botellas: el conteo del POS está desfasado y queda pendiente ajustarlo.",
+    "existencia": "6 en almacén v612. El POS marcaba 1 (entraron 2 el 21 nov, se vendió 1 el 23 nov); Sabrina contó 6 en estante el 4 dic 2026 y se corrigió el inventario (stock_movements tipo «correccion», delta +5, ref «Conteo tienda 04-dic-2026»).",
     "ventas_30_dias": 1,
     "precio_v612": 673,
     "foto": "fotos/255BODAL-bouza-do-rei-albarino.png — packshot oficial de bouzadorei.com (albarino-bouza-do-rei-r.jpg, 1500×1500 sobre blanco) con el fondo recortado y el reflejo del piso eliminado; original en fotos/255BODAL-bouza-do-rei-original.jpg. El catálogo V612 no tiene foto de este SKU (products.image_url nulo): pendiente subirla desde el punto de venta.",
@@ -23,5 +23,5 @@
   "ig_post_id": "fdd0993b-aa3c-466a-a20a-44740bac36a2",
   "ig_media_asset_id": "ea3a09a5-b689-4a53-8fdf-f00694c0fac1",
   "imagen_publicada": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/bd5eba657372b2682d1f687e8f7c2fa8a8b77b25/destacados/publicado/vino-del-dia-bouza-do-rei-2026-12-05.jpg",
-  "pendiente": "Ajustar la existencia de 255BODAL en el POS (el sistema marca 1 y en estante hay más) y subir la foto del SKU al catálogo desde el punto de venta."
+  "pendiente": "Subir la foto del SKU 255BODAL al catálogo desde el punto de venta (products.image_url está vacío; versión 600×800 lista)."
 }
