@@ -1,11 +1,11 @@
-// El vino del día · sábado 5 de diciembre de 2026 · Bouza do Rei Albariño (255BODAL).
+// El vino del día · viernes 4 de diciembre de 2026 · Bouza do Rei Albariño (255BODAL).
 // Mismo formato que los del 30 nov y 1 dic (crema, solo cata en la boutique, sin descuento).
 // Foto: packshot oficial de bouzadorei.com (albarino-bouza-do-rei-r.jpg, 1500×1500 sobre blanco),
 // fondo recortado y reflejo del piso eliminado; original en fotos/255BODAL-bouza-do-rei-original.jpg.
 // Ficha: bouzadorei.com/albarino-bouza-do-rei — 100% Albariño, DO Rías Baixas, 12,5% vol, corcho natural;
 // pajizo amarillento brillante; nariz fragante e intensa, floral y frutal; boca suave, amplia y sabrosa,
 // retronasal persistente y fina. Temperatura de servicio y maridaje: recomendación de la casa.
-// Uso: node destacados/vino-del-dia-2026-12-05.mjs → destacados/disenos/vino-del-dia-bouza-do-rei-2026-12-05.jpg
+// Uso: node destacados/vino-del-dia-2026-12-04.mjs → destacados/disenos/vino-del-dia-bouza-do-rei-2026-12-04.jpg
 import { fileURLToPath } from 'node:url';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
@@ -17,7 +17,7 @@ const foto = `data:image/png;base64,${readFileSync(path.join(DIR, 'fotos', '255B
 const vdd = pageCrema(P, '', `
     ${lockCrema}
     <div style="height:36px"></div>
-    <div class="eyebrow" style="white-space:nowrap">El vino del día · Sábado 5 de diciembre</div>
+    <div class="eyebrow" style="white-space:nowrap">El vino del día · Viernes 4 de diciembre</div>
     <div style="display:flex;gap:44px;align-items:center;flex:1;margin-top:6px">
       <img src="${foto}" style="height:800px;margin-left:34px;filter:drop-shadow(0 18px 22px rgba(26,41,84,.22))">
       <div style="flex:1">
@@ -31,4 +31,4 @@ const vdd = pageCrema(P, '', `
     </div>
     <div class="foot"><span>Hoy de 10:00 a 20:00</span><b>Centro, La Paz</b></div>`);
 
-await render({ 'vino-del-dia-bouza-do-rei-2026-12-05': [P, vdd] }, path.join(DIR, 'disenos'));
+await render({ 'vino-del-dia-bouza-do-rei-2026-12-04': [P, vdd] }, path.join(DIR, 'disenos'));
