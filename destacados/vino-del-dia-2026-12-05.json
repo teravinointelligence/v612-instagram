@@ -21,5 +21,7 @@
   "ig_post_id": "7967406d-fdc2-44c9-816c-9a35db7ed187",
   "ig_media_asset_id": "337403ec-334e-4aa5-9c27-8c46c828bd50",
   "imagen_publicada": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/b265a22122135f0618fd4d38117e5eaa73edfac6/destacados/publicado/vino-del-dia-maca-y-olivia-2026-12-05.jpg",
-  "estado": "PROGRAMADO en el publicador para el sábado 5 dic 2026 a las 9:00 Los Cabos (16:00 UTC)."
+  "estado": "PUBLICADO el 5 dic 2026 a las 15:04 Los Cabos (22:04 UTC), no a las 9:00. A las 9:00 el publicador falló con el error 9007 de Instagram («Media ID is not available»: intentó publicar antes de que el contenedor terminara de procesarse). Se republicó a mano por pg_net (contenedor 18123601370098790, verificado FINISHED antes de publicar); la sesión estuvo caída entre las 9:05 y las 15:00.",
+  "ig_media_id": "17927260581450372",
+  "ig_permalink": "https://www.instagram.com/p/DglTxZKDAgw/"
 }
