@@ -1,0 +1,27 @@
+{
+  "fecha": "2026-12-07",
+  "type": "post",
+  "programa": "El vino del día (cata en la boutique). Mismo formato que los del 30 nov, 1, 4 y 5 dic.",
+  "pedido": "Sabrina, lunes 7 dic 2026 ~13:00 Los Cabos: mandó foto de cuatro botellas en la barra y eligió «Puede ser el Riesling». Fondo: «Publica la olivo».",
+  "filename": "disenos/vino-del-dia-dopff-riesling-2026-12-07-olivo.jpg",
+  "publicado": "publicado/vino-del-dia-dopff-riesling-2026-12-07.jpg",
+  "hora": "15:34 Los Cabos (22:34 UTC). Único post del día: no aplica la regla de dos horas.",
+  "fondo": "olivo, elegido por Sabrina entre crema y olivo. Feed: 6 dic terracota (L'Excessive) → 7 dic olivo (este post) → 8 dic crema (Viña Dorana). Excepción a la regla del vidrio: es vidrio verde claro con vino blanco y etiqueta naranja, se lee claro sobre fondo oscuro.",
+  "mecanica": "Solo cata en la boutique, sin descuento (no se pidió).",
+  "botella": {
+    "sku": "ALSACERIES",
+    "nombre": "Alsace Riesling — P.E. Dopff & Fils, Riquewihr, Alsacia, Francia (750 ml, sin añada en catálogo)",
+    "existencia": "9 en almacén v612 (consulta del 7 dic 2026). Si se abre una para la cata, quedan 8 para venta.",
+    "precio_v612": 673,
+    "foto": "fotos/ALSACERIES-pe-dopff-riesling.png — foto del catálogo V612 (storage product-images/ALSACERIES.jpg, 600×800) con el fondo recortado (rembg, isnet-general-use). Original en fotos/ALSACERIES-pe-dopff-riesling-catalogo.jpg. No hay sitio del productor con packshot; el de Vivino trae marca de agua y sello de «750ml».",
+    "ficha": "Vivino «Dopff & Fils Riesling» (w/1195821): chabacano, durazno y miel; acidez fresca; maridaje con cerdo, vegetariano, pescado graso, comida especiada y embutidos. Vivino lo registra en estilo seco y semiseco: no se dice «seco»."
+  },
+  "nota_ficha": "El maridaje con pescado zarandeado, tacos de camarón y platillos con chile es recomendación de la casa basada en el «comida especiada» de Vivino.",
+  "caption": "El vino del día 🥂 P.E. Dopff & Fils Riesling\n\nSolo hoy, lunes 7 de diciembre: pásate a la boutique a probarlo.\n\nDe Riquewihr, en Alsacia: un Riesling de la casa Dopff, en la clásica botella alsaciana.\n\nNotas de chabacano, durazno y un toque de miel, con acidez fresca. Pídelo con pescado zarandeado, tacos de camarón o cualquier platillo con chile: el Riesling se lleva muy bien con el picante.\n\nCata hoy hasta las 20:00 en la boutique.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Hoy, de 10:00 a 20:00\n🛒 v612.mx\n\n#ElVinoDelDía #V612WineBoutique #Riesling #Alsacia #VinoBlanco #MaridajeBCS #LaPazBCS #VinoEnLaPaz #VinoBCS",
+  "ig_post_id": "6aff04d4-5807-4435-aaf7-486c4982851e",
+  "ig_media_asset_id": "06492e4b-6c18-40ea-aa81-231274f2137d",
+  "imagen_publicada": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/e372a0a4ead861cd6215a545cee06b4fcfb8e435/destacados/publicado/vino-del-dia-dopff-riesling-2026-12-07.jpg",
+  "estado": "PUBLICADO el 7 dic 2026 a las 15:34 Los Cabos, a mano por pg_net (sin pasar por el publicador): contenedor 18123849194098790, verificado FINISHED antes de media_publish. El registro de ig_posts se creó en estado «publishing» para que el publicador no lo tomara.",
+  "ig_media_id": "18033925127871125",
+  "ig_permalink": "https://www.instagram.com/p/Dgqg1XnDNPz/"
+}
