@@ -1,0 +1,53 @@
+{
+  "promo": "Cortesías por tu compra — tres niveles de regalo con merch V612 durante diciembre",
+  "fecha": "2026-12-09",
+  "vigencia": "Todo diciembre de 2026, hasta el 31 de diciembre, en la boutique, hasta agotar existencias (Sabrina, 8 dic 2026: «vigencia diciembre todo el mes»). POR CONFIRMAR: si aplica también a pedidos de v612.mx y WhatsApp.",
+  "estado": "PROGRAMADO en el publicador para el 9 de diciembre de 2026 a las 07:00 Los Cabos (14:00 UTC), autorizado por Sabrina el 8 dic 2026.",
+  "pedido": "Sabrina, 8 dic 2026: mandó el arte de las cortesías y pidió «haz una publicación sobre estas cortesías en el mes de diciembre».",
+  "type": "post",
+  "filename": "disenos/cortesias-diciembre-2026-post.jpg",
+  "hora": "2026-12-09 07:00 Los Cabos (14:00 UTC). Día libre en el calendario: el bloque 8 publica 8, 10 y 12 de diciembre.",
+  "fondo": "navy. Es una pieza de servicio y aviso, no de producto: GUIA-ESTILO.md reserva el navy para «la voz de la casa». Además no repite fondo con el feed vecino (8 dic crema con Viña Dorana, 10 dic bloque 8).",
+  "mecanica": {
+    "niveles": [
+      {
+        "desde": 2000,
+        "regalo": "1 bolsa para 6 botellas"
+      },
+      {
+        "desde": 3500,
+        "regalo": "1 bolsa + 1 descorchador"
+      },
+      {
+        "desde": 5000,
+        "regalo": "1 bolsa + 1 descorchador + 2 copas grabadas con el logo V612"
+      }
+    ],
+    "reglas": "Aplica el nivel más alto de la compra. No acumulable. Montos en MXN.",
+    "pendientes": [
+      "¿Aplica solo en boutique o también a pedidos de v612.mx y WhatsApp? La pieza y el caption dicen «de la boutique», que es la lectura conservadora.",
+      "¿Los montos son antes o después de impuestos?",
+      "Existencias de bolsas, descorchadores y copas para sostener la mecánica hasta el 31 de diciembre"
+    ]
+  },
+  "story": {
+    "filename": "disenos/cortesias-diciembre-2026-story.jpg",
+    "publicacion": "Manual desde la app de Instagram (el publicador no sube stories)",
+    "sticker": "Ubicación «V612 Wine Boutique»",
+    "nota": "Conviene guardarla en un destacado («Cortesías» o «Diciembre») para que viva todo el mes, y repetirla cada semana."
+  },
+  "fotos": {
+    "origen": "Recortes del arte que mandó Sabrina el 8 dic 2026 (1080×1350). Son fotos reales de la mercancía, no generadas.",
+    "archivos": [
+      "fotos/cortesia-bolsa.png",
+      "fotos/cortesia-descorchador.png",
+      "fotos/cortesia-copa.png"
+    ],
+    "nota": "Vienen de un arte ya comprimido; se usan a escala 1:1 o menor para que no se note. Si aparecen las fotos originales de la mercancía conviene rehacer la pieza con ellas."
+  },
+  "caption": "Cortesías por tu compra 🎁\n\nTodo diciembre, lo que te llevas de la boutique va acompañado:\n\n🥂 Más de $2,000 — bolsa V612 para 6 botellas\n🥂 Más de $3,500 — bolsa + descorchador\n🥂 Más de $5,000 — bolsa + descorchador + 2 copas grabadas con el logo V612\n\nAplica el nivel más alto de tu compra, no es acumulable y es hasta agotar existencias.\n\nEs el mes de las botellas que se regalan: la posada, la cena del 24, el vino que llevas a casa de alguien. Pásate y armamos la selección contigo.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, de 10:00 a 20:00\n🛒 v612.mx\n\n#CortesíasV612 #V612WineBoutique #RegalaVino #VinoDeRegalo #Posadas #LaPazBCS #VinoEnLaPaz #VinoBCS #MaridajeBCS",
+  "publicado": "publicado/cortesias-diciembre-2026.jpg",
+  "ig_post_id": "463caf4c-35a0-4d52-8784-a207c34d52c4",
+  "ig_media_asset_id": "c885327f-952c-408d-b68e-00128c26a644",
+  "imagen_publicada": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/20871c035197793b53275ebeae5fd77d61075fbf/promos/publicado/cortesias-diciembre-2026.jpg"
+}
