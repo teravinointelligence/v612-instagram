@@ -60,7 +60,7 @@ const post = page(P, 'mid', `
     <div style="height:34px"></div>
     ${niveles(19)}
     <div style="height:30px"></div>
-    <div class="legal">Aplica el nivel más alto de tu compra · No acumulable<br>Del 9 al 31 de diciembre · Hasta agotar existencias</div>
+    <div class="legal">Aplica el nivel más alto de tu compra · No acumulable<br>Válido todo diciembre · Hasta agotar existencias</div>
     <div class="grow" style="min-height:40px"></div>
     <div class="foot"><span>Lunes a sábado · 10:00 — 20:00</span><b>Centro, La Paz</b></div>`);
 
@@ -79,7 +79,7 @@ const story = page(S, 'mid', `
     <div style="height:52px"></div>
     ${niveles(22)}
     <div style="height:32px"></div>
-    <div class="legal">Aplica el nivel más alto de tu compra · No acumulable<br>Del 9 al 31 de diciembre · Hasta agotar existencias</div>
+    <div class="legal">Aplica el nivel más alto de tu compra · No acumulable<br>Válido todo diciembre · Hasta agotar existencias</div>
     <div class="grow" style="min-height:56px"></div>
     <div class="foot" style="justify-content:center;text-align:center"><span>Héroes de Independencia esq. Independencia<br>Centro, La Paz · 10:00 — 20:00 · v612.mx</span></div>
     <div style="height:90px"></div>`);

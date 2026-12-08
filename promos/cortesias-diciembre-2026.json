@@ -1,7 +1,7 @@
 {
   "promo": "Cortesías por tu compra — tres niveles de regalo con merch V612 durante diciembre",
   "fecha": "2026-12-09",
-  "vigencia": "Del 9 al 31 de diciembre de 2026, en la boutique, hasta agotar existencias (POR CONFIRMAR con Sabrina: fecha de arranque, cierre y si aplica también a pedidos de v612.mx)",
+  "vigencia": "Todo diciembre de 2026, hasta el 31 de diciembre, en la boutique, hasta agotar existencias (Sabrina, 8 dic 2026: «vigencia diciembre todo el mes»). POR CONFIRMAR: si aplica también a pedidos de v612.mx y WhatsApp.",
   "estado": "BORRADOR — pendiente de autorización de Sabrina. No programado en el publicador.",
   "pedido": "Sabrina, 8 dic 2026: mandó el arte de las cortesías y pidió «haz una publicación sobre estas cortesías en el mes de diciembre».",
   "type": "post",
@@ -10,13 +10,22 @@
   "fondo": "navy. Es una pieza de servicio y aviso, no de producto: GUIA-ESTILO.md reserva el navy para «la voz de la casa». Además no repite fondo con el feed vecino (8 dic crema con Viña Dorana, 10 dic bloque 8).",
   "mecanica": {
     "niveles": [
-      { "desde": 2000, "regalo": "1 bolsa para 6 botellas" },
-      { "desde": 3500, "regalo": "1 bolsa + 1 descorchador" },
-      { "desde": 5000, "regalo": "1 bolsa + 1 descorchador + 2 copas grabadas con el logo V612" }
+      {
+        "desde": 2000,
+        "regalo": "1 bolsa para 6 botellas"
+      },
+      {
+        "desde": 3500,
+        "regalo": "1 bolsa + 1 descorchador"
+      },
+      {
+        "desde": 5000,
+        "regalo": "1 bolsa + 1 descorchador + 2 copas grabadas con el logo V612"
+      }
     ],
     "reglas": "Aplica el nivel más alto de la compra. No acumulable. Montos en MXN.",
     "pendientes": [
-      "¿Aplica solo en boutique o también a pedidos de v612.mx y WhatsApp?",
+      "¿Aplica solo en boutique o también a pedidos de v612.mx y WhatsApp? La pieza y el caption dicen «de la boutique», que es la lectura conservadora.",
       "¿Los montos son antes o después de impuestos?",
       "Existencias de bolsas, descorchadores y copas para sostener la mecánica hasta el 31 de diciembre"
     ]
