@@ -50,7 +50,8 @@ body{background:${C.marfil};color:${C.tinta};font-family:'Playfair Display',Geor
 .fila.nuestro .nom{color:${C.carmesi};font-weight:600}
 .tag{font-family:'Jost',sans-serif;font-weight:500;font-size:14px;letter-spacing:.28em;
   text-transform:uppercase;color:${C.carmesi};display:block;margin-top:9px}
-.nota{font-size:26px;font-style:italic;color:rgba(36,31,28,.66);margin-top:30px}
+.nota{font-size:26px;font-style:italic;color:rgba(36,31,28,.68);margin-top:28px;line-height:1.42}
+.nota b{font-weight:500;font-style:italic;color:${C.carmesi}}
 .rule{display:flex;align-items:center;gap:18px;width:100%}
 .rule i{height:1px;flex:1;background:rgba(201,169,110,.65)}
 .rule b{width:7px;height:7px;transform:rotate(45deg);background:${C.dorado};display:block}
@@ -93,7 +94,7 @@ const PINOT = lamina({
     { pos: 5, nombre: 'Cantina Tramin Maglen, Pinot Nero 2020', pts: '84.17' },
     { pos: 6, nombre: 'Adelsheim, Willamette Valley, Pinot Noir 2023', pts: '81.50' },
   ],
-  nota: 'Primer lugar con 5.83 puntos de ventaja sobre el segundo.',
+  nota: '<b>Seis grandes vinos en la mesa.</b><br>Ganar a ciegas entre ellos dice mucho: 5.83 puntos de ventaja.',
 });
 
 const SAUVIGNON = lamina({
@@ -107,7 +108,7 @@ const SAUVIGNON = lamina({
     { pos: 4, nombre: 'Craggy Range, Te Muna, Sauvignon Blanc 2024', pts: '82.50' },
     { pos: 6, nombre: 'Pierre Martin, Sancerre 2023', pts: '75.67' },
   ],
-  nota: 'Primer lugar compartido: empate en 84.50 puntos.',
+  nota: '<b>Seis grandes vinos en la mesa.</b><br>Ganar a ciegas entre ellos dice mucho: empate en el primer lugar.',
 });
 
 const designs = {
