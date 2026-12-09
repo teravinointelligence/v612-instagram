@@ -30,16 +30,16 @@
       "puntaje": 84.5,
       "mostrado": "84.50",
       "regla": "SIEMPRE «1er lugar (empate)» o «co-ganador», nunca «ganador» a secas",
-      "anada_confirmada": "2023. CWG publicó «Le Piton Sancerre 2023». El CRM tiene LE-PITON-2022-750 (2022): revisar con el importador si se trata de una añada nueva o de una errata de CWG, pero el post cita lo que publicó la fuente."
+      "anada_confirmada": "2023, confirmada por tres vías: la story de CWG, la ficha del retailer y la añada impresa en la etiqueta de la foto. El CRM tiene LE-PITON-2022-750 (2022): es un alta pendiente de la añada nueva, no un error del post."
     }
   },
   "fotos": {
     "brewer-clifton-pinot-noir-2021.png": "Packshot OFICIAL de la bodega: bygregbrewer.com, página del producto 2021 (SKU 50021634SX). PNG con transparencia. Etiqueta real, sin añada visible al frente.",
-    "le_piton": "NO HAY FOTO REAL. No está en Drive, el CRM (teravino-crm.products LE-PITON-2022-750) tiene image_url null y lepitonsancerre.fr no publica packshot. Por eso su lámina es tipográfica. Prohibido generar la botella con IA."
+    "le-piton-sancerre-2023.png": "Packshot real de la botella 2023, 2000x3597 PNG con transparencia, de la ficha de producto de Callmewine (callmewine.co.uk/sancerre-domaine-le-piton-2023-P62696.htm). NO es de la bodega: lepitonsancerre.fr no publica packshot, oddo-vins-domaines.com da 404 y Charton Hobbs (agente en Canadá) solo muestra placeholder. La etiqueta se lee «LE PITON / SANCERRE / 2023». Sustituir si el importador manda el packshot oficial."
   },
   "pendientes": [
-    "Foto real del Le Piton para rehacer la lámina 3 simétrica a la del Pinot.",
     "Handles oficiales de Brewer-Clifton y Le Piton: no verificados, por eso no se etiqueta a las bodegas.",
+    "Dar de alta la añada 2023 del Le Piton en el CRM (hoy solo existe LE-PITON-2022-750) y cargar image_url en ambos productos.",
     "Definir si este contenido vive en un repo de TERAVINO en lugar del de V612."
   ],
   "piezas": [
@@ -56,7 +56,7 @@
     {
       "orden": 3,
       "archivo": "disenos/cwg-03-sancerre.jpg",
-      "contenido": "84.50 + Le Piton Sancerre 2023 · 1er lugar (empate)"
+      "contenido": "Packshot real + 84.50 + Le Piton Sancerre 2023 · 1er lugar (empate)"
     },
     {
       "archivo": "disenos/cwg-story.jpg",

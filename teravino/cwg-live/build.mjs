@@ -16,6 +16,7 @@ const C = { marfil: '#F6EFE4', carmesi: '#A91E3A', dorado: '#C9A96E', tinta: '#2
 const b64 = (f) => `data:image/png;base64,${fs.readFileSync(path.join(DIR, f)).toString('base64')}`;
 const LOGO = b64('fotos/logo-teravino.png');
 const BOTELLA_PINOT = b64('fotos/brewer-clifton-pinot-noir-2021.png');
+const BOTELLA_PITON = b64('fotos/le-piton-sancerre-2023.png');
 
 // Logo oficial sobre marfil: multiply funde el blanco del PNG sin alterar el carmesí.
 const logo = (w = 300) => `<img class="logo" src="${LOGO}" style="width:${w}px">`;
@@ -47,7 +48,7 @@ body{background:${C.marfil};color:${C.tinta};font-family:'Playfair Display',Geor
 /* los @handles nunca van en versales */
 .hdl{text-transform:none;letter-spacing:.06em;color:${C.carmesi};font-size:20px}
 .pos{font-family:'Jost',sans-serif;font-weight:500;font-size:19px;letter-spacing:.3em;
-  text-transform:uppercase;color:${C.carmesi}}
+  text-transform:uppercase;color:${C.carmesi};line-height:1.5}
 .score{font-size:172px;line-height:.86;font-weight:500;color:${C.carmesi};letter-spacing:-.02em}
 .ptos{font-family:'Jost',sans-serif;font-weight:400;font-size:20px;letter-spacing:.3em;
   text-transform:uppercase;color:rgba(36,31,28,.5);margin-top:18px}
@@ -155,17 +156,17 @@ const PINOT = {
   origen: 'Sta. Rita Hills · Santa Barbara, California',
 };
 const SANCERRE = {
-  pos: '1er lugar (empate) · Sauvignon Blanc',
+  pos: '1er lugar (empate)<br>Sauvignon Blanc',
   score: '84.50',
   glosa: 'Primer lugar compartido en su categoría.',
-  vino: 'Le Piton <em>Sancerre</em> 2023',
+  vino: 'Le Piton<br><em>Sancerre</em> 2023',
   origen: 'Sancerre · Loira, Francia',
 };
 
 const designs = {
   'cwg-01-portada': [P, portada],
   'cwg-02-pinot': [P, laminaFoto({ ...PINOT, foto: BOTELLA_PINOT })],
-  'cwg-03-sancerre': [P, laminaTipo(SANCERRE)],
+  'cwg-03-sancerre': [P, laminaFoto({ ...SANCERRE, foto: BOTELLA_PITON })],
   'cwg-story': [S, story],
 };
 
