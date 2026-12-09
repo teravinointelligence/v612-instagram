@@ -1,8 +1,4 @@
-// TERAVINO · CWG Live — el campo de competencia por varietal. Feed 4:5 (1080x1350).
-// REGLA DE MARCA (Sabrina, 9 dic 2026): no se menciona ni se critica a los otros vinos ni a sus
-// distribuidores. Por eso SOLO se nombra el vino del portafolio TERAVINO; los demás aparecen con
-// su puntaje y su posición, sin nombre. Eso conserva el dato relevante (cuántos compitieron y por
-// cuánto margen se ganó) sin exponer a ningún tercero.
+// TERAVINO · CWG Live — clasificación completa por varietal. Feed 4:5 (1080x1350).
 // Misma marca que build.mjs: marfil #F6EFE4, carmesí #A91E3A, dorado #C9A96E, Playfair Display + Jost.
 //
 // DATOS: transcritos literalmente de las stories de @cabowineguys guardadas en
@@ -52,10 +48,9 @@ body{background:${C.marfil};color:${C.tinta};font-family:'Playfair Display',Geor
 .fila.nuestro{background:rgba(169,30,58,.06)}
 .fila.nuestro .num,.fila.nuestro .pts{color:${C.carmesi}}
 .fila.nuestro .nom{color:${C.carmesi};font-weight:600}
-.anon{height:1px;background:rgba(201,169,110,.75);width:210px;display:block;margin:6px 0}
 .tag{font-family:'Jost',sans-serif;font-weight:500;font-size:14px;letter-spacing:.28em;
   text-transform:uppercase;color:${C.carmesi};display:block;margin-top:9px}
-.nota{font-size:24px;line-height:1.4;font-style:italic;color:rgba(36,31,28,.66);margin-top:30px}
+.nota{font-size:26px;font-style:italic;color:rgba(36,31,28,.66);margin-top:30px}
 .rule{display:flex;align-items:center;gap:18px;width:100%}
 .rule i{height:1px;flex:1;background:rgba(201,169,110,.65)}
 .rule b{width:7px;height:7px;transform:rotate(45deg);background:${C.dorado};display:block}
@@ -69,7 +64,7 @@ body{background:${C.marfil};color:${C.tinta};font-family:'Playfair Display',Geor
 const fila = (v) => `
   <div class="fila${v.nuestro ? ' nuestro' : ''}">
     <div class="num">${v.pos}.</div>
-    <div class="nom">${v.nuestro ? v.nombre + '<span class="tag">Portafolio TERAVINO</span>' : '<span class="anon"></span>'}</div>
+    <div class="nom">${v.nombre}${v.nuestro ? '<span class="tag">Portafolio TERAVINO</span>' : ''}</div>
     <div class="pts">${v.pts}</div>
   </div>`;
 
@@ -92,13 +87,13 @@ const PINOT = lamina({
   bajada: 'Cata a ciegas · 6 vinos en competencia',
   vinos: [
     { pos: 1, nombre: 'Brewer-Clifton Sta. Rita Hills, Pinot Noir 2021', pts: '92.17', nuestro: true },
-    { pos: 2, pts: '86.33' },
-    { pos: 3, pts: '85.67' },
-    { pos: 4, pts: '85.33' },
-    { pos: 5, pts: '84.17' },
-    { pos: 6, pts: '81.50' },
+    { pos: 2, nombre: 'Olivier Guyot Marsannay Les Favières 2022', pts: '86.33' },
+    { pos: 3, nombre: "Edouard Delaunay Bourgogne Côte d&rsquo;Or Pinot Noir", pts: '85.67' },
+    { pos: 4, nombre: 'Domaine Michel Magnien Morey-Saint-Denis Premier Cru Chaffots 2026', pts: '85.33' },
+    { pos: 5, nombre: 'Cantina Tramin Maglen, Pinot Nero 2020', pts: '84.17' },
+    { pos: 6, nombre: 'Adelsheim, Willamette Valley, Pinot Noir 2023', pts: '81.50' },
   ],
-  nota: 'Primer lugar con 5.83 puntos de ventaja sobre el segundo.<br>Mostramos los puntajes de la categoría sin nombrar a los demás participantes.',
+  nota: 'Primer lugar con 5.83 puntos de ventaja sobre el segundo.',
 });
 
 const SAUVIGNON = lamina({
@@ -106,13 +101,13 @@ const SAUVIGNON = lamina({
   bajada: 'Cata a ciegas · 6 vinos en competencia',
   vinos: [
     { pos: 1, nombre: 'Le Piton Sancerre 2023', pts: '84.50', nuestro: true },
-    { pos: 1, pts: '84.50' },
-    { pos: 3, pts: '84.33' },
-    { pos: 4, pts: '82.50' },
-    { pos: 4, pts: '82.50' },
-    { pos: 6, pts: '75.67' },
+    { pos: 1, nombre: 'Château de Rochemorin Blanc 2023', pts: '84.50' },
+    { pos: 3, nombre: 'Blanc de Lynch-Bages 2023', pts: '84.33' },
+    { pos: 4, nombre: 'Silverado Miller Ranch, Sauvignon Blanc 2022', pts: '82.50' },
+    { pos: 4, nombre: 'Craggy Range, Te Muna, Sauvignon Blanc 2024', pts: '82.50' },
+    { pos: 6, nombre: 'Pierre Martin, Sancerre 2023', pts: '75.67' },
   ],
-  nota: 'Primer lugar compartido: empate en 84.50 puntos.<br>Mostramos los puntajes de la categoría sin nombrar a los demás participantes.',
+  nota: 'Primer lugar compartido: empate en 84.50 puntos.',
 });
 
 const designs = {
