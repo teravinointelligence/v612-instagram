@@ -1,0 +1,88 @@
+{
+ "cuenta": "@teravinowine (TERAVINO Wine & Spirits)",
+ "tema": "Resultados de la cata a ciegas CWG Live de Cabo Wine Guys: dos primeros lugares del portafolio TERAVINO",
+ "estado": "PUBLICADO. Carrusel de 3 en el feed de @teravinowine el 8 dic 2026 19:58 hora Los Cabos (2026-12-09 02:58 UTC), autorizado por Sabrina. La story NO se publico: el publicador de teravino-instagram no soporta post_type 'story' (la mandaria al feed), asi que se sube a mano desde el telefono.",
+ "formato": {
+  "feed": "carrusel 3 · 1080x1350 (4:5)",
+  "story": "1080x1920 (9:16)"
+ },
+ "marca": {
+  "paleta": {
+   "marfil": "#F6EFE4",
+   "carmesi": "#A91E3A",
+   "dorado": "#C9A96E",
+   "tinta": "#241F1C"
+  },
+  "tipografia": "Playfair Display (serif didona, en lugar de Georgia/Didot) + Jost para versales espaciadas",
+  "logo": "fotos/logo-teravino.png — oficial, de Drive «Logo TERAVINO/logo teravino screen.png»",
+  "nota": "No existe manual de marca de @teravinowine en Drive; la paleta y la tipografía vienen del brief de Sabrina (9 dic 2026)."
+ },
+ "datos": {
+  "fuente": "Clasificación por varietal publicada por Cabo Wine Guys (@cabowineguys) en sus stories de CWG Live. Capturas de respaldo en fuente/cwg-clasificacion-pinot-noir.jpg y fuente/cwg-clasificacion-sauvignon-blanc.jpg (enviadas por Sabrina el 9 dic 2026).",
+  "pinot_noir": {
+   "lugar": "1º",
+   "puntaje": 92.167,
+   "mostrado": "92.17",
+   "ventaja": "5.834 sobre el 2º lugar (86.333) → «casi seis puntos»"
+  },
+  "sauvignon_blanc": {
+   "lugar": "1º en empate",
+   "puntaje": 84.5,
+   "mostrado": "84.50",
+   "regla": "SIEMPRE «1er lugar (empate)» o «co-ganador», nunca «ganador» a secas",
+   "anada_confirmada": "2023, confirmada por tres vías: la story de CWG, la ficha del retailer y la añada impresa en la etiqueta de la foto. El CRM tiene LE-PITON-2022-750 (2022): es un alta pendiente de la añada nueva, no un error del post."
+  }
+ },
+ "fotos": {
+  "brewer-clifton-pinot-noir-2021.png": "Packshot OFICIAL de la bodega: bygregbrewer.com, página del producto 2021 (SKU 50021634SX). PNG con transparencia. Etiqueta real, sin añada visible al frente.",
+  "le-piton-sancerre-2023.png": "Packshot real de la botella 2023, 2000x3597 PNG con transparencia, de la ficha de producto de Callmewine (callmewine.co.uk/sancerre-domaine-le-piton-2023-P62696.htm). NO es de la bodega: lepitonsancerre.fr no publica packshot, oddo-vins-domaines.com da 404 y Charton Hobbs (agente en Canadá) solo muestra placeholder. La etiqueta se lee «LE PITON / SANCERRE / 2023». Sustituir si el importador manda el packshot oficial."
+ },
+ "pendientes": [
+  "Handles oficiales de Brewer-Clifton y Le Piton: no verificados, por eso no se etiqueta a las bodegas.",
+  "Dar de alta la añada 2023 del Le Piton en el CRM (hoy solo existe LE-PITON-2022-750) y cargar image_url en ambos productos.",
+  "Definir si este contenido vive en un repo de TERAVINO en lugar del de V612."
+ ],
+ "piezas": [
+  {
+   "orden": 1,
+   "archivo": "disenos/cwg-01-portada.jpg",
+   "contenido": "Logo + «Dos primeros lugares.» + bajada"
+  },
+  {
+   "orden": 2,
+   "archivo": "disenos/cwg-02-pinot.jpg",
+   "contenido": "Packshot real + 92.17 + Brewer-Clifton Sta. Rita Hills Pinot Noir 2021"
+  },
+  {
+   "orden": 3,
+   "archivo": "disenos/cwg-03-sancerre.jpg",
+   "contenido": "Packshot real + 84.50 + Le Piton Sancerre 2023 · 1er lugar (empate)"
+  },
+  {
+   "archivo": "disenos/cwg-story.jpg",
+   "tipo": "story",
+   "contenido": "Mismo mensaje + mención a @cabowineguys"
+  }
+ ],
+ "caption": "Ganar a ciegas dice mucho.\n\nEn la cata a ciegas CWG Live de @cabowineguys, dos vinos de nuestro portafolio encabezaron su categoría:\n\nBrewer-Clifton Sta. Rita Hills Pinot Noir 2021 — 1er lugar en Pinot Noir, con 92.17 puntos y casi seis de ventaja sobre el segundo lugar.\n\nLe Piton Sancerre 2023 — 1er lugar en Sauvignon Blanc, en empate, con 84.50 puntos.\n\nSin etiqueta a la vista, sin marca que anticipe el juicio: solo lo que hay en la copa. Por eso una cata a ciegas dice tanto de un vino.\n\nGracias a Cabo Wine Guys, a los jueces y a todos los participantes.\n\nPregunta por ellos a tu ejecutivo TERAVINO o escríbenos por DM.\n\n#TERAVINO #CataACiegas #LosCabos #BrewerClifton #Sancerre #PinotNoir #SauvignonBlanc #VinoPremium",
+ "verificacion": {
+  "pinot_noir": "92.167 en la story de CWG → se muestra 92.17. Ventaja sobre el 2º (86.333) = 5.834 → «casi seis puntos».",
+  "sauvignon_blanc": "84.500 en la story de CWG, empatado en el 1er lugar → se muestra 84.50 y «1er lugar (empate)».",
+  "handle": "@cabowineguys confirmado en las stories."
+ },
+ "publicacion": {
+  "post_id_supabase": "85afc4ba-021c-4787-9844-e5d154b148eb",
+  "ig_media_id": "18126898877287957",
+  "permalink": "https://www.instagram.com/p/Dgtj3P3FSxq/",
+  "published_at_utc": "2026-12-09T02:58:41Z",
+  "via": "cron /api/cron/publish-scheduled del proyecto Vercel teravino-instagram (corre cada minuto)",
+  "media_assets": [
+   "4ecb53cd-524e-4663-97eb-62e05042feb2 (1 portada)",
+   "9943574d-f88a-4e82-9880-d20554f866eb (2 pinot)",
+   "f6dc14da-d919-404c-b97e-d60e8c789d9e (3 sancerre)"
+  ],
+  "hosting_imagenes": "raw.githubusercontent.com de v612-instagram@2e0f642 (repo publico), no Supabase Storage: no habia credencial de service role en esta sesion",
+  "nota_orden": "El publicador ordena las laminas por ig_media_assets.created_at DESC, no por el orden de media_asset_ids; los created_at se fijaron a proposito para dar portada -> pinot -> sancerre.",
+  "story_pendiente": "disenos/cwg-story.jpg (1080x1920) — subir a mano y mencionar a @cabowineguys"
+ }
+}
