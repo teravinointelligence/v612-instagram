@@ -16,6 +16,7 @@ const { chromium } = require('playwright');
 
 const DIR = path.dirname(new URL(import.meta.url).pathname);
 const P = [1080, 1350];
+const S = [1080, 1920];  // story: zonas seguras ~210px arriba / ~230px abajo
 const C = { marfil: '#F6EFE4', carmesi: '#A91E3A', dorado: '#C9A96E', tinta: '#241F1C' };
 
 const b64 = (f) => `data:image/png;base64,${fs.readFileSync(path.join(DIR, f)).toString('base64')}`;
@@ -32,6 +33,12 @@ body{background:${C.marfil};color:${C.tinta};font-family:'Playfair Display',Geor
 .logo{mix-blend-mode:multiply;display:block}
 .frame{position:absolute;inset:54px;border:1px solid rgba(201,169,110,.55);pointer-events:none}
 .wrap{position:absolute;inset:54px;display:flex;flex-direction:column;padding:68px 76px 60px}
+body.story .wrap{padding:206px 70px 226px}
+body.story .h{font-size:96px}
+body.story .fila{padding:28px 16px}
+body.story .nom{font-size:33px}
+body.story .pts{font-size:32px}
+body.story .nota{font-size:28px;margin-top:40px}
 .eyebrow{font-family:'Jost',sans-serif;font-weight:500;font-size:19px;letter-spacing:.34em;
   text-transform:uppercase;color:${C.carmesi}}
 .h{font-weight:500;line-height:1.0;letter-spacing:-.015em;font-size:88px}
@@ -69,9 +76,9 @@ const fila = (v) => `
     <div class="pts">${v.pts}</div>
   </div>`;
 
-const lamina = ({ varietal, bajada, vinos, nota }) =>
-  `<!doctype html><html><head><meta charset="utf-8"><style>${css(...P)}</style></head>
-   <body><div class="frame"></div><div class="wrap">
+const lamina = ({ varietal, bajada, vinos, nota, size = P, story = false }) =>
+  `<!doctype html><html><head><meta charset="utf-8"><style>${css(...size)}</style></head>
+   <body class="${story ? 'story' : ''}"><div class="frame"></div><div class="wrap">
      <div class="eyebrow">Clasificación · CWG Live</div>
      <div style="height:26px"></div>
      <h1 class="h">${varietal}</h1>
@@ -83,7 +90,7 @@ const lamina = ({ varietal, bajada, vinos, nota }) =>
      <div class="pie"><span>Cata a ciegas de ${CWG}</span>${logo(178)}</div>
    </div></body></html>`;
 
-const PINOT = lamina({
+const D_PINOT = {
   varietal: 'Pinot Noir',
   bajada: 'Cata a ciegas · 6 vinos en competencia',
   vinos: [
@@ -95,9 +102,9 @@ const PINOT = lamina({
     { pos: 6, nombre: 'Adelsheim, Willamette Valley, Pinot Noir 2023', pts: '81.50' },
   ],
   nota: '<b>Seis grandes vinos en la mesa.</b><br>Ganar a ciegas entre ellos dice mucho: 5.83 puntos de ventaja.',
-});
+};
 
-const SAUVIGNON = lamina({
+const D_SAUVIGNON = {
   varietal: 'Sauvignon Blanc',
   bajada: 'Cata a ciegas · 6 vinos en competencia',
   vinos: [
@@ -109,18 +116,20 @@ const SAUVIGNON = lamina({
     { pos: 6, nombre: 'Pierre Martin, Sancerre 2023', pts: '75.67' },
   ],
   nota: '<b>Seis grandes vinos en la mesa.</b><br>Ganar a ciegas entre ellos dice mucho: empate en el primer lugar.',
-});
+};
 
 const designs = {
-  'cwg-04-clasificacion-pinot-noir': PINOT,
-  'cwg-05-clasificacion-sauvignon-blanc': SAUVIGNON,
+  'cwg-04-clasificacion-pinot-noir':            [P, lamina(D_PINOT)],
+  'cwg-05-clasificacion-sauvignon-blanc':       [P, lamina(D_SAUVIGNON)],
+  'cwg-04-clasificacion-pinot-noir-story':      [S, lamina({ ...D_PINOT, size: S, story: true })],
+  'cwg-05-clasificacion-sauvignon-blanc-story': [S, lamina({ ...D_SAUVIGNON, size: S, story: true })],
 };
 
 const out = path.join(DIR, 'disenos');
 fs.mkdirSync(out, { recursive: true });
 const browser = await chromium.launch();
-for (const [name, html] of Object.entries(designs)) {
-  const pg = await browser.newPage({ viewport: { width: P[0], height: P[1] }, deviceScaleFactor: 1 });
+for (const [name, [size, html]] of Object.entries(designs)) {
+  const pg = await browser.newPage({ viewport: { width: size[0], height: size[1] }, deviceScaleFactor: 1 });
   await pg.setContent(html, { waitUntil: 'networkidle' });
   await pg.evaluate(() => document.fonts.ready);
   const over = await pg.evaluate(() => { const e = document.querySelector('.wrap'); return e.scrollHeight - e.clientHeight; });
