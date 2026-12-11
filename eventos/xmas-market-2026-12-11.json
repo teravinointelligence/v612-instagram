@@ -1,0 +1,28 @@
+{
+  "fecha": "2026-12-11",
+  "evento": "Xmas Market en Puerta Cortés (Pueblito Marinero), viernes 11 de diciembre de 2026, 5:00 a 9:00 pm",
+  "pedido": "Sabrina, viernes 11 dic 2026 ~16:20 Los Cabos: «repetir la misma publicación del bazar», porque el bazar empieza a las 5 de la tarde y V612 estará ahí.",
+  "origen": "Repite la pieza del 2 dic (ig_posts 86ca12d0-4de1-44ae-8c24-f0ff3386461a, https://www.instagram.com/p/DgdZN9Djbap/, fondo burdeos, fuente eventos/disenos/post-xmas-market.jpg en otra rama) con el texto en presente: eyebrow «Hoy · Nos vemos en el bazar», fila «Hoy» en lugar de «Cuándo».",
+  "script": "eventos/xmas-market-2026-12-11.mjs (plantilla lib/estilo.mjs, pageTema burdeos)",
+  "fondo": "burdeos. Feed: 10 dic Pancrudo (portada navy) → 11 dic este post → 12 dic Honorable (portada navy): no repite fondo.",
+  "piezas": [
+    {
+      "type": "post",
+      "filename": "disenos/post-xmas-market-hoy-2026-12-11.jpg",
+      "publicado": "publicado/post-xmas-market-hoy-2026-12-11.jpg",
+      "hora": "17:00 Los Cabos (00:00 UTC del 12 dic), hora en que abre el bazar. Único post del día: no aplica la regla de dos horas.",
+      "caption": "Hoy nos vemos en el bazar 🎄 Xmas Market en Puerta Cortés\n\nEsta tarde V612 sale de la boutique por unas horas: estamos en el Xmas Market de Puerta Cortés con vinos para regalar.\n\n🗓 Hoy, viernes 11 de diciembre\n🕔 De 5:00 a 9:00 pm\n📍 Pueblito Marinero, Puerta Cortés, La Paz\n\nPasa a saludarnos y llévate resuelto el regalo.\n\n🛒 v612.mx\n\n#XmasMarket #PuertaCortés #V612WineBoutique #RegalaVino #LaPazBCS #VinoEnLaPaz #VinoBCS",
+      "estado": "PROGRAMADO en el publicador: viernes 11 dic 2026, 17:00 Los Cabos (00:00 UTC del 12 dic). Autorizado por Sabrina el 11 dic ~16:34.",
+      "ig_post_id": "5dc286eb-9ce4-471b-8ef3-b90f27ede30d",
+      "ig_media_asset_id": "66fbf961-c8a8-4420-a522-1c53838bc441",
+      "imagen_publicada": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/7971e5f0e1724d9f87a200dbb74b1c66875ebda3/eventos/publicado/post-xmas-market-hoy-2026-12-11.jpg"
+    },
+    {
+      "type": "story",
+      "filename": "disenos/story-xmas-market-hoy-2026-12-11.jpg",
+      "publicado": "publicado/story-xmas-market-hoy-2026-12-11.jpg",
+      "publicacion": "Manual desde la app de Instagram (la API no admite stickers de link). Link a https://v612.mx, no a WhatsApp.",
+      "estado": "Lista para subir desde la app."
+    }
+  ]
+}
