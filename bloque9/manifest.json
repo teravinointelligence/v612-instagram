@@ -1,0 +1,125 @@
+{
+  "bloque": 9,
+  "tema": "Regalos de última hora: botellas para regalar del 14 al 23 de diciembre",
+  "schedule": "Por programar en el publicador: 14, 15, 16, 17, 18, 19, 21, 22 y 23 de diciembre de 2026 · 7am Los Cabos",
+  "criterio": "Supabase v612 (products, inventory_levels almacén v612 y pos_sales 45 días), consultado el 12 dic 2026. Vinos con existencia ≥5, foto de catálogo sin observaciones y marcas no usadas en los bloques 7 y 8 ni en los destacados de nov–dic (Gómez Cruzado, Lechuza, Bogle, Bruma, Dopff, Discográfica, Maca y Olivia, Chapoutier/Trenel, Ayala, Lassègue, Roseblood, Hampton Water, L'Excessive). Sin vinos en remate.",
+  "fuentes": {
+    "Philipponnat Royale Réserve Brut": "Ensamble ~65% Pinot Noir, 30% Chardonnay, 5% Meunier (fichas de distribuidores; cellartracker: manzana, durazno blanco, cítricos). Casa de Mareuil-sur-Aÿ; no se cita año de fundación por no estar verificado.",
+    "Tierra Adentro Syrah": "toziimports.com/tierra-adentro (Campo Real Vinícola, familia López, Troncoso, Zacatecas; primera añada 2010; viñedos a más de 7,500 pies ≈ 2,290 m; «El vino mexicano de altura»). Notas de Vivino (fruta, chocolate, roble).",
+    "La Crema Sonoma Coast Pinot Noir": "lacrema.com (cereza roja, granada, ciruela; taninos suaves; especia tostada sutil).",
+    "Terra de Asorei Albariño": "terradeasorei.com (bodega familiar, Val do Salnés, Cambados; 100% albariño, 6 meses sobre lías); color y notas cítricas de winestyleonline.",
+    "Tenuta di Arceno Chianti Classico": "tenutadiarceno.com (sangiovese de las parcelas más frescas, acidez vibrante) y ficha 2019 (cereza negra, piel de naranja, cedro)."
+  },
+  "cortesias": "Mismos niveles del post del 9 dic (ig_posts 463caf4c): >$2,000 bolsa; >$3,500 bolsa + descorchador; >$5,000 + 2 copas grabadas. Ficha BOLSAV6126.",
+  "pendientes": [
+    "Horario del 24 de diciembre: no se menciona en ninguna pieza; si la boutique abre el 24, conviene un aviso aparte en avisos/.",
+    "Precios: solo rangos en la guía del 16; ningún post menciona precio exacto."
+  ],
+  "fondo_feed": "12 dic Honorable (navy) → 14 navy → 15 crema → 16 navy → 17 terracota → 18 navy → 19 crema → 21 terracota → 22 navy → 23 crema. Todas las botellas son de vidrio oscuro: fondo claro.",
+  "estilo": "Ver GUIA-ESTILO.md; plantilla en lib/estilo.mjs; script bloque9/build.mjs",
+  "posts": [
+    {
+      "publish_order": 1,
+      "scheduled_date": "2026-12-14",
+      "type": "carrusel",
+      "fondo": "navy",
+      "filename": "disenos/regalos-01.jpg",
+      "carrusel": [
+        "disenos/regalos-01.jpg",
+        "disenos/regalos-02.jpg"
+      ],
+      "caption": "Regalos de última hora 🎁 Todavía llegas a tiempo\n\nSi aún te falta alguien en la lista, una botella bien elegida resuelve. Así funciona:\n\n✦ Elige la botella, o cuéntanos para quién es y te la proponemos.\n✦ La envolvemos y escribimos la tarjeta a mano, sin costo.\n✦ La recoges en la boutique o la pides en v612.mx.\n\nLista el mismo día. Esta semana te mostramos cinco botellas para regalar bien, de menos de $600 a Champagne.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#RegalosDeÚltimaHora #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+    },
+    {
+      "publish_order": 2,
+      "scheduled_date": "2026-12-15",
+      "type": "post",
+      "fondo": "crema",
+      "filename": "disenos/philipponnat.jpg",
+      "sku": "PHILIBRUT",
+      "existencia_12dic": 6,
+      "precio": 2251,
+      "caption": "El regalo que no falla 🥂 Philipponnat Royale Réserve Brut\n\nChampagne de Mareuil-sur-Aÿ, de una casa familiar. Pinot Noir con Chardonnay y un toque de Meunier.\n\nManzana, durazno blanco y cítricos, con burbuja fina y un final largo. Para el brindis del 24, con ostiones, sushi o la botana de la cena.\n\nLo tenemos en la boutique y te lo envolvemos para regalo, con tarjeta escrita a mano.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#Champagne #Philipponnat #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+    },
+    {
+      "publish_order": 3,
+      "scheduled_date": "2026-12-16",
+      "type": "post",
+      "fondo": "navy",
+      "filename": "disenos/presupuesto.jpg",
+      "caption": "Un regalo para cada presupuesto 🎁\n\nNo hace falta gastar de más para regalar bien. Tres rangos, nueve botellas que tenemos en la boutique:\n\n✦ Menos de $600: Albariño Terra de Asorei, Tapiz Classic Malbec, Prosecco Martellozzo.\n✦ De $600 a $1,000: Syrah Tierra Adentro, Parajes de César Márquez, Chablis Icauna.\n✦ Más de $1,000: Pinot Noir La Crema, Chianti Classico Tenuta di Arceno, Champagne Philipponnat.\n\nCuéntanos para quién es y lo armamos contigo. Envoltura y tarjeta a mano, sin costo.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#GuíaDeRegalos #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+    },
+    {
+      "publish_order": 4,
+      "scheduled_date": "2026-12-17",
+      "type": "post",
+      "fondo": "terracota",
+      "filename": "disenos/tierra-adentro.jpg",
+      "sku": "TASHY",
+      "existencia_12dic": 12,
+      "precio": 643,
+      "caption": "Regala mexicano 🍷 Tierra Adentro Syrah\n\nDe Troncoso, Zacatecas: la familia López plantó viña en el altiplano, a más de 2,200 metros, y desde 2010 hace su propio vino. Le llaman «el vino mexicano de altura».\n\nFruta negra madura, chocolate y roble suave. Para los romeritos, el mole, la pierna adobada o una carne asada.\n\nLo tenemos en la boutique y te lo envolvemos para regalo.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#VinoMexicano #Zacatecas #TierraAdentro #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+    },
+    {
+      "publish_order": 5,
+      "scheduled_date": "2026-12-18",
+      "type": "post",
+      "fondo": "navy",
+      "filename": "disenos/mesa-24.jpg",
+      "caption": "La mesa del 24 🍽️ Un vino para cada platillo\n\n✦ Para brindar: Champagne Philipponnat.\n✦ Pavo o pierna: Pinot Noir La Crema.\n✦ Bacalao y mariscos: Albariño Terra de Asorei.\n✦ Romeritos y mole: Syrah Tierra Adentro.\n✦ Cordero y carnes rojas: Chianti Classico Tenuta di Arceno.\n\nSi llevas el vino a casa de alguien, dinos qué van a cenar y te decimos cuál. Pide para recoger en v612.mx.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#MaridajeBCS #Nochebuena #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+    },
+    {
+      "publish_order": 6,
+      "scheduled_date": "2026-12-19",
+      "type": "post",
+      "fondo": "crema",
+      "filename": "disenos/la-crema.jpg",
+      "sku": "155JWPN",
+      "existencia_12dic": 6,
+      "precio": 1408,
+      "caption": "El tinto del 24 🍷 La Crema Sonoma Coast Pinot Noir\n\nDe la costa de Sonoma, en California: un Pinot Noir elegante y fácil de querer. Cereza roja, granada y ciruela, con taninos suaves y una especia tostada muy sutil.\n\nEs el vino para el pavo, la pierna al horno, el salmón o el pato. Y un regalo seguro para quien no sabes qué le gusta.\n\nLo tenemos en la boutique y te lo envolvemos para regalo.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#PinotNoir #SonomaCoast #LaCrema #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+    },
+    {
+      "publish_order": 7,
+      "scheduled_date": "2026-12-21",
+      "type": "post",
+      "fondo": "terracota",
+      "filename": "disenos/asorei.jpg",
+      "sku": "257ASOREI",
+      "existencia_12dic": 7,
+      "precio": 594,
+      "caption": "El blanco del 24 🥂 Terra de Asorei Albariño\n\nDel Val do Salnés, en las Rías Baixas, la tierra de Cambados, capital del Albariño: una bodega familiar. Cien por ciento Albariño con seis meses sobre sus lías.\n\nAmarillo pajizo con reflejos verdes, cítricos frescos y acidez viva. Para el bacalao, el ceviche, la almeja chocolata y cualquier marisco de La Paz.\n\nMenos de $600 y queda muy bien envuelto.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#Albariño #RíasBaixas #VinoBlanco #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+    },
+    {
+      "publish_order": 8,
+      "scheduled_date": "2026-12-22",
+      "type": "post",
+      "fondo": "navy",
+      "filename": "disenos/dos-dias.jpg",
+      "caption": "Faltan dos días 🎄\n\nSi todavía te falta un regalo, pásate a la boutique o pide para recoger en v612.mx. Envoltura y tarjeta escrita a mano, sin costo.\n\nY todo diciembre, lo que te llevas va acompañado:\n\n🥂 Más de $2,000 — bolsa V612 para 6 botellas\n🥂 Más de $3,500 — bolsa + descorchador\n🥂 Más de $5,000 — bolsa + descorchador + 2 copas grabadas V612\n\nAplica el nivel más alto de tu compra, no es acumulable y es hasta agotar existencias.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#CortesíasV612 #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+    },
+    {
+      "publish_order": 9,
+      "scheduled_date": "2026-12-23",
+      "type": "post",
+      "fondo": "crema",
+      "filename": "disenos/arceno.jpg",
+      "sku": "130TENUCLA",
+      "existencia_12dic": 5,
+      "precio": 1715,
+      "caption": "El último regalo 🍷 Tenuta di Arceno Chianti Classico\n\nDe Castelnuovo Berardenga, en el corazón del Chianti Classico. Sangiovese de las parcelas más frescas de la finca.\n\nCereza negra, piel de naranja y cedro; acidez vibrante y taninos pulidos. Para el cordero, una pasta al ragù, carnes rojas o una tabla de quesos curados.\n\nMañana es 24: pásate hoy y te lo dejamos envuelto, con tarjeta escrita a mano.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#ChiantiClassico #Sangiovese #Toscana #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+    }
+  ],
+  "stories": [
+    {
+      "filename": "disenos/story-regalos.jpg",
+      "scheduled_date": "2026-12-14",
+      "sticker": "Link a v612.mx; subir desde la app"
+    },
+    {
+      "filename": "disenos/story-dos-dias.jpg",
+      "scheduled_date": "2026-12-22",
+      "sticker": "Link a v612.mx; subir desde la app"
+    }
+  ]
+}
