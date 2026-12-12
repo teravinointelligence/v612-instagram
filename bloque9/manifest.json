@@ -1,6 +1,6 @@
 {
   "bloque": 9,
-  "tema": "Regalos de última hora: botellas para regalar del 14 al 23 de diciembre",
+  "tema": "Regalos de última hora: botellas para regalar del 14 al 23 de diciembre. Las cinco fichas de producto son también «El vino del día» (cata en la boutique ese día).",
   "schedule": "Por programar en el publicador: 14, 15, 16, 17, 18, 19, 21, 22 y 23 de diciembre de 2026 · 7am Los Cabos",
   "criterio": "Supabase v612 (products, inventory_levels almacén v612 y pos_sales 45 días), consultado el 12 dic 2026. Vinos con existencia ≥5, foto de catálogo sin observaciones y marcas no usadas en los bloques 7 y 8 ni en los destacados de nov–dic (Gómez Cruzado, Lechuza, Bogle, Bruma, Dopff, Discográfica, Maca y Olivia, Chapoutier/Trenel, Ayala, Lassègue, Roseblood, Hampton Water, L'Excessive). Sin vinos en remate.",
   "fuentes": {
@@ -28,7 +28,7 @@
         "disenos/regalos-01.jpg",
         "disenos/regalos-02.jpg"
       ],
-      "caption": "Regalos de última hora 🎁 Todavía llegas a tiempo\n\nSi aún te falta alguien en la lista, una botella bien elegida resuelve. Así funciona:\n\n✦ Elige la botella, o cuéntanos para quién es y te la proponemos.\n✦ La envolvemos y escribimos la tarjeta a mano, sin costo.\n✦ La recoges en la boutique o la pides en v612.mx.\n\nLista el mismo día. Esta semana te mostramos cinco botellas para regalar bien, de menos de $600 a Champagne.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#RegalosDeÚltimaHora #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+      "caption": "Regalos de última hora 🎁 Todavía llegas a tiempo\n\nSi aún te falta alguien en la lista, una botella bien elegida resuelve. Así funciona:\n\n✦ Elige la botella, o cuéntanos para quién es y te la proponemos.\n✦ La envolvemos y escribimos la tarjeta a mano, sin costo.\n✦ La recoges en la boutique o la pides en v612.mx.\n\nLista el mismo día. Esta semana y la que sigue te mostramos cinco botellas para regalar bien, de menos de $600 a Champagne. Y cada una será el vino del día: la catamos en la boutique para que la pruebes antes de regalarla.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#RegalosDeÚltimaHora #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
     },
     {
       "publish_order": 2,
@@ -39,7 +39,8 @@
       "sku": "PHILIBRUT",
       "existencia_12dic": 6,
       "precio": 2251,
-      "caption": "El regalo que no falla 🥂 Philipponnat Royale Réserve Brut\n\nChampagne de Mareuil-sur-Aÿ, de una casa familiar. Pinot Noir con Chardonnay y un toque de Meunier.\n\nManzana, durazno blanco y cítricos, con burbuja fina y un final largo. Para el brindis del 24, con ostiones, sushi o la botana de la cena.\n\nLo tenemos en la boutique y te lo envolvemos para regalo, con tarjeta escrita a mano.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#Champagne #Philipponnat #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+      "caption": "El vino del día 🥂 El regalo que no falla: Philipponnat Royale Réserve Brut\n\nSolo hoy, martes 15 de diciembre: pásate a la boutique a probarlo.\n\nChampagne de Mareuil-sur-Aÿ, de una casa familiar. Pinot Noir con Chardonnay y un toque de Meunier.\n\nManzana, durazno blanco y cítricos, con burbuja fina y un final largo. Para el brindis del 24, con ostiones, sushi o la botana de la cena.\n\nCata hoy hasta las 20:00 en la boutique. Si te convence, te lo envolvemos para regalo con tarjeta escrita a mano.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Hoy, de 10:00 a 20:00\n🛒 v612.mx\n\n#Champagne #Philipponnat #ElVinoDelDía #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
+      "vino_del_dia": "Sí: se cata en la boutique ese día (Coravin en los tranquilos; el Champagne requiere abrir botella)."
     },
     {
       "publish_order": 3,
@@ -58,7 +59,8 @@
       "sku": "TASHY",
       "existencia_12dic": 12,
       "precio": 643,
-      "caption": "Regala mexicano 🍷 Tierra Adentro Syrah\n\nDe Troncoso, Zacatecas: la familia López plantó viña en el altiplano, a más de 2,200 metros, y desde 2010 hace su propio vino. Le llaman «el vino mexicano de altura».\n\nFruta negra madura, chocolate y roble suave. Para los romeritos, el mole, la pierna adobada o una carne asada.\n\nLo tenemos en la boutique y te lo envolvemos para regalo.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#VinoMexicano #Zacatecas #TierraAdentro #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+      "caption": "El vino del día 🍷 Regala mexicano: Tierra Adentro Syrah\n\nSolo hoy, jueves 17 de diciembre: pásate a la boutique a probarlo.\n\nDe Troncoso, Zacatecas: la familia López plantó viña en el altiplano, a más de 2,200 metros, y desde 2010 hace su propio vino. Le llaman «el vino mexicano de altura».\n\nFruta negra madura, chocolate y roble suave. Para los romeritos, el mole, la pierna adobada o una carne asada.\n\nCata hoy hasta las 20:00 en la boutique. Si te convence, te lo envolvemos para regalo.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Hoy, de 10:00 a 20:00\n🛒 v612.mx\n\n#VinoMexicano #Zacatecas #TierraAdentro #ElVinoDelDía #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
+      "vino_del_dia": "Sí: se cata en la boutique ese día (Coravin en los tranquilos; el Champagne requiere abrir botella)."
     },
     {
       "publish_order": 5,
@@ -77,7 +79,8 @@
       "sku": "155JWPN",
       "existencia_12dic": 6,
       "precio": 1408,
-      "caption": "El tinto del 24 🍷 La Crema Sonoma Coast Pinot Noir\n\nDe la costa de Sonoma, en California: un Pinot Noir elegante y fácil de querer. Cereza roja, granada y ciruela, con taninos suaves y una especia tostada muy sutil.\n\nEs el vino para el pavo, la pierna al horno, el salmón o el pato. Y un regalo seguro para quien no sabes qué le gusta.\n\nLo tenemos en la boutique y te lo envolvemos para regalo.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#PinotNoir #SonomaCoast #LaCrema #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+      "caption": "El vino del día 🍷 El tinto del 24: La Crema Sonoma Coast Pinot Noir\n\nSolo hoy, sábado 19 de diciembre: pásate a la boutique a probarlo.\n\nDe la costa de Sonoma, en California: un Pinot Noir elegante y fácil de querer. Cereza roja, granada y ciruela, con taninos suaves y una especia tostada muy sutil.\n\nEs el vino para el pavo, la pierna al horno, el salmón o el pato. Y un regalo seguro para quien no sabes qué le gusta.\n\nCata hoy hasta las 20:00 en la boutique. Si te convence, te lo envolvemos para regalo.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Hoy, de 10:00 a 20:00\n🛒 v612.mx\n\n#PinotNoir #SonomaCoast #LaCrema #ElVinoDelDía #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
+      "vino_del_dia": "Sí: se cata en la boutique ese día (Coravin en los tranquilos; el Champagne requiere abrir botella)."
     },
     {
       "publish_order": 7,
@@ -88,7 +91,8 @@
       "sku": "257ASOREI",
       "existencia_12dic": 7,
       "precio": 594,
-      "caption": "El blanco del 24 🥂 Terra de Asorei Albariño\n\nDel Val do Salnés, en las Rías Baixas, la tierra de Cambados, capital del Albariño: una bodega familiar. Cien por ciento Albariño con seis meses sobre sus lías.\n\nAmarillo pajizo con reflejos verdes, cítricos frescos y acidez viva. Para el bacalao, el ceviche, la almeja chocolata y cualquier marisco de La Paz.\n\nMenos de $600 y queda muy bien envuelto.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#Albariño #RíasBaixas #VinoBlanco #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+      "caption": "El vino del día 🥂 El blanco del 24: Terra de Asorei Albariño\n\nSolo hoy, lunes 21 de diciembre: pásate a la boutique a probarlo.\n\nDel Val do Salnés, en las Rías Baixas, la tierra de Cambados, capital del Albariño: una bodega familiar. Cien por ciento Albariño con seis meses sobre sus lías.\n\nAmarillo pajizo con reflejos verdes, cítricos frescos y acidez viva. Para el bacalao, el ceviche, la almeja chocolata y cualquier marisco de La Paz.\n\nCata hoy hasta las 20:00 en la boutique. Menos de $600 y queda muy bien envuelto.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Hoy, de 10:00 a 20:00\n🛒 v612.mx\n\n#Albariño #RíasBaixas #VinoBlanco #ElVinoDelDía #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
+      "vino_del_dia": "Sí: se cata en la boutique ese día (Coravin en los tranquilos; el Champagne requiere abrir botella)."
     },
     {
       "publish_order": 8,
@@ -107,7 +111,8 @@
       "sku": "130TENUCLA",
       "existencia_12dic": 5,
       "precio": 1715,
-      "caption": "El último regalo 🍷 Tenuta di Arceno Chianti Classico\n\nDe Castelnuovo Berardenga, en el corazón del Chianti Classico. Sangiovese de las parcelas más frescas de la finca.\n\nCereza negra, piel de naranja y cedro; acidez vibrante y taninos pulidos. Para el cordero, una pasta al ragù, carnes rojas o una tabla de quesos curados.\n\nMañana es 24: pásate hoy y te lo dejamos envuelto, con tarjeta escrita a mano.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#ChiantiClassico #Sangiovese #Toscana #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+      "caption": "El vino del día 🍷 El último regalo: Tenuta di Arceno Chianti Classico\n\nSolo hoy, miércoles 23 de diciembre: pásate a la boutique a probarlo.\n\nDe Castelnuovo Berardenga, en el corazón del Chianti Classico. Sangiovese de las parcelas más frescas de la finca.\n\nCereza negra, piel de naranja y cedro; acidez vibrante y taninos pulidos. Para el cordero, una pasta al ragù, carnes rojas o una tabla de quesos curados.\n\nMañana es 24: cata hoy hasta las 20:00 y te lo dejamos envuelto, con tarjeta escrita a mano.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Hoy, de 10:00 a 20:00\n🛒 v612.mx\n\n#ChiantiClassico #Sangiovese #Toscana #ElVinoDelDía #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
+      "vino_del_dia": "Sí: se cata en la boutique ese día (Coravin en los tranquilos; el Champagne requiere abrir botella)."
     }
   ],
   "stories": [
@@ -121,5 +126,6 @@
       "scheduled_date": "2026-12-22",
       "sticker": "Link a v612.mx; subir desde la app"
     }
-  ]
+  ],
+  "vino_del_dia": "15 Philipponnat · 17 Tierra Adentro · 19 La Crema · 21 Terra de Asorei · 23 Tenuta di Arceno. Solo cata, sin descuento. Pendiente: el Champagne no se sirve con Coravin; confirmar si se abre botella el 15 o se deja solo como regalo."
 }
