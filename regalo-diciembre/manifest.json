@@ -4,21 +4,22 @@
   "motivo": "El calendario de V612 se quedó sin publicaciones programadas después del sábado 12 de diciembre, en plena semana de regalo.",
   "estilo": "Ver GUIA-ESTILO.md; plantilla en lib/estilo.mjs",
   "alternancia_de_fondos": "El post anterior del feed (sáb 12, «Honorable», bloque8 ficha) salió en crema. Domingo: navy. Lunes: terracota. Ningún color se repite en posts seguidos.",
-  "estado": "PENDIENTE DE AUTORIZACIÓN — no se publica nada hasta que Sabrina lo apruebe.",
+  "estado": "AUTORIZADO Y CARGADO por Sabrina el 13 de diciembre de 2026.",
   "posts": [
     {
       "scheduled_date": "2026-12-13",
-      "hora": "Mismo día, en cuanto se autorice (la boutique no abre en domingo: no hay hora que proteger)",
+      "hora": "Publicado el mismo domingo 13, 16:25 hora de La Paz (la boutique no abre en domingo: no había hora que proteger).",
       "type": "post",
       "fondo": "navy",
       "filename": "disenos/post-domingo-apartado-2026-12-13.jpg",
       "razon": "Domingo con la boutique cerrada: la pieza no invita a venir, convierte el domingo en apartado para recoger el lunes.",
       "fuente": "bloque5/manifest.json → tienda (horario «Lunes a Sábado 10:00–20:00 · Domingo cerrado», confirmado por Sabrina el 11 nov 2026; pedidos_en_linea: se apartan en v612.mx, se confirman por WhatsApp, se recogen y pagan en tienda). Envoltura y tarjeta escrita a mano: v612.mx/contacto, vía bloque7/manifest.json.",
-      "caption": "El regalo puede quedar listo hoy 🎁\n\nLos domingos la boutique descansa, pero tu regalo no tiene que esperar: aparta tus botellas en v612.mx y mañana las recoges envueltas, con tarjeta escrita a mano.\n\nTe confirmamos el apartado por WhatsApp en cuanto abrimos.\n\n🗓 Hoy, domingo 13: cerrado\n🕙 Mañana, lunes 14: 10:00 a 20:00\n🛒 v612.mx\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n\n#V612WineBoutique #RegalaVino #LaPazBCS #VinoEnLaPaz #VinoBCS #RegalosDeNavidad"
+      "caption": "El regalo puede quedar listo hoy 🎁\n\nLos domingos la boutique descansa, pero tu regalo no tiene que esperar: aparta tus botellas en v612.mx y mañana las recoges envueltas, con tarjeta escrita a mano.\n\nTe confirmamos el apartado por WhatsApp en cuanto abrimos.\n\n🗓 Hoy, domingo 13: cerrado\n🕙 Mañana, lunes 14: 10:00 a 20:00\n🛒 v612.mx\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n\n#V612WineBoutique #RegalaVino #LaPazBCS #VinoEnLaPaz #VinoBCS #RegalosDeNavidad",
+      "ig_post_id": "74878fe1-2357-48b9-9af1-bd387439fd8e"
     },
     {
       "scheduled_date": "2026-12-14",
-      "hora": "07:00 Los Cabos (la hora de siempre del feed)",
+      "hora": "Programado para el lunes 14 a las 07:00 hora de La Paz (14:00 UTC), la hora de siempre del feed.",
       "type": "post",
       "fondo": "terracota",
       "filename": "disenos/post-ayala-brut-majeur-2026-12-14.jpg",
@@ -32,11 +33,13 @@
       "razon": "Diciembre en el feed ha sido casi todo tinto (Gómez Cruzado los días 5, 8, 10 y 12). Hay 15 referencias de espumoso y 47 botellas en tienda, y el espumoso es producto de temporada: después del 31 se cae la demanda.",
       "foto": "Packshot oficial de la casa, de su propia tienda en línea: https://boutique.champagne-ayala.fr/img/p/2/5/1/251.jpg, imagen principal del producto «Ayala Brut Majeur» en boutique.champagne-ayala.fr. Viene con fondo transparente de origen (PNG 1046×1500). La imagen trae botella + estuche; se recortó SOLO la botella (361×1281), porque el estuche es una presentación aparte y no está confirmado que V612 lo incluya. Descartada la foto de catálogo que se usó en el Bloque 7: luz de flash, dominante azul y etiqueta poco legible.",
       "fuente_datos": "Ficha oficial de la casa, https://www.champagne-ayala.fr/champagne/brut-majeur/ — ensamble 55/30/15 con 40% de vinos de reserva, dosificación 6 g/L («faible dosage»), 3 años sobre lías, cata oficial «Or clair, bulle fine / Expressif, délicat agrumes, fleurs et fruits blancs / Équilibrée et fraîche, précise, fruitée», maridaje oficial aperitivo, pescados blancos, crustáceos, aves y quesos añejos. Casa fundada en Aÿ en 1860 por Edmond de Ayala. Sin notas de cata inventadas ni puntuaciones.",
-      "caption": "Ayala Brut Majeur · la botella para brindar 🥂\n\nDe Aÿ, en el corazón de Champagne, donde Edmond de Ayala fundó la casa en 1860. Brut Majeur es su champagne de siempre: 55% Chardonnay, 30% Pinot Noir y 15% Meunier, con una parte importante de vinos de reserva.\n\nTres años sobre lías y una dosificación baja, de 6 g/L: oro claro, burbuja fina, cítricos, flores y fruta blanca. En boca, fresco, preciso y afrutado.\n\nEl aperitivo por excelencia. Aquí pídelo con ostiones, callo de hacha o langostinos; también va con aves y con quesos añejos.\n\nLo tenemos en la boutique y lo envolvemos para regalo.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#Champagne #Ayala #BrutMajeur #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+      "caption": "Ayala Brut Majeur · la botella para brindar 🥂\n\nDe Aÿ, en el corazón de Champagne, donde Edmond de Ayala fundó la casa en 1860. Brut Majeur es su champagne de siempre: 55% Chardonnay, 30% Pinot Noir y 15% Meunier, con una parte importante de vinos de reserva.\n\nTres años sobre lías y una dosificación baja, de 6 g/L: oro claro, burbuja fina, cítricos, flores y fruta blanca. En boca, fresco, preciso y afrutado.\n\nEl aperitivo por excelencia. Aquí pídelo con ostiones, callo de hacha o langostinos; también va con aves y con quesos añejos.\n\nLo tenemos en la boutique y lo envolvemos para regalo.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#Champagne #Ayala #BrutMajeur #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
+      "ig_post_id": "133fba56-19c4-4065-940b-4ad48a82845a"
     }
   ],
   "no_incluido": [
     "Precios: el feed de diciembre no los publica.",
     "Horarios del 24, 25 y 31: no están confirmados; en cuanto Sabrina los dé, conviene un aviso navy con el calendario de la última semana."
-  ]
+  ],
+  "hosting": "Las dos imágenes se sirven desde raw.githubusercontent.com fijadas al commit 1361e9f8b679b09674df8dadcc485b9098cdecb6 (carpeta regalo-diciembre/publicado/), la misma convención que el resto de las publicaciones de diciembre."
 }
