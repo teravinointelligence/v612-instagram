@@ -19,7 +19,10 @@
 //   crustáceos (ostión, callo, langostino), aves y carnes blancas delicadas, quesos añejos.
 // No se inventan notas de cata ni puntuaciones. Sin teléfono en las piezas (pedido de Sabrina, 30 nov 2026).
 //
-// Foto: packshot oficial de Ayala con fondo transparente, el mismo del Bloque 7.
+// Foto: packshot oficial de la casa, de su propia tienda en línea
+// (boutique.champagne-ayala.fr, imagen 251 del producto «Ayala Brut Majeur»), con fondo
+// transparente de origen. Esa imagen trae botella + estuche; se recorta SOLO la botella,
+// porque el estuche es una presentación aparte y V612 no la tiene confirmada.
 // Uso: node regalo-diciembre/build.mjs → regalo-diciembre/disenos/*.jpg
 import { fileURLToPath } from 'node:url';
 import { readFileSync } from 'node:fs';
@@ -58,7 +61,7 @@ const ayala = pageTema(P, 'terracota', '', `
     <div style="height:34px"></div>
     <div class="eyebrow">La botella para brindar</div>
     <div style="display:flex;gap:46px;align-items:center;flex:1;margin-top:6px">
-      <img src="${foto('41AYCH-ayala-brut-majeur.png')}" style="height:790px;margin-left:30px;filter:drop-shadow(0 20px 24px rgba(0,0,0,.3))">
+      <img src="${foto('41AYCH-ayala-brut-majeur-oficial.png')}" style="height:790px;margin-left:30px;filter:drop-shadow(0 20px 24px rgba(0,0,0,.3))">
       <div style="flex:1">
         <div class="h" style="font-size:68px">Ayala<i>Brut Majeur.</i></div>
         <div class="q" style="margin-top:14px;font-size:28px">Champagne · Aÿ, desde 1860</div>
