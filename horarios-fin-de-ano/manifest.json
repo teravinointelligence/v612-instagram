@@ -1,6 +1,6 @@
 {
   "aviso": "Horarios de fin de año 2026 — V612 Wine Boutique",
-  "estado": "SIN PUBLICAR · pendiente de que Sabrina confirme los horarios",
+  "estado": "Horarios confirmados por Sabrina el 2026-12-15. Imagen hospedada y ig_media_assets creado; falta la fila en ig_posts.",
   "motivo": "Entre el 20 de diciembre y el 1 de enero la gente busca activamente «¿a qué hora cierran?». Es el post de la temporada que se consulta, no solo se ve. Además el calendario de V612 quedó vacío después del 14 de diciembre.",
   "fondo": "navy — GUIA-ESTILO.md reserva el navy para avisos, horarios y servicios (la voz de la casa). El post anterior del feed (14 dic, Ayala) fue terracota, así que no se repite fondo.",
   "piezas": {
@@ -12,16 +12,39 @@
     "fuente": "bloque5/manifest.json — confirmado por Sabrina el 2026-11-11"
   },
   "horarios_de_excepcion": [
-    { "dia": "Jueves 24 de diciembre · Nochebuena", "valor": "10:00 — 16:00", "origen": "SUPUESTO, sin confirmar" },
-    { "dia": "Viernes 25 de diciembre · Navidad", "valor": "Cerrado", "origen": "SUPUESTO, sin confirmar" },
-    { "dia": "Jueves 31 de diciembre · Fin de año", "valor": "10:00 — 16:00", "origen": "SUPUESTO, sin confirmar" },
-    { "dia": "Viernes 1 de enero", "valor": "Cerrado", "origen": "SUPUESTO, sin confirmar" }
+    {
+      "dia": "Jueves 24 de diciembre · Nochebuena",
+      "valor": "10:00 — 16:00",
+      "origen": "Confirmado por Sabrina, 2026-12-15"
+    },
+    {
+      "dia": "Viernes 25 de diciembre · Navidad",
+      "valor": "Cerrado",
+      "origen": "Confirmado por Sabrina, 2026-12-15"
+    },
+    {
+      "dia": "Jueves 31 de diciembre · Fin de año",
+      "valor": "10:00 — 16:00",
+      "origen": "Confirmado por Sabrina, 2026-12-15"
+    },
+    {
+      "dia": "Viernes 1 de enero",
+      "valor": "Cerrado",
+      "origen": "Confirmado por Sabrina, 2026-12-15"
+    }
   ],
-  "advertencia": "No publicar sin que Sabrina valide los cuatro horarios. Un horario equivocado manda a un cliente a una puerta cerrada, que es peor que no publicar nada.",
+  "advertencia": "Los domingos 20 y 27 quedan cerrados según el horario de siempre; Sabrina no pidió abrirlos.",
   "caption": "Horarios de fin de año 📌\n\nToma nota de los días que cambian:\n\n🎄 Jueves 24 · Nochebuena — 10:00 a 16:00\n🎄 Viernes 25 · Navidad — cerrado\n✨ Jueves 31 · Fin de año — 10:00 a 16:00\n✨ Viernes 1 de enero — cerrado\n\nEl resto de los días abrimos como siempre: lunes a sábado de 10:00 a 20:00. Domingos cerrado.\n\nSi todavía te falta un regalo, aparta tus botellas en v612.mx y pasa por ellas. Las envolvemos y les ponemos tarjeta escrita a mano, sin costo.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n💬 WhatsApp 624 159 9437\n\n#V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
   "no_incluido": [
     "Domingos 20 y 27 de diciembre: la pieza los deja en «domingos cerrado» según el horario de siempre. Si la boutique abre esos domingos por temporada, hay que agregarlos.",
     "Sábado 26 de diciembre y 2 de enero: quedan cubiertos por el horario de siempre.",
     "Sin número de teléfono dentro de la imagen (pedido de Sabrina, 30 nov 2026). El WhatsApp va solo en el caption."
-  ]
+  ],
+  "hosting": {
+    "commit": "cdda6cbe7c8bb90a96445a6c29ec4f145e83d76a",
+    "feed_public_url": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/cdda6cbe7c8bb90a96445a6c29ec4f145e83d76a/horarios-fin-de-ano/publicado/horarios-fin-de-ano.jpg",
+    "story_public_url": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/cdda6cbe7c8bb90a96445a6c29ec4f145e83d76a/horarios-fin-de-ano/publicado/story-horarios-fin-de-ano.jpg"
+  },
+  "ig_media_asset_id": "d9ba9558-1117-4dc4-bead-ee00adff7c88",
+  "story_se_sube_a_mano": "El publicador de V612 solo maneja post_type=feed; no hay ninguna story en ig_posts. La story la sube Sabrina desde la app, como la del 22 de noviembre (bloque7)."
 }
