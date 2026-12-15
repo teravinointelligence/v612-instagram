@@ -1,6 +1,6 @@
 {
   "aviso": "Horarios de fin de año 2026 — V612 Wine Boutique",
-  "estado": "Publicado el 2026-12-15 en @v612wineboutique (feed). La story la sube Sabrina a mano.",
+  "estado": "Publicado el 2026-12-15 a las 15:06:50 (hora La Paz) en @v612wineboutique, feed. La story la sube Sabrina a mano.",
   "motivo": "Entre el 20 de diciembre y el 1 de enero la gente busca activamente «¿a qué hora cierran?». Es el post de la temporada que se consulta, no solo se ve. Además el calendario de V612 quedó vacío después del 14 de diciembre.",
   "fondo": "navy — GUIA-ESTILO.md reserva el navy para avisos, horarios y servicios (la voz de la casa). El post anterior del feed (14 dic, Ayala) fue terracota, así que no se repite fondo.",
   "piezas": {
@@ -47,5 +47,7 @@
   },
   "ig_media_asset_id": "d9ba9558-1117-4dc4-bead-ee00adff7c88",
   "story_se_sube_a_mano": "El publicador de V612 solo maneja post_type=feed; no hay ninguna story en ig_posts. La story la sube Sabrina desde la app, como la del 22 de noviembre (bloque7).",
-  "ig_post_id": "967e9eb0-69bd-4af2-a361-105877e76b5e"
+  "ig_post_id": "967e9eb0-69bd-4af2-a361-105877e76b5e",
+  "ig_permalink": "https://www.instagram.com/p/Dg_EBmlDQC2/",
+  "ig_media_id": "18122187860322388"
 }
