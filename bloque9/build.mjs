@@ -1,9 +1,12 @@
-// Bloque 9 — Regalos de última hora (14 al 23 de diciembre de 2026).
-// Las cinco fichas de producto son también «El vino del día»: se catan en la boutique el día de su post (pedido de Sabrina, 12 dic).
-// Alterna lámina de servicio/guía (navy) con ficha de producto (crema o terracota), sin repetir fondo en dos posts seguidos.
-// Fotos: catálogo V612 (storage product-images/<SKU>.jpg, sobre tabla de madera) con el fondo recortado con rembg
-// (isnet-general-use, 12 dic 2026) → bloque9/fotos/<SKU>-<nombre>.png. Todas son botellas de vidrio oscuro: fondo claro.
-// Fichas: productor o importador (ver manifest.json → fuentes). Sin añadas ni puntuaciones.
+// Bloque 9 — Regalos de última hora (17 al 23 de diciembre de 2026).
+// Reprogramado el 16 dic: los posts del 13, 14 y 15 fueron otras piezas (regalo listo, Ayala Brut Majeur, horarios de fin de año),
+// así que el bloque se comprime a siete días. Sale Tierra Adentro (pedido de Sabrina) y entra Serra Ferdinandea Rosso;
+// sale Philipponnat (Champagne ya publicado el 14 con Ayala; el vino del día obliga a abrir botella y la casa cambió la etiqueta a «Réserve Perpétuelle»).
+// Las cuatro fichas de producto son también «El vino del día»: se catan en la boutique el día de su post.
+// Alterna fondo en posts seguidos: 17 navy · 18 olivo · 19 crema · 20 navy · 21 terracota · 22 crema · 23 terracota.
+// Fotos: packshots oficiales de cada productor (lacrema.com, terradeasorei.com, Jackson Family Wines/The Key para Tenuta di Arceno,
+// serraferdinandea.com), fondo recortado con rembg isnet-general-use → bloque9/fotos/<SKU>-<nombre>.png. Vidrio oscuro: fondo claro.
+// Fichas: productor (ver manifest.json → fuentes). Sin añadas ni puntuaciones.
 // Uso: node bloque9/build.mjs → bloque9/disenos/*.jpg
 import { fileURLToPath } from 'node:url';
 import { readFileSync } from 'node:fs';
@@ -26,15 +29,19 @@ const portada = (size, { eyebrow, titular, texto, cierre }, top = 0, bottom = 0)
     <div class="grow"></div>
     <div class="foot" style="justify-content:center"><b>${cierre}</b></div><div style="height:${bottom}px"></div>`);
 
-const tabla = (eyebrow, titular, filas, pieHtml, tam = 92) => page(P, '', `
-    ${lock}
+// Lámina de tabla: navy por defecto; con fondo = 'olivo' | 'burdeos' | 'terracota' usa la paleta extendida.
+const tabla = (eyebrow, titular, filas, pieHtml, tam = 92, fondo = null) => {
+  const body = `
+    ${fondo ? lockTema(fondo) : lock}
     <div style="height:56px"></div>
     <div class="eyebrow">${eyebrow}</div>
     <div class="h" style="font-size:${tam}px;margin-top:26px">${titular}</div>
     <div class="grow"></div>
     <div class="tbl">${filas}</div>
     <div class="grow"></div>
-    ${pieHtml}`);
+    ${pieHtml}`;
+  return fondo ? pageTema(P, fondo, '', body) : page(P, '', body);
+};
 const pasos = (xs) => xs.map(([n, t]) => `<div class="tr" style="justify-content:flex-start;gap:36px;padding:24px 0"><span class="n">${n}</span><span class="t" style="font-size:38px">${t}</span></div>`).join('');
 const pares = (xs, fv = 36) => xs.map(([k, v]) => `<div class="tr" style="padding:22px 0"><span class="k">${k}</span><span class="v" style="font-size:${fv}px">${v}</span></div>`).join('');
 
@@ -68,7 +75,7 @@ const ficha = (fondo, { foto, nombre, cursiva, sub, texto, maridaje, pieIzq, pie
 const storyPortada = (eyebrow, titular, texto, cierre) => portada(S, { eyebrow, titular, texto, cierre }, 130, 250);
 
 await render({
-  // Lun 14 · Portada + pasos (carrusel, navy)
+  // Jue 17 · Portada + pasos (carrusel, navy)
   'regalos-01': [P, portada(P, { eyebrow: SERIE, titular: 'Todavía<i>llegas a tiempo.</i>', texto: 'Una botella bien elegida, envuelta y con tarjeta escrita a mano. Lista el mismo día.', cierre: 'Desliza →' })],
   'regalos-02': [P, tabla(SERIE, 'Tres pasos<i>y listo.</i>', pasos([
     ['01', 'Elige la botella<br>o deja que te la propongamos'],
@@ -77,53 +84,40 @@ await render({
   ]), pie('Lunes a sábado · 10:00 — 20:00', '02 / 02'), 100)],
   'story-regalos': [S, storyPortada(SERIE, 'Todavía<i>llegas a tiempo.</i>', 'Botella, envoltura y tarjeta a mano, listas el mismo día.', 'Nuevo post · Regalos de última hora')],
 
-  // Mar 15 · Philipponnat (crema)
-  'philipponnat': [P, ficha('crema', { foto: 'PHILIBRUT-philipponnat-royal-reserve', nombre: 'Philipponnat', cursiva: 'Royale Réserve Brut', sub: 'Champagne · Mareuil-sur-Aÿ, Francia',
-    texto: 'Pinot Noir con Chardonnay y un toque de Meunier. Manzana, durazno blanco y cítricos, con burbuja fina y un final largo.',
-    maridaje: 'El brindis, ostiones, sushi, botana de la cena.', pieIzq: 'Hoy de 10:00 a 20:00', pieDer: 'El regalo que no falla' })],
-
-  // Mié 16 · Guía por presupuesto (navy)
+  // Vie 18 · Guía por presupuesto (olivo)
   'presupuesto': [P, tabla(SERIE, 'Un regalo<i>para cada presupuesto.</i>', pares([
     ['Menos de $600', 'Albariño Terra de Asorei<br>Tapiz Classic Malbec<br>Prosecco Martellozzo'],
-    ['$600 a $1,000', 'Syrah Tierra Adentro<br>Parajes de César Márquez<br>Chablis Icauna'],
+    ['$600 a $1,000', 'Serra Ferdinandea Rosso<br>Parajes de César Márquez<br>Chablis Icauna'],
     ['Más de $1,000', 'Pinot Noir La Crema<br>Chianti Classico Tenuta di Arceno<br>Champagne Philipponnat'],
-  ], 34), pie('Todos en boutique · ' + TIENDA.sitio, TIENDA.ig), 88)],
-
-  // Jue 17 · Tierra Adentro (terracota)
-  'tierra-adentro': [P, ficha('terracota', { foto: 'TASHY-tierra-adentro-syrah', nombre: 'Tierra Adentro', cursiva: 'Syrah', sub: 'Troncoso, Zacatecas · México',
-    texto: 'El vino mexicano de altura: viñedos a más de 2,200 metros, en el altiplano. Fruta negra madura, chocolate y roble suave.',
-    maridaje: 'Romeritos, mole, pierna adobada, carnes asadas.', pieIzq: 'Hoy de 10:00 a 20:00', pieDer: 'Regala mexicano' })],
-
-  // Vie 18 · La mesa del 24 (navy)
-  'mesa-24': [P, tabla('La mesa del 24', 'Un vino<i>para cada platillo.</i>', pares([
-    ['Para brindar', 'Champagne Philipponnat'],
-    ['Pavo o pierna', 'Pinot Noir La Crema'],
-    ['Bacalao y mariscos', 'Albariño Terra de Asorei'],
-    ['Romeritos y mole', 'Syrah Tierra Adentro'],
-    ['Cordero y carnes rojas', 'Chianti Classico Tenuta di Arceno'],
-  ], 38), pie('Pide para recoger · ' + TIENDA.sitio, TIENDA.ig), 92)],
+  ], 34), pie('Todos en boutique · ' + TIENDA.sitio, TIENDA.ig), 88, 'olivo')],
 
   // Sáb 19 · La Crema (crema)
   'la-crema': [P, ficha('crema', { foto: '155JWPN-la-crema-sonoma-pinot-noir', nombre: 'La Crema', cursiva: 'Pinot Noir', sub: 'Sonoma Coast · California, EUA',
     texto: 'Cereza roja, granada y ciruela, con taninos suaves y una especia tostada muy sutil. Elegante y fácil de querer.',
     maridaje: 'Pavo, pierna al horno, salmón, pato.', pieIzq: 'Hoy de 10:00 a 20:00', pieDer: 'El tinto del 24' })],
 
+  // Dom 20 · La mesa del 24 (navy)
+  'mesa-24': [P, tabla('La mesa del 24', 'Un vino<i>para cada platillo.</i>', pares([
+    ['Para brindar', 'Champagne Philipponnat'],
+    ['Pavo o pierna', 'Pinot Noir La Crema'],
+    ['Bacalao y mariscos', 'Albariño Terra de Asorei'],
+    ['Romeritos y mole', 'Serra Ferdinandea Rosso'],
+    ['Cordero y carnes rojas', 'Chianti Classico Tenuta di Arceno'],
+  ], 38), pie('Pide para recoger · ' + TIENDA.sitio, TIENDA.ig), 92)],
+
   // Lun 21 · Terra de Asorei (terracota)
   'asorei': [P, ficha('terracota', { foto: '257ASOREI-terra-de-asorei-albarino', nombre: 'Terra de Asorei', cursiva: 'Albariño sobre lías', sub: 'DO Rías Baixas · Val do Salnés, Galicia',
-    texto: 'Albariño del Val do Salnés con seis meses sobre sus lías. Amarillo pajizo con reflejos verdes, cítricos frescos y acidez viva.',
+    texto: 'Seis familias bodegueras de Cambados en una sola bodega. Cien por ciento Albariño, seis meses sobre sus lías: cítricos, hierbas y durazno, fresco y con cuerpo.',
     maridaje: 'Bacalao, ceviche, almeja chocolata, mariscos.', pieIzq: 'Hoy de 10:00 a 20:00', pieDer: 'El blanco del 24' })],
 
-  // Mar 22 · Faltan dos días (navy)
-  'dos-dias': [P, tabla(SERIE, 'Faltan<i>dos días.</i>', pares([
-    ['Más de $2,000', 'Bolsa V612 para 6 botellas'],
-    ['Más de $3,500', 'Bolsa + descorchador'],
-    ['Más de $5,000', 'Bolsa + descorchador<br>+ 2 copas grabadas V612'],
-    ['Horario', 'Lunes a sábado<br>10:00 — 20:00'],
-  ], 36), pie('Cortesías hasta agotar existencias', TIENDA.sitio), 100)],
-  'story-dos-dias': [S, storyPortada(SERIE, 'Faltan<i>dos días.</i>', 'Botella, envoltura y tarjeta a mano, listas el mismo día. Pide para recoger.', 'Lunes a sábado · 10:00 — 20:00')],
+  // Mar 22 · Serra Ferdinandea (crema) — «faltan dos días»
+  'serra': [P, ficha('crema', { foto: 'SERRAROUGE-serra-ferdinandea-rosso', nombre: 'Serra Ferdinandea', cursiva: 'Rosso', sub: 'Nero d’Avola y Syrah · DOC Sicilia, Agrigento',
+    texto: 'Viñedo orgánico de las familias Oddo y Planeta. Cacao, pimienta blanca, enebro y orégano siciliano; denso y con un final fresco.',
+    maridaje: 'Romeritos, mole, pierna adobada, carnes asadas.', pieIzq: 'Hoy de 10:00 a 20:00', pieDer: 'Faltan dos días' })],
+  'story-dos-dias': [S, storyPortada(SERIE, 'Faltan<i>dos días.</i>', 'Botella, envoltura y tarjeta a mano, listas el mismo día. Pide para recoger.', 'Hoy y mañana · 10:00 — 20:00')],
 
-  // Mié 23 · Tenuta di Arceno (crema)
-  'arceno': [P, ficha('crema', { foto: '130TENUCLA-tenuta-di-arceno-chianti-classico', nombre: 'Tenuta di Arceno', cursiva: 'Chianti Classico', sub: 'DOCG Chianti Classico · Castelnuovo Berardenga, Toscana',
+  // Mié 23 · Tenuta di Arceno (terracota)
+  'arceno': [P, ficha('terracota', { foto: '130TENUCLA-tenuta-di-arceno-chianti-classico', nombre: 'Tenuta di Arceno', cursiva: 'Chianti Classico', sub: 'DOCG Chianti Classico · Castelnuovo Berardenga, Toscana',
     texto: 'Sangiovese de las parcelas más frescas de la finca. Cereza negra, piel de naranja y cedro; acidez vibrante y taninos pulidos.',
     maridaje: 'Cordero, pasta al ragù, carnes rojas, quesos curados.', pieIzq: 'Hoy de 10:00 a 20:00', pieDer: 'El último regalo' })],
 }, OUT);
