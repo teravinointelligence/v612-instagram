@@ -1,7 +1,7 @@
 {
   "bloque": 9,
   "tema": "Regalos de última hora: botellas para regalar del 17 al 23 de diciembre. Las cuatro fichas de producto son también «El vino del día» (cata en la boutique ese día).",
-  "schedule": "16 dic (carrusel, publicado) · por programar: 17 al 23 de diciembre de 2026 · 7am Los Cabos (14:00 UTC)",
+  "schedule": "16 dic carrusel (publicado) · 17, 18, 19, 21, 22 y 23 dic programados a 7am Los Cabos (14:00 UTC) · 20 dic (domingo) sin post",
   "cambios_16dic": [
     "Reprogramado: los posts del 13, 14 y 15 fueron otras piezas (regalo listo hoy, Ayala Brut Majeur, horarios de fin de año), así que el bloque pasa de 9 a 7 días.",
     "Sale Tierra Adentro Syrah (pedido de Sabrina, 12 dic). Entra Serra Ferdinandea Rosso (SERRAROUGE, $949, 6 en v612).",
@@ -28,7 +28,7 @@
     "Precios: solo rangos en la guía del 18; ningún post menciona precio exacto salvo «menos de $600» (Asorei).",
     "Si Sabrina quiere Philipponnat como vino del día, hay que abrir botella (no va con Coravin) y usar foto propia de la etiqueta Royale Réserve."
   ],
-  "fondo_feed": "15 dic horarios (navy) → 17 navy → 18 olivo → 19 crema → 20 navy → 21 terracota → 22 crema → 23 terracota. Botellas de vidrio oscuro: fondo claro.",
+  "fondo_feed": "16 navy carrusel → 17 olivo → 18 navy → 19 crema → 21 terracota → 22 crema → 23 terracota. Botellas de vidrio oscuro: fondo claro.",
   "estilo": "Ver GUIA-ESTILO.md; plantilla en lib/estilo.mjs; script bloque9/build.mjs",
   "posts": [
     {
@@ -51,14 +51,32 @@
     },
     {
       "publish_order": 2,
-      "scheduled_date": "2026-12-18",
+      "scheduled_date": "2026-12-17",
       "type": "post",
       "fondo": "olivo",
       "filename": "disenos/presupuesto.jpg",
-      "caption": "Un regalo para cada presupuesto 🎁\n\nNo hace falta gastar de más para regalar bien. Tres rangos, nueve botellas que tenemos en la boutique:\n\n✦ Menos de $600: Albariño Terra de Asorei, Tapiz Classic Malbec, Prosecco Martellozzo.\n✦ De $600 a $1,000: Serra Ferdinandea Rosso, Parajes de César Márquez, Chablis Icauna.\n✦ Más de $1,000: Pinot Noir La Crema, Chianti Classico Tenuta di Arceno, Champagne Philipponnat.\n\nCuéntanos para quién es y lo armamos contigo. Envoltura y tarjeta a mano, sin costo.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#GuíaDeRegalos #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+      "caption": "Un regalo para cada presupuesto 🎁\n\nNo hace falta gastar de más para regalar bien. Tres rangos, nueve botellas que tenemos en la boutique:\n\n✦ Menos de $600: Albariño Terra de Asorei, Tapiz Classic Malbec, Prosecco Martellozzo.\n✦ De $600 a $1,000: Serra Ferdinandea Rosso, Parajes de César Márquez, Chablis Icauna.\n✦ Más de $1,000: Pinot Noir La Crema, Chianti Classico Tenuta di Arceno, Champagne Philipponnat.\n\nCuéntanos para quién es y lo armamos contigo. Envoltura y tarjeta a mano, sin costo.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00\n🛒 v612.mx\n\n#GuíaDeRegalos #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
+      "programado": {
+        "ig_posts_id": "31f14d2d-b040-4057-aeaa-bd0e7e65f2fc",
+        "scheduled_at_utc": "2026-12-17 14:00:00+00",
+        "status": "scheduled"
+      }
     },
     {
       "publish_order": 3,
+      "scheduled_date": "2026-12-18",
+      "type": "post",
+      "fondo": "navy",
+      "filename": "disenos/mesa-24.jpg",
+      "caption": "La mesa del 24 🍽️ Un vino para cada platillo\n\n✦ Para brindar: Champagne Philipponnat.\n✦ Pavo o pierna: Pinot Noir La Crema.\n✦ Bacalao y mariscos: Albariño Terra de Asorei.\n✦ Romeritos y mole: Serra Ferdinandea Rosso.\n✦ Cordero y carnes rojas: Chianti Classico Tenuta di Arceno.\n\nSi llevas el vino a casa de alguien, dinos qué van a cenar y te decimos cuál.\n\nPásate hoy o mañana sábado por tus botellas: las envolvemos y les ponemos tarjeta escrita a mano, sin costo. O apártalas en v612.mx y las recoges listas.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Hoy, de 10:00 a 20:00 · Jueves 24, de 10:00 a 16:00\n🛒 v612.mx\n\n#MaridajeBCS #Nochebuena #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
+      "programado": {
+        "ig_posts_id": "9c1c3064-06ac-4e66-9e0b-309e860bd917",
+        "scheduled_at_utc": "2026-12-18 14:00:00+00",
+        "status": "scheduled"
+      }
+    },
+    {
+      "publish_order": 4,
       "scheduled_date": "2026-12-19",
       "type": "post",
       "fondo": "crema",
@@ -67,15 +85,12 @@
       "existencia_16dic": 6,
       "precio": 1408,
       "caption": "El vino del día 🍷 El tinto del 24: La Crema Sonoma Coast Pinot Noir\n\nSolo hoy, sábado 19 de diciembre: pásate a la boutique a probarlo.\n\nDe la costa de Sonoma, en California: un Pinot Noir elegante y fácil de querer. Cereza roja, granada y ciruela, con taninos suaves y una especia tostada muy sutil.\n\nEs el vino para el pavo, la pierna al horno, el salmón o el pato. Y un regalo seguro para quien no sabes qué le gusta.\n\nCata hoy hasta las 20:00 en la boutique. Si te convence, te lo envolvemos para regalo con tarjeta escrita a mano.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Hoy, de 10:00 a 20:00\n🛒 v612.mx\n\n#PinotNoir #SonomaCoast #LaCrema #ElVinoDelDía #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
-      "vino_del_dia": "Sí: se cata en la boutique ese día con Coravin. Solo cata, sin descuento."
-    },
-    {
-      "publish_order": 4,
-      "scheduled_date": "2026-12-20",
-      "type": "post",
-      "fondo": "navy",
-      "filename": "disenos/mesa-24.jpg",
-      "caption": "La mesa del 24 🍽️ Un vino para cada platillo\n\n✦ Para brindar: Champagne Philipponnat.\n✦ Pavo o pierna: Pinot Noir La Crema.\n✦ Bacalao y mariscos: Albariño Terra de Asorei.\n✦ Romeritos y mole: Serra Ferdinandea Rosso.\n✦ Cordero y carnes rojas: Chianti Classico Tenuta di Arceno.\n\nSi llevas el vino a casa de alguien, dinos qué van a cenar y te decimos cuál.\n\nHoy domingo la boutique descansa: aparta tus botellas en v612.mx y mañana las recoges envueltas, con tarjeta escrita a mano.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, 10:00 a 20:00 · Jueves 24, de 10:00 a 16:00\n🛒 v612.mx\n\n#MaridajeBCS #Nochebuena #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS"
+      "vino_del_dia": "Sí: se cata en la boutique ese día con Coravin. Solo cata, sin descuento.",
+      "programado": {
+        "ig_posts_id": "6ba34dc9-a013-42a0-935e-31b601f155bf",
+        "scheduled_at_utc": "2026-12-19 14:00:00+00",
+        "status": "scheduled"
+      }
     },
     {
       "publish_order": 5,
@@ -87,7 +102,12 @@
       "existencia_16dic": 7,
       "precio": 594,
       "caption": "El vino del día 🥂 El blanco del 24: Terra de Asorei Albariño\n\nSolo hoy, lunes 21 de diciembre: pásate a la boutique a probarlo.\n\nTerra de Asorei nació de una hermandad. Seis familias de Cambados, la capital del Albariño, con generaciones de viña en el Val do Salnés, decidieron unirse en 2008 y en 2015 levantaron una sola bodega. Las «A» de la etiqueta son ellas: Adega, Albariño, Auténtico, Arte Atlántica con Amor.\n\nSesenta hectáreas en las Rías Baixas, algunas con cepas centenarias, vendimia a mano y cien por ciento Albariño con seis meses sobre sus lías. Amarillo pajizo con reflejos verdes; cítricos, hierbas frescas y durazno; fresco, con cuerpo y un final largo.\n\nPara el bacalao, el ceviche, la almeja chocolata y cualquier marisco de La Paz.\n\nCata hoy hasta las 20:00 en la boutique. Menos de $600 y queda muy bien envuelto.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Hoy, de 10:00 a 20:00\n🛒 v612.mx\n\n#Albariño #RíasBaixas #TerraDeAsorei #VinoBlanco #ElVinoDelDía #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
-      "vino_del_dia": "Sí: se cata en la boutique ese día con Coravin. Solo cata, sin descuento."
+      "vino_del_dia": "Sí: se cata en la boutique ese día con Coravin. Solo cata, sin descuento.",
+      "programado": {
+        "ig_posts_id": "31d78e8b-e663-4134-9a77-2b6d5d0d72c6",
+        "scheduled_at_utc": "2026-12-21 14:00:00+00",
+        "status": "scheduled"
+      }
     },
     {
       "publish_order": 6,
@@ -99,7 +119,12 @@
       "existencia_16dic": 6,
       "precio": 949,
       "caption": "Faltan dos días 🎄 El vino del día: Serra Ferdinandea Rosso\n\nSolo hoy, martes 22 de diciembre: pásate a la boutique a probarlo.\n\nDe Sambuca di Sicilia, en Agrigento: un viñedo orgánico que une a dos familias del vino, Oddo y Planeta. Mitad Nero d’Avola, mitad Syrah; fermentación espontánea y un año en fudres grandes de roble.\n\nCacao, pimienta blanca, enebro y orégano siciliano. En boca es denso, con taninos amables y un final fresco, casi mentolado. Para los romeritos, el mole, la pierna adobada o una carne asada.\n\nSi todavía te falta un regalo, hoy y mañana estamos de 10:00 a 20:00. Envoltura y tarjeta a mano, sin costo. Y todo diciembre, lo que te llevas va acompañado:\n\n🥂 Más de $2,000 — bolsa V612 para 6 botellas\n🥂 Más de $3,500 — bolsa + descorchador\n🥂 Más de $5,000 — bolsa + descorchador + 2 copas grabadas V612\n\nAplica el nivel más alto de tu compra, no es acumulable y es hasta agotar existencias.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Hoy, de 10:00 a 20:00\n🛒 v612.mx\n\n#Sicilia #NeroDAvola #SerraFerdinandea #ElVinoDelDía #CortesíasV612 #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
-      "vino_del_dia": "Sí: se cata en la boutique ese día con Coravin. Solo cata, sin descuento."
+      "vino_del_dia": "Sí: se cata en la boutique ese día con Coravin. Solo cata, sin descuento.",
+      "programado": {
+        "ig_posts_id": "151998e4-55f1-4b3e-99d3-a3c3625561c7",
+        "scheduled_at_utc": "2026-12-22 14:00:00+00",
+        "status": "scheduled"
+      }
     },
     {
       "publish_order": 7,
@@ -111,7 +136,12 @@
       "existencia_16dic": 5,
       "precio": 1715,
       "caption": "El vino del día 🍷 El último regalo: Tenuta di Arceno Chianti Classico\n\nSolo hoy, miércoles 23 de diciembre: pásate a la boutique a probarlo.\n\nDe Castelnuovo Berardenga, en el corazón del Chianti Classico. Sangiovese de las parcelas más frescas de la finca.\n\nCereza negra, piel de naranja y cedro; acidez vibrante y taninos pulidos. Para el cordero, una pasta al ragù, carnes rojas o una tabla de quesos curados.\n\nCata hoy hasta las 20:00 y te lo dejamos envuelto, con tarjeta escrita a mano. Mañana 24 abrimos de 10:00 a 16:00.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Hoy, de 10:00 a 20:00\n🛒 v612.mx\n\n#ChiantiClassico #Sangiovese #Toscana #ElVinoDelDía #RegalaVino #V612WineBoutique #LaPazBCS #VinoEnLaPaz #VinoBCS",
-      "vino_del_dia": "Sí: se cata en la boutique ese día con Coravin. Solo cata, sin descuento."
+      "vino_del_dia": "Sí: se cata en la boutique ese día con Coravin. Solo cata, sin descuento.",
+      "programado": {
+        "ig_posts_id": "5bbe2173-d67c-4f8f-8caf-98491ef8bac7",
+        "scheduled_at_utc": "2026-12-23 14:00:00+00",
+        "status": "scheduled"
+      }
     }
   ],
   "stories": [
@@ -127,5 +157,5 @@
     }
   ],
   "vino_del_dia": "19 La Crema · 21 Terra de Asorei · 22 Serra Ferdinandea · 23 Tenuta di Arceno. Solo cata con Coravin, sin descuento.",
-  "propuesta_reacomodo_16dic": "Al adelantar el carrusel al 16, el 17 queda para la guía de presupuesto y el 18 para la mesa del 24 (caption sin la línea de domingo). El 20 (domingo) queda sin post. Pendiente de autorización."
+  "autorizacion": "Sabrina, 16 dic 2026: «Publica algo hoy» (carrusel) y «Si» (resto del bloque con reacomodo)."
 }
