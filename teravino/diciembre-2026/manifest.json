@@ -1,0 +1,32 @@
+{
+  "bloque": "TERAVINO · cierre de 2026 (23, 25, 28, 30 y 31 de diciembre)",
+  "cuenta": "@teravinowine",
+  "estado": "Imágenes hechas, hospedadas y ligadas a sus cinco borradores en ig_posts. Los borradores siguen en status = draft: no se publican hasta que Sabrina autorice pasarlos a scheduled.",
+  "motivo": "Los cinco posts tenían caption desde el 29 de noviembre pero media_asset_ids vacío; el cron los iba a saltar y la cuenta se quedaba sin nada después del 21 de diciembre.",
+  "formato": "1080x1080, igual que las piezas ya programadas del 16, 18 y 21 de diciembre (serie diciembre-2026, paleta blanca-navideña). Foto a sangre, marco carmesí, TERAVINO arriba a la izquierda, chapa arriba a la derecha, bloque de texto abajo sobre velo blanco.",
+  "fotos": {
+    "origen": "Generadas con Higgsfield (modelo gpt_image_2_6) y compuestas con build.mjs. Es el método documentado de la serie: ig_media_assets.metadata.source = higgsfield+compose.",
+    "costo": "6 créditos de Higgsfield: 5 fotos + 1 repetición.",
+    "repeticion": "La del 31 se generó dos veces. La primera salió con copas flauta, y la pieza del 30 enseña justo lo contrario («copa, no flauta»). Se rehízo con copa de vino blanco.",
+    "reglas": "Ninguna etiqueta legible (todas las botellas salen con etiqueta en blanco) y ninguna cara: solo manos."
+  },
+  "hosting": {
+    "commit": "77ff1a3e6fc6c837a3392abe864e8bc50fd5cf11",
+    "base": "https://raw.githubusercontent.com/teravinointelligence/v612-instagram/77ff1a3e6fc6c837a3392abe864e8bc50fd5cf11/teravino/diciembre-2026/publicado/",
+    "nota": "Las piezas anteriores de TERAVINO viven en el storage de Supabase. Estas van por GitHub raw porque desde esta sesión no hay forma de subir a ese storage; al publicador le da igual, solo lee public_url."
+  },
+  "piezas": [
+    { "archivo": "dic23-momento-08-nochebuena.jpg", "programado": "2026-12-23 08:00 (La Paz)", "ig_post_id": "3e10537b-6127-4fac-bdaf-576b74beb183", "ig_media_asset_id": "0cd87dc0-90eb-496a-86c2-121b20a5362f", "titular": "La Nochebuena.", "chapa": "El Momento · 08" },
+    { "archivo": "dic25-feliz-navidad.jpg", "programado": "2026-12-25 08:00 (La Paz)", "ig_post_id": "70626487-73af-4ca7-8e8d-4616adc94b45", "ig_media_asset_id": "ad1a6144-7f41-4ab7-83d3-bdf9ca7d21cd", "titular": "Feliz Navidad.", "chapa": "25 de diciembre" },
+    { "archivo": "dic28-cierre-2026.jpg", "programado": "2026-12-28 08:00 (La Paz)", "ig_post_id": "715f8fbb-2cdd-4e6f-a1d5-17aa849f00d8", "ig_media_asset_id": "50642ccb-ca0f-469b-9782-9b91620c27fb", "titular": "Lo que nos dejó 2026.", "chapa": "2026" },
+    { "archivo": "dic30-servir-la-burbuja.jpg", "programado": "2026-12-30 08:00 (La Paz)", "ig_post_id": "ac47aeb3-25b8-4021-9cc5-1666b4e1931b", "ig_media_asset_id": "c6f12c77-89f8-4c6a-88e2-6ca04f9d8eea", "titular": "Tres cosas antes de abrir.", "chapa": "Antes del 31" },
+    { "archivo": "dic31-momento-09-medianoche.jpg", "programado": "2026-12-31 18:30 (La Paz)", "ig_post_id": "5375cdbe-8148-4ca0-86c2-b272da350988", "ig_media_asset_id": "58d59334-83fa-414a-97a3-c8a86b18aed2", "titular": "La medianoche.", "chapa": "El Momento · 09" }
+  ],
+  "captions": "No se tocaron. Son los que ya estaban escritos en ig_posts desde el 29 de noviembre.",
+  "pendiente_de_sabrina": [
+    "Autorizar el paso de draft a scheduled (los cinco, o solo algunos).",
+    "El caption del 28 dice «nuevas bodegas en la cava, nuevos restaurantes y hoteles en la ruta». Es una afirmación de hechos sobre 2026 que nadie verificó en esta sesión.",
+    "El caption del 30 trae el teléfono 624 178 3189. No se verificó que sea el número vigente de TERAVINO.",
+    "La numeración de El Momento va desordenada: 10 y 11 salieron en octubre; 07, 08 y 09 salen en diciembre."
+  ]
+}
