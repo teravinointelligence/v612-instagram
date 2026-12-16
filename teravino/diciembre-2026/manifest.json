@@ -16,17 +16,52 @@
     "nota": "Las piezas anteriores de TERAVINO viven en el storage de Supabase. Estas van por GitHub raw porque desde esta sesión no hay forma de subir a ese storage; al publicador le da igual, solo lee public_url."
   },
   "piezas": [
-    { "archivo": "dic23-momento-08-nochebuena.jpg", "programado": "2026-12-23 08:00 (La Paz)", "ig_post_id": "3e10537b-6127-4fac-bdaf-576b74beb183", "ig_media_asset_id": "0cd87dc0-90eb-496a-86c2-121b20a5362f", "titular": "La Nochebuena.", "chapa": "El Momento · 08" },
-    { "archivo": "dic25-feliz-navidad.jpg", "programado": "2026-12-25 08:00 (La Paz)", "ig_post_id": "70626487-73af-4ca7-8e8d-4616adc94b45", "ig_media_asset_id": "ad1a6144-7f41-4ab7-83d3-bdf9ca7d21cd", "titular": "Feliz Navidad.", "chapa": "25 de diciembre" },
-    { "archivo": "dic28-cierre-2026.jpg", "programado": "2026-12-28 08:00 (La Paz)", "ig_post_id": "715f8fbb-2cdd-4e6f-a1d5-17aa849f00d8", "ig_media_asset_id": "50642ccb-ca0f-469b-9782-9b91620c27fb", "titular": "Lo que nos dejó 2026.", "chapa": "2026" },
-    { "archivo": "dic30-servir-la-burbuja.jpg", "programado": "2026-12-30 08:00 (La Paz)", "ig_post_id": "ac47aeb3-25b8-4021-9cc5-1666b4e1931b", "ig_media_asset_id": "c6f12c77-89f8-4c6a-88e2-6ca04f9d8eea", "titular": "Tres cosas antes de abrir.", "chapa": "Antes del 31" },
-    { "archivo": "dic31-momento-09-medianoche.jpg", "programado": "2026-12-31 18:30 (La Paz)", "ig_post_id": "5375cdbe-8148-4ca0-86c2-b272da350988", "ig_media_asset_id": "58d59334-83fa-414a-97a3-c8a86b18aed2", "titular": "La medianoche.", "chapa": "El Momento · 09" }
+    {
+      "archivo": "dic23-momento-08-nochebuena.jpg",
+      "programado": "2026-12-23 08:00 (La Paz)",
+      "ig_post_id": "3e10537b-6127-4fac-bdaf-576b74beb183",
+      "ig_media_asset_id": "0cd87dc0-90eb-496a-86c2-121b20a5362f",
+      "titular": "La Nochebuena.",
+      "chapa": "El Momento · 08"
+    },
+    {
+      "archivo": "dic25-feliz-navidad.jpg",
+      "programado": "2026-12-25 08:00 (La Paz)",
+      "ig_post_id": "70626487-73af-4ca7-8e8d-4616adc94b45",
+      "ig_media_asset_id": "ad1a6144-7f41-4ab7-83d3-bdf9ca7d21cd",
+      "titular": "Feliz Navidad.",
+      "chapa": "25 de diciembre"
+    },
+    {
+      "archivo": "dic28-cierre-2026.jpg",
+      "programado": "2026-12-28 08:00 (La Paz)",
+      "ig_post_id": "715f8fbb-2cdd-4e6f-a1d5-17aa849f00d8",
+      "ig_media_asset_id": "50642ccb-ca0f-469b-9782-9b91620c27fb",
+      "titular": "Lo que nos dejó 2026.",
+      "chapa": "2026"
+    },
+    {
+      "archivo": "dic30-servir-la-burbuja.jpg",
+      "programado": "2026-12-30 08:00 (La Paz)",
+      "ig_post_id": "ac47aeb3-25b8-4021-9cc5-1666b4e1931b",
+      "ig_media_asset_id": "c6f12c77-89f8-4c6a-88e2-6ca04f9d8eea",
+      "titular": "Tres cosas antes de abrir.",
+      "chapa": "Antes del 31"
+    },
+    {
+      "archivo": "dic31-momento-09-medianoche.jpg",
+      "programado": "2026-12-31 18:30 (La Paz)",
+      "ig_post_id": "5375cdbe-8148-4ca0-86c2-b272da350988",
+      "ig_media_asset_id": "58d59334-83fa-414a-97a3-c8a86b18aed2",
+      "titular": "La medianoche.",
+      "chapa": "El Momento · 09"
+    }
   ],
   "captions": "No se tocaron. Son los que ya estaban escritos en ig_posts desde el 29 de noviembre.",
   "pendiente_de_sabrina": [
     "Autorizar el paso de draft a scheduled (los cinco, o solo algunos).",
     "El caption del 28 dice «nuevas bodegas en la cava, nuevos restaurantes y hoteles en la ruta». Es una afirmación de hechos sobre 2026 que nadie verificó en esta sesión.",
-    "El caption del 30 trae el teléfono 624 178 3189. No se verificó que sea el número vigente de TERAVINO.",
+    "El caption del 30 trae el teléfono 624 178 3189. Es el mismo que aparece en 8 publicaciones anteriores de la cuenta y el único que se ha usado; no se confirmó con Sabrina que siga vigente.",
     "La numeración de El Momento va desordenada: 10 y 11 salieron en octubre; 07, 08 y 09 salen en diciembre."
   ]
 }
