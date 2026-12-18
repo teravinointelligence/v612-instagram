@@ -42,6 +42,8 @@ node --env-file=.env.local scripts/seed-instagram.mjs \
 - No repetir marcas entre bloques consecutivos
 - Alternar: post de producto → post educativo/lifestyle
 - Publicar 7am Los Cabos (14:00 UTC)
+- **Dos horas de separación entre posts del mismo día.** Cuando el vino del día (u otra promoción) cae el mismo día que un post editorial de las 7:00, va a las 9:00 Los Cabos (16:00 UTC) o después. Pedido de Sabrina, 4 dic 2026: ese día el vino del día salió a las 8:23 y quedó pegado al post de las 7:00.
+- **Las fechas se fijan en hora de La Paz / Los Cabos (UTC−7), no en UTC.** El reloj del entorno corre en UTC y después de las 17:00 locales ya marca el día siguiente: «mañana» se interpreta mal. Confirmar el día local antes de escribir una fecha en una pieza o programar un post.
 - Hashtags: siempre incluir `#V612WineBoutique` y `#MaridajeBCS` (o el tema del bloque)
 
 ## Diseños tipográficos (Bloque 5)
