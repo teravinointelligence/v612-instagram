@@ -19,6 +19,8 @@ Cada bloque cubre ~12 publicaciones (2 semanas) con un tema editorial.
 
 Fuera de bloque: `efemerides/` (fechas del vino), `avisos/` (cierres y horarios), `promos/` (promociones de un día en tienda, p. ej. «El vino del día») y `destacados/` (vinos destacados de la semana, sin descuento).
 
+**Desde diciembre 2026** el formato base es el Reel grabado en tienda. Las reglas están en `diciembre/BRIEF.md` (sin precios, sin el 624 159 9437, solo etiquetas con existencia en Tienda V612, nada sin aprobación de Sabrina) y las fichas semanales en `diciembre/fichas-*.md`.
+
 ## Cómo seedear un bloque
 
 ```bash

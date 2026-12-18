@@ -91,7 +91,7 @@ await render({
   // 3 · Pancrudo
   'gc-pancrudo-01': [P, ficha({ foto: 'pancrudo', nombre: 'Pancrudo', cursiva: 'Selección Terroir', sub: 'DOCa Rioja · Badarán',
     texto: 'Garnacha de viñas viejas en vaso, cara norte, a 650 m. Frambuesa silvestre, flores y un fondo mineral y salino.',
-    maridaje: 'Tostadas de atún, pescado zarandeado, tacos de lechón.', pieIzq: 'Bajo pedido · WhatsApp ' + TIENDA.whatsapp, n: '01 / 02' })],
+    maridaje: 'Tostadas de atún, pescado zarandeado, tacos de lechón.', pieIzq: 'En boutique', n: '01 / 02' })],
   'gc-pancrudo-02': [P, tabla('Pancrudo · La ficha', 'La Garnacha<i>del límite.</i>', [
     ['Uva', '100% Garnacha'],
     ['Origen', 'Badarán, Alto Najerilla<br>650 m, orientación norte'],
