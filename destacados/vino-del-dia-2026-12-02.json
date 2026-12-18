@@ -1,0 +1,31 @@
+{
+  "fecha": "2026-12-02",
+  "type": "story",
+  "programa": "El vino del día (cata con Coravin en la boutique). Llena el miércoles 2, que quedó sin publicación en el feed al mover Bruma Ocho al viernes 4.",
+  "pedido": "Sabrina, 1 dic 2026 (noche): «ármame la story del vino del día» para el miércoles 2.",
+  "filename": "disenos/story-vino-del-dia-nada-2026-12-02.jpg",
+  "script": "vino-del-dia-2026-12-02.mjs",
+  "fondo": "crema (vidrio oscuro Albeisa → fondo claro), como los vinos del día del 30 nov y 1 dic",
+  "mecanica": "Solo cata en la boutique, sin descuento.",
+  "publicacion": "Propuesta: por la API de Instagram el miércoles 2 a las 9:00 Los Cabos, como la story de L'Excessive. Sin stickers; «Apártalo en v612.mx» va escrito. Sin teléfono.",
+  "seleccion": {
+    "criterio": "Supabase v612 (products, inventory_levels almacén v612, pos_sales 30 días), consultado el 1 dic 2026 a las 19:30 Los Cabos. Vino con rotación, sin remate, de una marca no destacada este mes y con foto oficial en el sitio del productor.",
+    "descartadas": "Bruma (vino del día 1 dic y post del 4 dic), Discográfica (30 nov), Lechuza (23 y 25 nov), Gómez Cruzado (desde el 5 dic), L'Excessive (story del 4 dic), Chapoutier, Ayala, Lassègue, Roseblood, Fleurie, Bogle, Hampton Water (destacados este mes) y todo lo marcado en remate.",
+    "alternativas": {
+      "MACAMERLOT": "Maca y Olivia Cabernet-Malbec-Merlot (Guanajuato), $434, 4 en almacén, 2 vendidas en 30 días. Sin sitio oficial del productor: no hay foto de origen.",
+      "ALSACEGEWU": "Alsace Gewurztraminer «P.E. Dopff & Fils», $781, 5 en almacén, 1 vendida. No queda claro si es Dopff au Moulin o Dopff & Irion: ficha y foto oficial sin confirmar."
+    }
+  },
+  "botella": {
+    "sku": "003NANEBBI",
+    "nombre": "Nada Giuseppe Langhe Nebbiolo DOC — Treiso, Piamonte",
+    "añada_en_tienda": "2022 (foto del catálogo V612, storage product-images/003NANEBBI.jpg)",
+    "existencia": "4 en almacén v612 (registro del 24 nov 2026): confirmar en tienda",
+    "ventas_30_dias": 2,
+    "precio": 858,
+    "foto": "fotos/003NANEBBI-nada-langhe-nebbiolo.jpg — packshot oficial de nadagiuseppe.it (wp-content/uploads/2016/05/LangheNebbiolo.jpg), recortado a la botella, sin retoque. Es la única imagen del vino en el sitio del productor.",
+    "aviso_añada": "La etiqueta del packshot oficial dice 2019; la botella en tienda es 2022. La foto del catálogo V612 sí es 2022, pero corta la cápsula. Decidir con Sabrina antes de publicar.",
+    "ficha": "nadagiuseppe.it/prodotto/langhe-nebbiolo y Scheda Tecnica PDF: Nebbiolo 100%; Treiso (sureste y suroeste); 9.000 botellas al año; acero inoxidable a 28 °C con remontados, maceración de 20 a 30 días; 8–9 meses en tonneaux de Allier de 500 l muy usados; para primeros platos, segundos de cuerpo medio, carnes a la brasa y quesos; servicio 17–18 °C. El sitio dice que la familia cuida sus viñas desde 1960 y que Treiso es uno de los cuatro pueblos del Barbaresco. No publica notas de cata."
+  },
+  "estado": "BORRADOR: pendiente de que Sabrina apruebe el vino, la foto (añada 2019) y la publicación."
+}
