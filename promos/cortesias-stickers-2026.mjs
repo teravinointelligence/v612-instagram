@@ -9,7 +9,8 @@
 //   B «completa» → los dos stickers con su tramo. Para cuando el dorado esté en tienda.
 // Stickers: arte original de Creatify (PNG 1254×1254), sin el halo del recorte y reducido a 640 px
 // → promos/fotos/sticker-{orbita,vino-en-mi-orbita}.png
-// Vigencia (Sabrina, 24 dic 2026): hasta el 31 de enero de 2027, solo en la boutique.
+// Vigencia (Sabrina, 24 dic 2026): hasta el 28 de febrero de 2027, solo en la boutique.
+// Solo se publica la B, cuando el Vino en mi Órbita esté en tienda. La A queda como respaldo y no se publica.
 // Uso: node promos/cortesias-stickers-2026.mjs
 //   → promos/disenos/cortesias-stickers-2026-{a,b}-{post,story}.jpg
 import { fileURLToPath } from 'node:url';
@@ -19,7 +20,7 @@ import { P, S, page, lock, rule, render } from '../lib/estilo.mjs';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const b64 = (f) => `data:image/png;base64,${readFileSync(path.join(DIR, 'fotos', f)).toString('base64')}`;
-const VIGENCIA = process.env.VIGENCIA || 'Válido hasta el 31 de enero';
+const VIGENCIA = process.env.VIGENCIA || 'Válido hasta el 28 de febrero';
 
 const ORBITA = { foto: b64('sticker-orbita.png'), nombre: 'Sticker Órbita' };
 const DORADO = { foto: b64('sticker-vino-en-mi-orbita.png'), nombre: 'Sticker Vino en mi Órbita' };
