@@ -1,0 +1,52 @@
+{
+  "promo": "Cortesías por tu compra + sticker de regalo en cada ticket (se suma a la bolsa, el descorchador y las copas de la mecánica de diciembre, PR #39)",
+  "aprobada": "Sabrina, 24 dic 2026: mecánica de stickers aprobada. Respuestas del mismo día: versión A ahora y B cuando llegue el dorado; vigencia hasta el 31 de enero; solo en la boutique.",
+  "vigencia": "Hasta el 31 de enero de 2027, solo en la boutique (no aplica a pedidos de v612.mx ni WhatsApp), hasta agotar existencias.",
+  "estado": "BORRADOR. No está programado en ig_posts ni publicado; espera la autorización final de Sabrina (fecha y hora).",
+  "fondo": "navy, igual que la pieza de diciembre: es aviso de servicio («la voz de la casa», GUIA-ESTILO.md).",
+  "mecanica": {
+    "stickers": [
+      { "desde": 500, "hasta": 699, "regalo": "1 sticker Órbita V612 (circular 4 cm, vinil blanco mate)", "existencias": "100 piezas en tienda" },
+      { "desde": 700, "regalo": "1 sticker Vino en mi Órbita V612 (5 cm, vinil dorado metálico, barniz en relieve)", "existencias": "0 en tienda: pedido Creatify #55689, llega hacia mediados de enero" }
+    ],
+    "niveles": [
+      { "mas_de": 2000, "regalo": "bolsa V612 para 6 botellas" },
+      { "mas_de": 3500, "regalo": "bolsa + descorchador" },
+      { "mas_de": 5000, "regalo": "bolsa + descorchador + 2 copas grabadas" }
+    ],
+    "reglas": "Un sticker por ticket; se suma a las demás cortesías. Bolsa, descorchador y copas: solo el nivel más alto que alcance la compra. Montos en MXN. Sueltos, los stickers se venden en $20 (Órbita) y $30 (Vino en mi Órbita).",
+    "mientras_no_llega_el_dorado": "En tienda se da el Órbita en toda compra de $500 o más."
+  },
+  "variantes": {
+    "a": {
+      "cuando": "Ahora, mientras el Vino en mi Órbita no esté en tienda",
+      "post": "disenos/cortesias-stickers-2026-a-post.jpg",
+      "story": "disenos/cortesias-stickers-2026-a-story.jpg",
+      "dice": "Sticker Órbita desde $500"
+    },
+    "b": {
+      "cuando": "Cuando el pedido Creatify #55689 esté físicamente en tienda (no antes)",
+      "post": "disenos/cortesias-stickers-2026-b-post.jpg",
+      "story": "disenos/cortesias-stickers-2026-b-story.jpg",
+      "dice": "Órbita de $500 a $699 · Vino en mi Órbita desde $700"
+    }
+  },
+  "caption_a": "Tu sticker de regalo ✨\n\nDesde $500, cada compra en la boutique se lleva el sticker Órbita V612. Y se suma a las cortesías de siempre:\n\n🥂 Más de $2,000: bolsa V612 para 6 botellas\n🥂 Más de $3,500: bolsa + descorchador\n🥂 Más de $5,000: bolsa + descorchador + 2 copas grabadas con el logo V612\n\nUn sticker por ticket. En bolsa, descorchador y copas aplica el nivel más alto de tu compra. Válido en la boutique hasta el 31 de enero o hasta agotar existencias.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, de 10:00 a 20:00\n\n#CortesíasV612 #VinoEnMiÓrbita #V612WineBoutique #RegalaVino #LaPazBCS #VinoEnLaPaz #VinoBCS",
+  "caption_b": "Ya llegó el sticker Vino en mi Órbita ✨\n\nCada compra en la boutique trae su sticker:\n\n🪐 De $500 a $699: sticker Órbita V612\n🪐 Desde $700: sticker Vino en mi Órbita, en vinil dorado\n\nY se suma a las cortesías de siempre:\n\n🥂 Más de $2,000: bolsa V612 para 6 botellas\n🥂 Más de $3,500: bolsa + descorchador\n🥂 Más de $5,000: bolsa + descorchador + 2 copas grabadas con el logo V612\n\nUn sticker por ticket. En bolsa, descorchador y copas aplica el nivel más alto de tu compra. Válido en la boutique hasta el 31 de enero o hasta agotar existencias.\n\n📍 Héroes de Independencia esq. Independencia, Centro, La Paz\n🕙 Lunes a sábado, de 10:00 a 20:00\n\n#CortesíasV612 #VinoEnMiÓrbita #V612WineBoutique #RegalaVino #LaPazBCS #VinoEnLaPaz #VinoBCS",
+  "story": {
+    "publicacion": "Manual desde la app de Instagram (el publicador no sube stories)",
+    "sticker_ig": "Ubicación «V612 Wine Boutique»",
+    "nota": "Guardarla en el destacado de cortesías, en lugar de la story de diciembre. Al publicar la B, sustituir la A."
+  },
+  "fotos": {
+    "archivos": ["fotos/sticker-orbita.png", "fotos/sticker-vino-en-mi-orbita.png"],
+    "origen": "Arte original que se mandó a Creatify (PNG 1254×1254, fondo transparente). Se quitó el halo del recorte y se redujo a 640 px. Es el arte, no una foto del sticker impreso."
+  },
+  "pendientes": [
+    "Fecha y hora para publicar la A, y autorización final de Sabrina antes de programarla en ig_posts",
+    "La pieza de diciembre decía «todo diciembre». Con esta, la bolsa, el descorchador y las copas siguen hasta el 31 de enero: hay que confirmar que hay existencias para enero",
+    "Con 100 Órbita en tienda, ¿alcanzan hasta que llegue el dorado? Si se acaban antes, se avisa en stories",
+    "La B no se programa hasta que el pedido #55689 esté en tienda",
+    "¿Los montos son antes o después de impuestos? (sigue abierto desde el PR #39)"
+  ]
+}
